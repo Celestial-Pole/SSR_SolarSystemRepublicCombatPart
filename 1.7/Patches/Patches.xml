@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[translate(projectile/flyOverhead,"true","TRUE")="TRUE"]</xpath>
+		<value>
+			<fillPercent>0.0625</fillPercent>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[translate(projectile/flyOverhead,"true","TRUE")="TRUE"]</xpath>
+		<value>
+			<useHitPoints>True</useHitPoints>
+		</value>
+        <!-- <order>Prepend</order> -->
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[translate(projectile/flyOverhead,"true","TRUE")="TRUE"]</xpath>
+		<value>
+            <statBases>
+                <MaxHitPoints>10</MaxHitPoints>
+            </statBases>
+		</value>
+	</Operation>
+</Patch>
