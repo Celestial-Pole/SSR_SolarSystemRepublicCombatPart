@@ -145,6 +145,7 @@
 		</requiredResearchFacilities>
 		<prerequisites>
 			<li>SSR_Research_BasicTurret</li>
+			<li>SSR_Research_BasicGuidanceSystems</li>
 		</prerequisites>
 		<baseCost>4000</baseCost>
 		<researchViewX>6</researchViewX>
