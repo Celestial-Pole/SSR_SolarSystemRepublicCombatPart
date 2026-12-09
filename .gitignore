@@ -22,6 +22,9 @@
 
 #编译缓存；版本加载目录中的运行 DLL 和 Asset 中的运行资源包随仓库维护。
 **/Assemblies/*
+#1.7 战斗包随核心包延迟加载，发布目录不要同时保留同名 DLL。
+!/1.7/Assemblies/FS_SSR_Combat.rimunity
+!/1.7/Assemblies/FS_SSR_Combat.rimunity.json
 !/1.4/Assemblies/*.dll
 !/1.4/CombatExtended/Assemblies/*.dll
 !/1.5/Assemblies/*.dll
