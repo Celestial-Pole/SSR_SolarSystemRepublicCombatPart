@@ -46,4 +46,19 @@
       <sceneGrab><name>SSRCombatRailScene</name><queue>3101</queue></sceneGrab>
     </shaderProgram>
   </ShaderDef>
+  <ShaderDef>
+    <defName>SSR_CombatTracer</defName>
+    <shaderProgram>
+      <vertexShaderFileName>SSRCombatTracer.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>SSRCombatTracer.frag.glsl</fragmentShaderFileName>
+      <cullMode>None</cullMode>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3100</renderQueue>
+      <transparent>true</transparent>
+      <blendMode>Custom</blendMode>
+      <blendSrcFactor>One</blendSrcFactor>
+      <blendDstFactor>OneMinusSrcAlpha</blendDstFactor>
+    </shaderProgram>
+  </ShaderDef>
 </Defs>

@@ -361,6 +361,7 @@
 	<ThingDef ParentName="BaseBullet">
 		<defName>SSR_Projectile_SentryGun</defName>
 		<label>哨戒机枪子弹</label>
+		<thingClass>SSR.Combat.Offscreen.Projectile_TurretBullet</thingClass>
 		<graphicData>
 			<texPath>Things/Projectile/Bullet_Small</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -371,6 +372,40 @@
 			<stoppingPower>1.25</stoppingPower>
 			<speed>120</speed>
 		</projectile>
+		<modExtensions>
+			<li Class="SSR.Combat.Offscreen.MachineGunVisualSettings">
+				<electromagnetic>false</electromagnetic>
+				<style>0</style>
+				<bulletLength>0.84</bulletLength>
+				<bulletWidth>0.32</bulletWidth>
+				<bulletIntensity>1.12</bulletIntensity>
+				<tracerLength>2.8</tracerLength>
+				<tracerWidth>0.145</tracerWidth>
+				<tracerIntensity>1.15</tracerIntensity>
+				<tracerAccentStride>3</tracerAccentStride>
+				<tracerAccentScale>1.38</tracerAccentScale>
+				<nonAccentTracerScale>0.36</nonAccentTracerScale>
+				<residualSeconds>0.45</residualSeconds>
+				<residualWidth>0.14</residualWidth>
+				<residualOpacity>0.28</residualOpacity>
+				<residualMaxLength>26</residualMaxLength>
+				<residualEveryAccentOnly>false</residualEveryAccentOnly>
+				<spreadDegrees>2.1</spreadDegrees>
+				<muzzleJitter>0.08</muzzleJitter>
+				<ricochetChance>0</ricochetChance>
+				<muzzleLength>0.80</muzzleLength>
+				<muzzleWidth>0.56</muzzleWidth>
+				<muzzleSeconds>0.044</muzzleSeconds>
+				<muzzleIntensity>1.15</muzzleIntensity>
+				<muzzleSmokeChance>0.45</muzzleSmokeChance>
+				<muzzleSmokeSize>0.48</muzzleSmokeSize>
+				<muzzleSmokeOpacity>0.20</muzzleSmokeOpacity>
+				<impactSparkCount>0</impactSparkCount>
+				<impactSparkSpeed>10.5</impactSparkSpeed>
+				<impactSparkLength>0.72</impactSparkLength>
+				<impactFlashSize>0</impactFlashSize>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!--模型关节、俯仰范围、伺服速度和目标策略均由本文件配置。-->
@@ -757,6 +792,38 @@
 				<!-- 可穿透物体的计数 ，正数为穿透计数停止，负数为已穿透伤害衰减至0为停止条件-->
 				<maxPenetratingCount>3</maxPenetratingCount>
 			</li>
+			<li Class="SSR.Combat.Offscreen.MachineGunVisualSettings">
+				<electromagnetic>true</electromagnetic>
+				<style>0.5</style>
+				<bulletLength>1.18</bulletLength>
+				<bulletWidth>0.48</bulletWidth>
+				<bulletIntensity>1.14</bulletIntensity>
+				<tracerLength>3.8</tracerLength>
+				<tracerWidth>0.135</tracerWidth>
+				<tracerIntensity>1.12</tracerIntensity>
+				<tracerAccentStride>3</tracerAccentStride>
+				<tracerAccentScale>1.42</tracerAccentScale>
+				<nonAccentTracerScale>0.58</nonAccentTracerScale>
+				<residualSeconds>0.58</residualSeconds>
+				<residualWidth>0.16</residualWidth>
+				<residualOpacity>0.34</residualOpacity>
+				<residualMaxLength>40</residualMaxLength>
+				<residualEveryAccentOnly>false</residualEveryAccentOnly>
+				<spreadDegrees>0.75</spreadDegrees>
+				<muzzleJitter>0.03</muzzleJitter>
+				<ricochetChance>0</ricochetChance>
+				<muzzleLength>0</muzzleLength>
+				<muzzleWidth>0</muzzleWidth>
+				<muzzleSeconds>0</muzzleSeconds>
+				<muzzleIntensity>0</muzzleIntensity>
+				<muzzleSmokeChance>0</muzzleSmokeChance>
+				<muzzleSmokeSize>0.52</muzzleSmokeSize>
+				<muzzleSmokeOpacity>0.18</muzzleSmokeOpacity>
+				<impactSparkCount>0</impactSparkCount>
+				<impactSparkSpeed>12.0</impactSparkSpeed>
+				<impactSparkLength>0.78</impactSparkLength>
+				<impactFlashSize>0</impactFlashSize>
+			</li>
 		</modExtensions>
 	</ThingDef>
 
@@ -947,7 +1014,7 @@
 			<texPath>Things/Projectile/Electromagnetic_AR_rt</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
-		<thingClass>HJ_SSR.Weapons.PenetratingBullet</thingClass>
+		<thingClass>SSR.Combat.Offscreen.Projectile_TurretPenetrating</thingClass>
 		<projectile>
 			<damageDef>Bullet</damageDef>
 			<speed>500</speed>
@@ -997,6 +1064,40 @@
 
 				<!-- 可穿透物体的计数 ，正数为穿透计数停止，负数为已穿透伤害衰减至0为停止条件-->
 				<maxPenetratingCount>10</maxPenetratingCount>
+			</li>
+			<li Class="SSR.Combat.Offscreen.MachineGunVisualSettings">
+				<electromagnetic>true</electromagnetic>
+				<style>0.45</style>
+				<bulletLength>1.24</bulletLength>
+				<bulletWidth>0.50</bulletWidth>
+				<bulletIntensity>1.12</bulletIntensity>
+				<tracerLength>3.5</tracerLength>
+				<tracerWidth>0.142</tracerWidth>
+				<tracerIntensity>1.12</tracerIntensity>
+				<tracerAccentStride>4</tracerAccentStride>
+				<tracerAccentScale>1.38</tracerAccentScale>
+				<nonAccentTracerScale>0.46</nonAccentTracerScale>
+				<residualSeconds>0.36</residualSeconds>
+				<residualWidth>0.145</residualWidth>
+				<residualOpacity>0.24</residualOpacity>
+				<residualMaxLength>32</residualMaxLength>
+				<residualEveryAccentOnly>true</residualEveryAccentOnly>
+				<spreadDegrees>1.65</spreadDegrees>
+				<muzzleJitter>0.11</muzzleJitter>
+				<ricochetChance>0</ricochetChance>
+				<muzzleLength>0</muzzleLength>
+				<muzzleWidth>0</muzzleWidth>
+				<muzzleSeconds>0</muzzleSeconds>
+				<muzzleIntensity>0</muzzleIntensity>
+				<muzzleSmokeChance>0</muzzleSmokeChance>
+				<muzzleSmokeSize>0.58</muzzleSmokeSize>
+				<muzzleSmokeOpacity>0.14</muzzleSmokeOpacity>
+				<impactSparkCount>0</impactSparkCount>
+				<impactSparkSpeed>12.0</impactSparkSpeed>
+				<impactSparkLength>0.74</impactSparkLength>
+				<impactFlashSize>0</impactFlashSize>
+				<airBurstSize>1.65</airBurstSize>
+				<airBurstSparkCount>0</airBurstSparkCount>
 			</li>
 		</modExtensions>
 	</ThingDef>
@@ -1560,6 +1661,40 @@
 
 				<!-- 可穿透物体的计数 ，正数为穿透计数停止，负数为已穿透伤害衰减至0为停止条件-->
 				<maxPenetratingCount>10</maxPenetratingCount>
+			</li>
+			<li Class="SSR.Combat.Offscreen.MachineGunVisualSettings">
+				<electromagnetic>true</electromagnetic>
+				<style>0.90</style>
+				<bulletLength>1.16</bulletLength>
+				<bulletWidth>0.46</bulletWidth>
+				<bulletIntensity>1.12</bulletIntensity>
+				<tracerLength>3.2</tracerLength>
+				<tracerWidth>0.136</tracerWidth>
+				<tracerIntensity>1.10</tracerIntensity>
+				<tracerAccentStride>4</tracerAccentStride>
+				<tracerAccentScale>1.36</tracerAccentScale>
+				<nonAccentTracerScale>0.44</nonAccentTracerScale>
+				<residualSeconds>0.36</residualSeconds>
+				<residualWidth>0.14</residualWidth>
+				<residualOpacity>0.24</residualOpacity>
+				<residualMaxLength>30</residualMaxLength>
+				<residualEveryAccentOnly>true</residualEveryAccentOnly>
+				<spreadDegrees>1.45</spreadDegrees>
+				<muzzleJitter>0.10</muzzleJitter>
+				<ricochetChance>0</ricochetChance>
+				<muzzleLength>0</muzzleLength>
+				<muzzleWidth>0</muzzleWidth>
+				<muzzleSeconds>0</muzzleSeconds>
+				<muzzleIntensity>0</muzzleIntensity>
+				<muzzleSmokeChance>0</muzzleSmokeChance>
+				<muzzleSmokeSize>0.55</muzzleSmokeSize>
+				<muzzleSmokeOpacity>0.14</muzzleSmokeOpacity>
+				<impactSparkCount>0</impactSparkCount>
+				<impactSparkSpeed>11.5</impactSparkSpeed>
+				<impactSparkLength>0.70</impactSparkLength>
+				<impactFlashSize>0</impactFlashSize>
+				<airBurstSize>1.60</airBurstSize>
+				<airBurstSparkCount>0</airBurstSparkCount>
 			</li>
 		</modExtensions>
 	</ThingDef>
