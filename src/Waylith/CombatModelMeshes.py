@@ -2,7 +2,9 @@
 import base64
 import json
 import struct
+from bisect import bisect_left, bisect_right
 from pathlib import Path
+from zlib import crc32
 
 from UnityPy.classes.generated import AABB, MinMaxAABB, Vector3f
 from UnityPy.helpers.MeshHelper import MeshHandler
@@ -158,3 +160,76 @@ def replace_autocannon_recoil(env):
     bones = [ref.read().m_GameObject.read().m_Name for ref in skin.m_Bones]
     meshes = read_model_meshes("EMAutocannonBarrel.gltf")
     replace_rigid_parts(rig.read(), {bones.index(name): meshes[name] for name in ("Pitch", "Recoil")})
+
+
+def bind_sentry_rotor(env, model, prefab_name):
+    """按电磁哨戒原模型的分件拆开枪管和机匣，保留独立的瞄准炮口。"""
+    source = f"assets/ssr/turrets/t1/models/{model}"
+    rig = env.container[source + "_riggedruntime.asset"]
+    prefab = env.container[f"assets/ssr/prefab/{prefab_name}.prefab"].read()
+    skin = model_skin(prefab, rig.path_id)
+    bones = [ref.read().m_GameObject.read().m_Name for ref in skin.m_Bones]
+    housing, rotor = bones.index("Recoil"), bones.index("FirePoint")
+    parent = skin.m_Bones[housing].read()
+    muzzle = skin.m_Bones[rotor].read()
+    parts = {ref.read().m_GameObject.read().m_Name: ref for ref in parent.m_Children}
+
+    #原 FBX 的枪管和三道箍圈一起转动。用原分件顶点识别烘焙网格中的对应顶点。
+    barrel_parts = {"立方体.011", "柱体.002", "柱体.003", "柱体.004"}
+    samples = []
+    for path, ref in env.container.items():
+        if path != source + ".fbx" or ref.type.name != "Mesh":
+            continue
+        part = ref.read()
+        if part.m_Name in parts:
+            reader = MeshHandler(part)
+            reader.process()
+            bone = rotor if part.m_Name in barrel_parts else housing
+            #分件预制体的局部旋转将 FBX 顶点映射到蒙皮空间。
+            samples.extend((-y, z, -x, bone) for x, y, z in reader.m_Vertices)
+    samples.sort()
+    xs = [point[0] for point in samples]
+
+    mesh = rig.read()
+    reader = MeshHandler(mesh)
+    reader.process()
+    vertices = mesh.m_VertexData
+    channel = vertices.m_Channels[13]
+    if (channel.format, channel.dimension) != (10, 1) or any(b[0] == rotor for b in reader.m_BoneIndices):
+        raise ValueError(f"{model} 的刚性蒙皮或炮口骨骼与原模型不符")
+    stream = reader.get_streams(vertices.m_Channels, vertices.m_VertexCount)[channel.stream]
+    raw = bytearray(vertices.m_DataSize)
+    groups = {housing: [], rotor: []}
+    tolerance = 1e-5
+    for i, ((x, y, z), weights) in enumerate(zip(reader.m_Vertices, reader.m_BoneIndices, strict=True)):
+        if weights[0] != housing:
+            continue
+        nearby = samples[bisect_left(xs, x - tolerance):bisect_right(xs, x + tolerance)]
+        matches = {bone for _, sy, sz, bone in nearby if abs(y - sy) <= tolerance and abs(z - sz) <= tolerance}
+        if len(matches) != 1:
+            raise ValueError(f"{model} 无法确定顶点 {i} 所属的枪管或机匣")
+        bone, = matches
+        groups[bone].append((x, y, z))
+        if bone == rotor:
+            struct.pack_into("<I", raw, stream.offset + i * stream.stride + channel.offset, bone)
+    vertices.m_DataSize = bytes(raw)
+    for bone, points in groups.items():
+        bind = mesh.m_BindPose[bone]
+        rows = ((bind.e00, bind.e01, bind.e02, bind.e03), (bind.e10, bind.e11, bind.e12, bind.e13),
+                (bind.e20, bind.e21, bind.e22, bind.e23))
+        local = [tuple(a*x + b*y + c*z + d for a, b, c, d in rows) for x, y, z in points]
+        _, mesh.m_BonesAABB[bone] = mesh_bounds(local)
+
+    #将枪管自身的空挂点对准炮口，复用同一绑定姿态的空骨骼槽。炮口仍单独跟随俯仰。
+    barrel_ref = parts["立方体.011"]
+    barrel = barrel_ref.read()
+    barrel.m_LocalPosition, barrel.m_LocalRotation, barrel.m_LocalScale = (
+        muzzle.m_LocalPosition, muzzle.m_LocalRotation, muzzle.m_LocalScale)
+    barrel.save()
+    node = barrel.m_GameObject.read()
+    node.m_Name = "Rotor"
+    node.save()
+    skin.m_Bones[rotor] = barrel_ref
+    skin.save()
+    mesh.m_BoneNameHashes[rotor] = crc32(b"/Rotor", mesh.m_BoneNameHashes[housing])
+    mesh.save()

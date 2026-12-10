@@ -513,8 +513,9 @@
 					<li>Assets/SSR/Prefab/TurretT1_ESTG_1X.prefab</li>
 				</leveledPrefabPaths>
 				<modelRootPath>Root</modelRootPath>
-				<recoilTransformPath>Root/Yaw/Pitch/Recoil</recoilTransformPath>
-				<recoilClipName>EMSentryRecoil</recoilClipName>
+				<barrelSpinTransformPath>Root/Yaw/Pitch/Recoil/Rotor</barrelSpinTransformPath>
+				<barrelSpinAxis>(0,0,1)</barrelSpinAxis>
+				<barrelSpinDegreesPerSecond>6000</barrelSpinDegreesPerSecond>
 			</li>
 		</comps>
 		<modExtensions Inherit="False">
@@ -556,7 +557,7 @@
 	<ThingDef ParentName="SSR_BuildingBase_Security">
 		<defName>SSR_Turret_Electromagnetic_PortableSentryGun</defName>
 		<label>便携电磁哨戒机枪</label>
-		<description>可拆卸搬运的电磁哨戒机枪。自带驱动电源，支持自动偏航、独立俯仰和逐发后坐，使用特种钢补充弹药。</description>
+		<description>可拆卸搬运的电磁哨戒机枪。自带驱动电源，枪管在连射时旋转，支持自动偏航和独立俯仰。使用特种钢补充弹药。</description>
 		<thingClass>SSR.Combat.Offscreen.Building_ConfigurableTurret</thingClass>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<graphicData>
@@ -656,8 +657,9 @@
 					<li>Assets/SSR/Prefab/TurretT1_ESTGP_1X.prefab</li>
 				</leveledPrefabPaths>
 				<modelRootPath>Root</modelRootPath>
-				<recoilTransformPath>Root/Yaw/Pitch/Recoil</recoilTransformPath>
-				<recoilClipName>PortableEMSentryRecoil</recoilClipName>
+				<barrelSpinTransformPath>Root/Yaw/Pitch/Recoil/Rotor</barrelSpinTransformPath>
+				<barrelSpinAxis>(0,0,1)</barrelSpinAxis>
+				<barrelSpinDegreesPerSecond>6000</barrelSpinDegreesPerSecond>
 			</li>
 		</comps>
 		<modExtensions Inherit="False">

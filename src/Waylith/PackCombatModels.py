@@ -8,7 +8,7 @@ import UnityPy
 from UnityPy.enums import TextureFormat
 from UnityPy.streams import EndianBinaryReader
 
-from CombatModelMeshes import replace_autocannon_recoil, replace_box_payload
+from CombatModelMeshes import bind_sentry_rotor, replace_autocannon_recoil, replace_box_payload
 
 
 def encode_atlas(texture, source):
@@ -38,6 +38,8 @@ def pack(source, target):
     env = UnityPy.load(str(source))
     replace_box_payload(env)
     replace_autocannon_recoil(env)
+    bind_sentry_rotor(env, "emsentry", "turrett1_estg_1x")
+    bind_sentry_rotor(env, "portableemsentry", "turrett1_estgp_1x")
     bundle = env.file
     stream_name, = (name for name in bundle.files if name.endswith(".resS"))
     original = bundle.files[stream_name]
