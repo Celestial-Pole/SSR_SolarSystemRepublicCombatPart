@@ -16,6 +16,13 @@
         <baseCost>5000</baseCost>
         <researchViewX>4</researchViewX>
         <researchViewY>1</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="runnelatki.rabbieracemod">RBEnergyweapon</li><!-- 月兔族本体 基础能量武器 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
     </ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectIndustrial">
@@ -49,6 +56,13 @@
 		<baseCost>3000</baseCost>
 		<researchViewX>3</researchViewX>
 		<researchViewY>1.5</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="Aoba.DeadManSwitch.Expedition">DMSE_RadarBasis</li><!-- 失能机关短征 早期预警与人工火控 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectIndustrial">
@@ -69,6 +83,7 @@
 			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
 				<unlockResearchs>
 					<li>SecurityDoor</li><!-- 安全大门 -->
+					<li MayRequire="aoba.fortress.industrial.citadel">FTC_PermanentStructure</li><!-- 防御工事 工业 - 城塞 永备结构工事 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
@@ -129,7 +144,16 @@
 					<li>HeavyTurrets</li><!-- 自动加农炮塔 -->
 					<li>SniperTurret</li><!-- 铀弹加农炮塔 -->
 					<li>RocketswarmLauncher</li><!-- 集群火箭发射器 -->
+					<li MayRequire="aoba.fortress.industrial">FT_IndustrialCannon</li><!-- 防御工事 - 工业 工业火炮 -->
+					<li MayRequire="aoba.fortress.industrial">FT_HeavyArtillery</li><!-- 防御工事 - 工业 重型火砲 -->
+					<li MayRequire="aoba.fortress.industrial.citadel">FTC_PermanentBunker</li><!-- 防御工事 工业 - 城塞 永备防御工事 -->
+					<li MayRequire="aoba.fortress.industrial.citadel">FTC_TurretBunker</li><!-- 防御工事 工业 - 城塞 炮塔工事 -->
 					<li MayRequire="Solaris.RatkinRaceMod">RK_Research_Fortification</li><!-- 鼠族本体 鼠族防御工事 -->
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OA_RK_GunTurrets</li><!-- 金鸢尾兰鼠族 金鸢尾兰火箭阵列 -->
+					<li MayRequire="yukishiro.venariumrace">Venarium_Research_Automateddefensive</li><!-- 维纳利昂本体 自动阵地防御学说 -->
+					<li MayRequire="yukishiro.venariumrace">Venarium_Research_Autoturret</li><!-- 维纳利昂本体 自动火炮塔 -->
+					<li MayRequire="melondove.wolfeinrace">Wolfein_TurretStandard</li><!-- 沃芬本体 沃芬族基础炮塔 -->
+					<li MayRequire="melondove.wolfeinrace">Wolfein_TurretStandardII</li><!-- 沃芬本体 沃芬族进阶炮塔 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
@@ -150,6 +174,16 @@
 		<baseCost>4000</baseCost>
 		<researchViewX>6</researchViewX>
 		<researchViewY>1.5</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="Aoba.DeadManSwitch.Expedition">DMSE_LoiteringMunitions</li><!-- 失能机关短征 基础导弹工程 -->
+					<li MayRequire="Aoba.DeadManSwitch.Expedition">DMSE_AntishipMissiles</li><!-- 失能机关短征 反舰导弹 -->
+					<li MayRequire="Aoba.DeadManSwitch.Expedition">DMSE_IntegratedCircuits</li><!-- 失能机关短征 进阶导弹工程 -->
+					<li MayRequire="Aoba.DeadManSwitch.Expedition">DMSE_StrategicSystems</li><!-- 失能机关短征 先进导弹工程 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectSpacer">
@@ -166,6 +200,14 @@
         <baseCost>7000</baseCost>
         <researchViewX>12</researchViewX>
         <researchViewY>0.5</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="secretarynexus.secretarynexusracemod">SEC_Research_Standard_Laser_Weaponry</li><!-- 书姬网络 标准激光武器 -->
+					<li MayRequire="ariandel.miliraimperium">Milira_ImperiumEnergyMilitaryEquipment</li><!-- 米莉拉派系扩展：米莉拉帝国 高能激光武器 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
     </ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectSpacer">
@@ -187,6 +229,10 @@
 			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
 				<unlockResearchs>
 					<li MayRequire="Ancot.MiliraRace">Milira_RailGun</li><!-- 米莉拉本体 轨道炮 -->
+					<li MayRequire="ariandel.miliraimperium">MI_ResearchProjectDef_NM</li><!-- 米莉拉派系扩展：米莉拉帝国 纳米力学 -->
+					<li MayRequire="ariandel.miliraimperium">Milira_ImperiumMilitaryEquipment</li><!-- 米莉拉派系扩展：米莉拉帝国 电磁线圈武器 -->
+					<li MayRequire="secretarynexus.secretarynexusracemod">SEC_Research_Experimental_Coil_Weaponry</li><!-- 书姬网络 试验性线圈武器 -->
+					<li MayRequire="secretarynexus.secretarynexusracemod">SEC_Research_Standard_Coil_Weaponry</li><!-- 书姬网络 标准线圈武器 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
@@ -348,34 +394,12 @@
 				<unlockResearchs>
 					<li MayRequire="Ancot.MiliraRace">Milira_RayWeapon</li><!-- 米莉拉本体 射线武器 -->
 					<li MayRequire="Ancot.MiliraRace">Milira_HeavyRayWeapon</li><!-- 米莉拉本体 激光武器 -->
+					<li MayRequire="sleepycot.wingsofdemocracy">PLAMilira_Weapon_D</li><!-- 米莉拉：民主之翼 先进热能武器 -->
+					<li MayRequire="sleepycot.wingsofdemocracy">PLAMilira_Weapon_Class_F</li><!-- 米莉拉：民主之翼 热能积蓄理论 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
     </ResearchProjectDef>
-
-	<ResearchProjectDef ParentName="SSR_ResearchProjectUltra">
-		<defName>SSR_Research_BallLightningWeapon</defName>
-		<label>球形闪电武器</label>
-		<description>球形闪电武器。</description>
-		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
-		<requiredResearchFacilities>
-			<li>SSR_Building_DataTerminal</li>
-		</requiredResearchFacilities>
-		<prerequisites>
-			<li>SSR_Research_AdvancedEnergyTechnology</li>
-		</prerequisites>
-		<baseCost>20000</baseCost>
-		<researchViewX>15</researchViewX>
-		<researchViewY>1</researchViewY>
-		<modExtensions>
-			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
-				<unlockResearchs>
-					<li MayRequire="Ancot.MiliraRace">Milira_StandardPlasmaWeapon</li><!-- 米莉拉本体 离子武器 -->
-					<li MayRequire="Ancot.MiliraRace">Milira_HeavyPlasmaWeapon</li><!-- 米莉拉本体 重型离子武器 -->
-				</unlockResearchs>
-			</li>
-		</modExtensions>
-	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectUltra">
         <defName>SSR_Research_ParticleBeamWeapon</defName>
@@ -397,10 +421,39 @@
 					<li MayRequire="Ancot.MiliraRace">Milira_ParticleAcceleratorI</li><!-- 米莉拉本体 粒子回廊 -->
 					<li MayRequire="Ancot.MiliraRace">Milira_ParticleAcceleratorII</li><!-- 米莉拉本体 改良粒子回廊 -->
 					<li MayRequire="Ancot.MiliraRace">Milira_ParticleAcceleratorIII</li><!-- 米莉拉本体 集束粒子回廊 -->
+					<li MayRequire="Ancot.MiliraRace">Milira_StandardPlasmaWeapon</li><!-- 米莉拉本体 离子武器 -->
+					<li MayRequire="Ancot.MiliraRace">Milira_HeavyPlasmaWeapon</li><!-- 米莉拉本体 重型离子武器 -->
+					<li MayRequire="sleepycot.wingsofdemocracy">PLAMilira_Weapon_C</li><!-- 米莉拉：民主之翼 先进离子武器 -->
+					<li MayRequire="sleepycot.wingsofdemocracy">PLAMilira_Weapon_Class_E</li><!-- 米莉拉：民主之翼 离子过充能理论 -->
+					<li MayRequire="ariandel.miliraimperium">Milira_ImperiumCivilianDefense</li><!-- 米莉拉派系扩展：米莉拉帝国 等离子加速器 -->
+					<li MayRequire="ariandel.miliraimperium">Milira_ImperiumJumboMilitaryEquipment</li><!-- 米莉拉派系扩展：米莉拉帝国 超重型等离子武器 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
     </ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="SSR_ResearchProjectUltra">
+		<defName>SSR_Research_BallLightningWeapon</defName>
+		<label>电磁孤立子武器</label>
+		<description>电磁孤立子武器。</description>
+		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+		<requiredResearchFacilities>
+			<li>SSR_Building_DataTerminal</li>
+		</requiredResearchFacilities>
+		<prerequisites>
+			<li>SSR_Research_ParticleConfinementTechnology</li>
+		</prerequisites>
+		<baseCost>20000</baseCost>
+		<researchViewX>18</researchViewX>
+		<researchViewY>1</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="cephalopod.deadmanswitch.synthriada">DMSSR_Soliton</li><!-- 失能机关 - 复乐园 孤立子理论 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
+	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectUltra">
 		<defName>SSR_Research_AdvancedDefenseStructure</defName>
@@ -472,6 +525,13 @@
         <baseCost>13000</baseCost>
         <researchViewX>16</researchViewX>
         <researchViewY>1.5</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="sleepycot.wingsofdemocracy">PLAMilira_Defend_B</li><!-- 米莉拉：民主之翼 激光拦截 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
     </ResearchProjectDef>
 
     <ResearchProjectDef ParentName="SSR_ResearchProjectUltra">
@@ -494,8 +554,8 @@
 
     <ResearchProjectDef ParentName="SSR_ResearchProjectUltra">
         <defName>SSR_Research_BallLightningTurret</defName>
-        <label>高级球闪武器防御设施</label>
-        <description>高级球闪武器防御设施。</description>
+        <label>高级电磁孤立子武器防御设施</label>
+        <description>高级电磁孤立子武器防御设施。</description>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
         <requiredResearchFacilities>
 			<li>SSR_Building_DataTerminal</li>
