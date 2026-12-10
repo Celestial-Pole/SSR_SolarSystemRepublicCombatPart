@@ -1,6 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
+  <MessageTurretWontFireBecauseHoldFire>{0}已设为「停火」，不会开火。</MessageTurretWontFireBecauseHoldFire>
+
   <SSRCP_Libs.FireAtPods>攻击空投仓</SSRCP_Libs.FireAtPods>
   <SSRCP_Libs.FireAtPodsDesc>攻击空投仓</SSRCP_Libs.FireAtPodsDesc>
 

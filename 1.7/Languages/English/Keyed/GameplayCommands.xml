@@ -1,6 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
+  <MessageTurretWontFireBecauseHoldFire>The {0} won't fire while "Hold fire" is enabled.</MessageTurretWontFireBecauseHoldFire>
+
   <SSRCP_Libs.FireAtPods>fire at pods</SSRCP_Libs.FireAtPods>
   <SSRCP_Libs.FireAtPodsDesc>fire at pods</SSRCP_Libs.FireAtPodsDesc>
 
