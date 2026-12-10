@@ -1,4 +1,4 @@
-"""为 1.7 装入箱式导弹模型，并将地图直绘用的颜色图集按原有 mip 编码为 BC1。"""
+"""为 1.7 装入战斗模型分件，并将地图直绘用的颜色图集按原有 mip 编码为 BC1。"""
 from io import BytesIO
 from pathlib import Path
 
@@ -8,7 +8,7 @@ import UnityPy
 from UnityPy.enums import TextureFormat
 from UnityPy.streams import EndianBinaryReader
 
-from BoxPayloadMesh import replace_box_payload
+from CombatModelMeshes import replace_autocannon_recoil, replace_box_payload
 
 
 def encode_atlas(texture, source):
@@ -34,9 +34,10 @@ def encode_atlas(texture, source):
 
 
 def pack(source, target):
-    """替换箱内备弹与飞行弹体，按原对象的资源地址重排共享数据流。"""
+    """更新模型分件，按原对象的资源地址重排共享数据流。"""
     env = UnityPy.load(str(source))
     replace_box_payload(env)
+    replace_autocannon_recoil(env)
     bundle = env.file
     stream_name, = (name for name in bundle.files if name.endswith(".resS"))
     original = bundle.files[stream_name]

@@ -390,8 +390,6 @@
 				<residualOpacity>0.28</residualOpacity>
 				<residualMaxLength>26</residualMaxLength>
 				<residualEveryAccentOnly>false</residualEveryAccentOnly>
-				<spreadDegrees>2.1</spreadDegrees>
-				<muzzleJitter>0.08</muzzleJitter>
 				<ricochetChance>0</ricochetChance>
 				<muzzleLength>0.80</muzzleLength>
 				<muzzleWidth>0.56</muzzleWidth>
@@ -809,8 +807,6 @@
 				<residualOpacity>0.34</residualOpacity>
 				<residualMaxLength>40</residualMaxLength>
 				<residualEveryAccentOnly>false</residualEveryAccentOnly>
-				<spreadDegrees>0.75</spreadDegrees>
-				<muzzleJitter>0.03</muzzleJitter>
 				<ricochetChance>0</ricochetChance>
 				<muzzleLength>0</muzzleLength>
 				<muzzleWidth>0</muzzleWidth>
@@ -1082,8 +1078,6 @@
 				<residualOpacity>0.24</residualOpacity>
 				<residualMaxLength>32</residualMaxLength>
 				<residualEveryAccentOnly>true</residualEveryAccentOnly>
-				<spreadDegrees>1.65</spreadDegrees>
-				<muzzleJitter>0.11</muzzleJitter>
 				<ricochetChance>0</ricochetChance>
 				<muzzleLength>0</muzzleLength>
 				<muzzleWidth>0</muzzleWidth>
@@ -1679,8 +1673,6 @@
 				<residualOpacity>0.24</residualOpacity>
 				<residualMaxLength>30</residualMaxLength>
 				<residualEveryAccentOnly>true</residualEveryAccentOnly>
-				<spreadDegrees>1.45</spreadDegrees>
-				<muzzleJitter>0.10</muzzleJitter>
 				<ricochetChance>0</ricochetChance>
 				<muzzleLength>0</muzzleLength>
 				<muzzleWidth>0</muzzleWidth>
