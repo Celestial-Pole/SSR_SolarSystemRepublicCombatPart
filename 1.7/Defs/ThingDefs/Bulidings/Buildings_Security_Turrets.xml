@@ -1342,6 +1342,18 @@
 				<!-- 可穿透物体的计数 ，正数为穿透计数停止，负数为已穿透伤害衰减至0为停止条件-->
 				<maxPenetratingCount>5</maxPenetratingCount>
 			</li>
+			<li Class="SSR.Combat.Offscreen.MachineGunVisualSettings">
+				<electromagnetic>true</electromagnetic>
+				<projectileTrailOnly>true</projectileTrailOnly>
+				<style>0.5</style>
+				<bulletLength>1.7</bulletLength>
+				<bulletWidth>0.54</bulletWidth>
+				<bulletIntensity>1.18</bulletIntensity>
+				<tracerLength>6</tracerLength>
+				<tracerWidth>0.20</tracerWidth>
+				<tracerIntensity>1.2</tracerIntensity>
+				<residualSeconds>0.1</residualSeconds>
+			</li>
 		</modExtensions>
 	</ThingDef>
 

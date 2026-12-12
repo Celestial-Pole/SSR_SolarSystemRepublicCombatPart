@@ -12,6 +12,8 @@ layout(set=2,binding=0,std140) uniform MaterialUniforms
     float _AirLife;
     float _RingLife;
     float _FlashLife;
+    float _RailPass;
+    float _RailRise;
 };
 
 //把烟带两端收成椭圆，短弹道的中段仍保留完整宽度。

@@ -307,6 +307,8 @@ void main()
     else if (kind == 9) outCol = VaporTrail(vUv.xy, intensity, param, age, seed, style);
     else                outCol = ImpactDebris(vUv.xy, intensity, age, seed, style);
 
+    //弹头和曳光使用预乘透明度，余光消散时颜色和覆盖率同步降低。
+    if (kind == 0 || kind == 2 || kind == 4 || kind == 5) outCol *= 1.0 - age;
     if (outCol.a <= 0.002 && max(outCol.r, max(outCol.g, outCol.b)) <= 0.002) discard;
     result = outCol;
 }
