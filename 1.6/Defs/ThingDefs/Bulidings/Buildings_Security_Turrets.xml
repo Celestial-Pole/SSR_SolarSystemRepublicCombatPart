@@ -246,6 +246,11 @@
 		<comps>
 			<li Class="CompProperties_Forbiddable" />
 			<li Class="CompProperties_Flickable" />
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<shortCircuitInRain>false</shortCircuitInRain>
+				<basePowerConsumption>120</basePowerConsumption>
+			</li>
 			<li Class="CompProperties_Refuelable">
 				<fuelLabel>射击直到弹药耗尽</fuelLabel>
 				<fuelGizmoLabel>剩余弹药量</fuelGizmoLabel>
@@ -469,7 +474,7 @@
 			<li Class="CompProperties_Power">
 				<compClass>CompPowerTrader</compClass>
 				<shortCircuitInRain>false</shortCircuitInRain>
-				<basePowerConsumption>900</basePowerConsumption>
+				<basePowerConsumption>200</basePowerConsumption>
 			</li>
 			<li Class="SSR.Combat.Offscreen.OffscreenPrefabProperties">
 				<shaderForTestAssetBundle>Assets/SSR/Add.shader</shaderForTestAssetBundle>
@@ -1347,7 +1352,7 @@
 			<li Class="CompProperties_Power">
 				<compClass>CompPowerTrader</compClass>
 				<shortCircuitInRain>false</shortCircuitInRain>
-				<basePowerConsumption>2000</basePowerConsumption>
+				<basePowerConsumption>2600</basePowerConsumption>
 			</li>
 			<li Class="SSR.Combat.Offscreen.OffscreenPrefabProperties">
 				<shaderForTestAssetBundle>Assets/SSR/Add.shader</shaderForTestAssetBundle>
@@ -1661,7 +1666,7 @@
 			<li Class="CompProperties_Forbiddable" />
 			<li Class="CompProperties_Power">
 				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>80</basePowerConsumption>
+				<basePowerConsumption>2300</basePowerConsumption>
 			</li>
 			<li Class="SSR.Combat.Offscreen.OffscreenPrefabProperties">
 				<shaderForTestAssetBundle>Assets/SSR/Add.shader</shaderForTestAssetBundle>
@@ -1886,7 +1891,7 @@
 			<li Class="CompProperties_Forbiddable" />
 			<li Class="CompProperties_Power">
 				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>80</basePowerConsumption>
+				<basePowerConsumption>3200</basePowerConsumption>
 			</li>
 			<li Class="SSR.Combat.Offscreen.OffscreenPrefabProperties">
 				<shaderForTestAssetBundle>Assets/SSR/Add.shader</shaderForTestAssetBundle>
@@ -2119,7 +2124,7 @@
 			<li Class="CompProperties_Forbiddable" />
 			<li Class="CompProperties_Power">
 				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>80</basePowerConsumption>
+				<basePowerConsumption>4500</basePowerConsumption>
 			</li>
 			<li Class="SSR.Combat.Offscreen.OffscreenPrefabProperties">
 				<shaderForTestAssetBundle>Assets/SSR/Add.shader</shaderForTestAssetBundle>
