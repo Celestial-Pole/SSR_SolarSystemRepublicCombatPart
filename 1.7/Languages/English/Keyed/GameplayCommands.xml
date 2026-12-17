@@ -3,6 +3,11 @@
 
   <MessageTurretWontFireBecauseHoldFire>The {0} won't fire while "Hold fire" is enabled.</MessageTurretWontFireBecauseHoldFire>
 
+  <SSRCP_TurretAiming>Aiming: {0}</SSRCP_TurretAiming>
+  <SSRCP_TurretAimEstimate>Aiming: ~{0}</SSRCP_TurretAimEstimate>
+  <SSRCP_TurretCooldown>Cooldown: {0}</SSRCP_TurretCooldown>
+  <SSRCP_MissileCooldown>Missile cooldown: {0}</SSRCP_MissileCooldown>
+
   <SSRCP_Libs.FireAtPods>fire at pods</SSRCP_Libs.FireAtPods>
   <SSRCP_Libs.FireAtPodsDesc>fire at pods</SSRCP_Libs.FireAtPodsDesc>
 

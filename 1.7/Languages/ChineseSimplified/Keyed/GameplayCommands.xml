@@ -3,6 +3,11 @@
 
   <MessageTurretWontFireBecauseHoldFire>{0}已设为「停火」，不会开火。</MessageTurretWontFireBecauseHoldFire>
 
+  <SSRCP_TurretAiming>瞄准：{0}</SSRCP_TurretAiming>
+  <SSRCP_TurretAimEstimate>瞄准：约 {0}</SSRCP_TurretAimEstimate>
+  <SSRCP_TurretCooldown>冷却：{0}</SSRCP_TurretCooldown>
+  <SSRCP_MissileCooldown>导弹冷却：{0}</SSRCP_MissileCooldown>
+
   <SSRCP_Libs.FireAtPods>攻击空投仓</SSRCP_Libs.FireAtPods>
   <SSRCP_Libs.FireAtPodsDesc>攻击空投仓</SSRCP_Libs.FireAtPodsDesc>
 
