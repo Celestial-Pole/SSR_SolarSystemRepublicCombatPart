@@ -472,7 +472,7 @@
 			<ai_combatDangerous>true</ai_combatDangerous>
 			<turretGunDef>SSR_TurretGun_Electromagnetic_SentryGun</turretGunDef>
 			<turretBurstWarmupTime>0.01</turretBurstWarmupTime>
-			<turretBurstCooldownTime>0.6</turretBurstCooldownTime>
+			<turretBurstCooldownTime>0</turretBurstCooldownTime>
 			<turretTopDrawSize>0</turretTopDrawSize>
 		</building>
 		<placeWorkers>
@@ -621,7 +621,7 @@
 			<ai_combatDangerous>true</ai_combatDangerous>
 			<turretGunDef>SSR_TurretGun_Electromagnetic_SentryGun</turretGunDef>
 			<turretBurstWarmupTime>0.01</turretBurstWarmupTime>
-			<turretBurstCooldownTime>0.6</turretBurstCooldownTime>
+			<turretBurstCooldownTime>0</turretBurstCooldownTime>
 			<turretTopDrawSize>0</turretTopDrawSize>
 		</building>
 		<placeWorkers>
@@ -1789,7 +1789,8 @@
 			<ai_combatDangerous>true</ai_combatDangerous>
 			<turretGunDef>SSR_TurretGun_Electromagnetic_145mmLtGun</turretGunDef>
 			<turretTopDrawSize>0</turretTopDrawSize>
-			<turretBurstCooldownTime>4.8</turretBurstCooldownTime>
+			<turretBurstWarmupTime>1</turretBurstWarmupTime>
+			<turretBurstCooldownTime>0.5</turretBurstCooldownTime>
 		</building>
 		<placeWorkers>
 			<li>SSR.Combat.Offscreen.PlaceWorker_OffscreenTurretRadius</li>
@@ -2014,7 +2015,8 @@
 			<ai_combatDangerous>true</ai_combatDangerous>
 			<turretGunDef>SSR_TurretGun_Electromagnetic_300mmMdGun</turretGunDef>
 			<turretTopDrawSize>0</turretTopDrawSize>
-			<turretBurstCooldownTime>4.8</turretBurstCooldownTime>
+			<turretBurstWarmupTime>1.75</turretBurstWarmupTime>
+			<turretBurstCooldownTime>0.75</turretBurstCooldownTime>
 		</building>
 		<placeWorkers>
 			<li>SSR.Combat.Offscreen.PlaceWorker_OffscreenTurretRadius</li>
@@ -2247,7 +2249,8 @@
 			<ai_combatDangerous>true</ai_combatDangerous>
 			<turretGunDef>SSR_TurretGun_Electromagnetic_500mmHvGun</turretGunDef>
 			<turretTopDrawSize>0</turretTopDrawSize>
-			<turretBurstCooldownTime>4.8</turretBurstCooldownTime>
+			<turretBurstWarmupTime>2</turretBurstWarmupTime>
+			<turretBurstCooldownTime>1.5</turretBurstCooldownTime>
 		</building>
 		<placeWorkers>
 			<li>SSR.Combat.Offscreen.PlaceWorker_OffscreenTurretRadius</li>
