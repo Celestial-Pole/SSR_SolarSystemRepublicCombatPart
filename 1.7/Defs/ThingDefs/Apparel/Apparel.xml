@@ -167,7 +167,7 @@
 			<Flammability>0</Flammability>
 			<StuffEffectMultiplierArmor>1.15</StuffEffectMultiplierArmor>
 			<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
-			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<StuffEffectMultiplierInsulation_Heat>0.15</StuffEffectMultiplierInsulation_Heat>
 			<EquipDelay>5</EquipDelay>
 		</statBases>
 		<apparel>
@@ -217,11 +217,11 @@
 			<ArmorRating_Sharp>1.2</ArmorRating_Sharp>
 			<ArmorRating_Blunt>1.2</ArmorRating_Blunt>
 			<ArmorRating_Heat>1.5</ArmorRating_Heat>
-			<Insulation_Cold>30</Insulation_Cold>
-			<Insulation_Heat>30</Insulation_Heat>
+			<Insulation_Cold>0</Insulation_Cold>
+			<Insulation_Heat>0</Insulation_Heat>
 			<Mass>7</Mass>
 			<EquipDelay>5</EquipDelay>
-			<JumpRange>23.9</JumpRange>
+			<!--<JumpRange>23.9</JumpRange>-->
 		</statBases>
 		<generateCommonality>0.01</generateCommonality>
 		<apparel>
@@ -2422,17 +2422,12 @@
 			<shaderType>CutoutComplex</shaderType>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
-		<costList>
-			<SSR_Item_Graphene>3</SSR_Item_Graphene>
-		</costList>
 		<statBases>
 			<MaxHitPoints>100</MaxHitPoints>
 			<WorkToMake>900</WorkToMake>
-			<ArmorRating_Sharp>0.5</ArmorRating_Sharp>
-			<ArmorRating_Blunt>0.7</ArmorRating_Blunt>
-			<ArmorRating_Heat>0.3</ArmorRating_Heat>
-			<Insulation_Cold>0.45</Insulation_Cold>
-			<Insulation_Heat>0.45</Insulation_Heat>
+			<StuffEffectMultiplierArmor>1.25</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.18</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.18</StuffEffectMultiplierInsulation_Heat>
 			<Mass>0.3</Mass>
 			<EquipDelay>0.03</EquipDelay>
 		</statBases>
@@ -2449,10 +2444,11 @@
 		</apparel>
 		<recipeMaker>
 			<researchPrerequisite>SSR_Research_BasicSpecialGarments</researchPrerequisite>
-			<skillRequirements>
-				<Crafting>5</Crafting>
-			</skillRequirements>
+			<displayPriority>205</displayPriority>
 		</recipeMaker>
+		<costList>
+			<SSR_Item_Graphene>3</SSR_Item_Graphene>
+		</costList>
 		<equippedStatOffsets>
 			<MechBandwidth>15</MechBandwidth>
 			<MeleeHitChance>5</MeleeHitChance>
