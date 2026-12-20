@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_Airframe_F15EX.label>F-15EX Eagle II fighter</SSR_Airframe_F15EX.label>
+  <SSR_Airframe_F15EX.description>A twin-seat, twin-engine fighter without conformal fuel tanks. Carries missiles and bombs on external stations. Can launch from a runway or an underground catapult.</SSR_Airframe_F15EX.description>
+  <SSR_Airframe_F15EX.slots.0.label>Power supply</SSR_Airframe_F15EX.slots.0.label>
+  <SSR_Airframe_F15EX.slots.1.label>Main engine</SSR_Airframe_F15EX.slots.1.label>
+  <SSR_Airframe_F15EX.slots.2.label>Avionics</SSR_Airframe_F15EX.slots.2.label>
+  <SSR_Airframe_F15EX.slots.3.label>Nose fire-control radar</SSR_Airframe_F15EX.slots.3.label>
+  <SSR_Airframe_F15EX.slots.4.label>Dorsal radar</SSR_Airframe_F15EX.slots.4.label>
+  <SSR_Airframe_F15EX.slots.5.label>Outer wing pylons</SSR_Airframe_F15EX.slots.5.label>
+  <SSR_Airframe_F15EX.slots.6.label>Protection</SSR_Airframe_F15EX.slots.6.label>
+  <SSR_Airframe_F15EX.slots.7.label>Inner heavy pylons</SSR_Airframe_F15EX.slots.7.label>
+  <SSR_Airframe_F15EX.liveries.0.label>Eagle II · two-tone ghost gray (42FS)</SSR_Airframe_F15EX.liveries.0.label>
+  <SSR_Airframe_F15EX.liveries.1.label>Eagle II · dark iron tactical</SSR_Airframe_F15EX.liveries.1.label>
+  <SSR_Airframe_E15_AWACS.label>E-15 Hawkeye early-warning aircraft</SSR_Airframe_E15_AWACS.label>
+  <SSR_Airframe_E15_AWACS.description>A fixed-wing patrol aircraft with a dorsal radar for long-range reconnaissance and counter-stealth detection.</SSR_Airframe_E15_AWACS.description>
+  <SSR_Airframe_E15_AWACS.slots.0.label>Power supply</SSR_Airframe_E15_AWACS.slots.0.label>
+  <SSR_Airframe_E15_AWACS.slots.1.label>Main engine</SSR_Airframe_E15_AWACS.slots.1.label>
+  <SSR_Airframe_E15_AWACS.slots.2.label>Avionics</SSR_Airframe_E15_AWACS.slots.2.label>
+  <SSR_Airframe_E15_AWACS.slots.3.label>Nose fire-control radar</SSR_Airframe_E15_AWACS.slots.3.label>
+  <SSR_Airframe_E15_AWACS.slots.4.label>Dorsal radar</SSR_Airframe_E15_AWACS.slots.4.label>
+  <SSR_Airframe_E15_AWACS.slots.5.label>Wing self-defense pylons</SSR_Airframe_E15_AWACS.slots.5.label>
+  <SSR_Airframe_E15_AWACS.slots.6.label>Protection</SSR_Airframe_E15_AWACS.slots.6.label>
+  <SSR_Airframe_E15_AWACS.liveries.0.label>Eagle II · dark iron tactical</SSR_Airframe_E15_AWACS.liveries.0.label>
+  <SSR_Airframe_E15_AWACS.liveries.1.label>Eagle II · two-tone ghost gray (42FS)</SSR_Airframe_E15_AWACS.liveries.1.label>
+  <SSR_Airframe_F35A.label>F-35A Lightning II stealth multirole fighter</SSR_Airframe_F35A.label>
+  <SSR_Airframe_F35A.description>A single-seat, conventional takeoff stealth fighter. Carries guided missiles and high-explosive bombs internally. Can launch from a runway or an underground catapult.</SSR_Airframe_F35A.description>
+  <SSR_Airframe_F35A.slots.0.label>Power supply</SSR_Airframe_F35A.slots.0.label>
+  <SSR_Airframe_F35A.slots.1.label>Main engine</SSR_Airframe_F35A.slots.1.label>
+  <SSR_Airframe_F35A.slots.2.label>Avionics</SSR_Airframe_F35A.slots.2.label>
+  <SSR_Airframe_F35A.slots.3.label>Nose fire-control radar</SSR_Airframe_F35A.slots.3.label>
+  <SSR_Airframe_F35A.slots.4.label>Dorsal radar</SSR_Airframe_F35A.slots.4.label>
+  <SSR_Airframe_F35A.slots.5.label>Main weapons bay</SSR_Airframe_F35A.slots.5.label>
+  <SSR_Airframe_F35A.slots.6.label>Protection</SSR_Airframe_F35A.slots.6.label>
+  <SSR_Airframe_F35A.slots.7.label>Heavy weapons bay</SSR_Airframe_F35A.slots.7.label>
+  <SSR_Airframe_F35A.liveries.0.label>Lightning II · stealth blue-gray</SSR_Airframe_F35A.liveries.0.label>
+  <SSR_Airframe_F35A.liveries.1.label>Lightning II · light air superiority gray</SSR_Airframe_F35A.liveries.1.label>
+  <SSR_Airframe_F35B.label>F-35B Lightning II vertical-lift fighter</SSR_Airframe_F35B.label>
+  <SSR_Airframe_F35B.description>A short-takeoff and vertical-landing variant. Its lift fan and three-bearing swivel nozzle allow hovering and direct hangar lift operations. Accepts wireless batteries.</SSR_Airframe_F35B.description>
+  <SSR_Airframe_F35B.slots.0.label>Power supply</SSR_Airframe_F35B.slots.0.label>
+  <SSR_Airframe_F35B.slots.1.label>Main engine</SSR_Airframe_F35B.slots.1.label>
+  <SSR_Airframe_F35B.slots.2.label>Avionics</SSR_Airframe_F35B.slots.2.label>
+  <SSR_Airframe_F35B.slots.3.label>Nose fire-control radar</SSR_Airframe_F35B.slots.3.label>
+  <SSR_Airframe_F35B.slots.4.label>Dorsal radar</SSR_Airframe_F35B.slots.4.label>
+  <SSR_Airframe_F35B.slots.5.label>Main weapons bay</SSR_Airframe_F35B.slots.5.label>
+  <SSR_Airframe_F35B.slots.6.label>Protection</SSR_Airframe_F35B.slots.6.label>
+  <SSR_Airframe_F35B.liveries.0.label>Lightning II · stealth blue-gray</SSR_Airframe_F35B.liveries.0.label>
+  <SSR_Airframe_F35B.liveries.1.label>Lightning II · light air superiority gray</SSR_Airframe_F35B.liveries.1.label>
+</LanguageData>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <WorldObjectDef>
+        <defName>SSR_WorldObject_AircraftSquadron</defName>
+        <label>航空编队</label>
+        <worldObjectClass>SSR.Combat.Aviation.WorldObject_AircraftSquadron</worldObjectClass>
+        <useDynamicDrawer>true</useDynamicDrawer>
+        <canHaveMap>false</canHaveMap>
+        <canHaveFaction>true</canHaveFaction>
+        <selectable>true</selectable>
+        <texture>Things/Aviation/F15E_North</texture>
+        <expandingIcon>true</expandingIcon>
+        <expandingIconTexture>Things/Aviation/F15E_North</expandingIconTexture>
+        <expandingIconPriority>85</expandingIconPriority>
+        <rotateGraphicWhenTraveling>false</rotateGraphicWhenTraveling>
+    </WorldObjectDef>
+
+    <GenStepDef>
+        <defName>SSR_GenStep_AircraftCrashSite</defName>
+        <order>1490</order>
+        <genStep Class="SSR.Combat.Aviation.GenStep_AircraftCrashSite" />
+    </GenStepDef>
+
+    <WorldObjectDef>
+        <defName>SSR_WorldObject_AircraftCrashSite</defName>
+        <label>航空坠毁点</label>
+        <worldObjectClass>SSR.Combat.Aviation.WorldObject_AircraftCrashSite</worldObjectClass>
+        <useDynamicDrawer>true</useDynamicDrawer>
+        <canHaveMap>true</canHaveMap>
+        <canHaveFaction>true</canHaveFaction>
+        <selectable>true</selectable>
+        <texture>World/WorldObjects/Ambush</texture>
+        <expandingIcon>true</expandingIcon>
+        <expandingIconTexture>World/WorldObjects/Expanding/Sites/DownedRefugee</expandingIconTexture>
+        <expandingIconPriority>85</expandingIconPriority>
+        <rotateGraphicWhenTraveling>false</rotateGraphicWhenTraveling>
+    </WorldObjectDef>
+
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_Job_BoardAircraft.reportString>正在登上 TargetA。</SSR_Job_BoardAircraft.reportString>
+  <SSR_Job_DeliverHangarSupplies.reportString>正在向 TargetB 运送 TargetA。</SSR_Job_DeliverHangarSupplies.reportString>
+  <SSR_Job_RefuelAircraft.reportString>正在用 TargetB 为 TargetA 加油。</SSR_Job_RefuelAircraft.reportString>
+  <SSR_Job_TowAircraft.reportString>正在将 TargetA 拖往 TargetB。</SSR_Job_TowAircraft.reportString>
+  <SSR_Job_RearmAircraft.reportString>正在为 TargetA 装卸弹药与货物。</SSR_Job_RearmAircraft.reportString>
+  <SSR_Job_RepairAircraft.reportString>正在维修 TargetA。</SSR_Job_RepairAircraft.reportString>
+</LanguageData>

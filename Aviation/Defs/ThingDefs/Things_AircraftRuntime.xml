@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>SSR_ParkedAircraft</defName>
+        <label>停放的飞行器</label>
+        <description>停在地面的飞行器。选中殖民者后右键点击机身登机。</description>
+        <thingClass>SSR.Combat.Aviation.Building_ParkedAircraft</thingClass>
+        <category>Building</category>
+        <size>(5,7)</size>
+        <rotatable>true</rotatable>
+        <selectable>true</selectable>
+        <tickerType>Normal</tickerType>
+        <drawerType>RealtimeOnly</drawerType>
+        <isSaveable>true</isSaveable>
+        <passability>Impassable</passability>
+        <fillPercent>0.5</fillPercent>
+        <graphicData>
+            <texPath>Things/Aviation/F15E_North</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(7,7)</drawSize>
+        </graphicData>
+        <uiIconPath>Things/Aviation/F15E_Isometric</uiIconPath>
+        <statBases>
+            <MaxHitPoints>1000</MaxHitPoints>
+            <Flammability>0</Flammability>
+            <MarketValue>0</MarketValue>
+        </statBases>
+        <building>
+            <isEdifice>true</isEdifice>
+            <deconstructible>false</deconstructible>
+        </building>
+    </ThingDef>
+
+    <ThingDef>
+        <defName>SSR_AircraftFlyer</defName>
+        <label>飞行器</label>
+        <description>正在滑行或飞行的飞机。可选择目的地、盘旋中心和降落点。</description>
+        <thingClass>SSR.Combat.Aviation.AircraftFlyer</thingClass>
+        <category>Ethereal</category>
+        <size>(1,1)</size>
+        <selectable>true</selectable>
+        <hasCustomRectForSelector>true</hasCustomRectForSelector>
+        <tickerType>Normal</tickerType>
+        <drawerType>RealtimeOnly</drawerType>
+        <isSaveable>true</isSaveable>
+        <useHitPoints>false</useHitPoints>
+        <passability>Standable</passability>
+        <altitudeLayer>BuildingOnTop</altitudeLayer>
+        <graphicData>
+            <texPath>Things/Aviation/F15E_North</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(7,7)</drawSize>
+        </graphicData>
+        <uiIconPath>Things/Aviation/F15E_Isometric</uiIconPath>
+        <statBases>
+            <Flammability>0</Flammability>
+            <MarketValue>0</MarketValue>
+        </statBases>
+    </ThingDef>
+
+    <ThingDef ParentName="ChunkBase">
+        <defName>SSR_AircraftWreck</defName>
+        <label>飞行器残骸</label>
+        <description>熔化断裂的金属、复合材料和管线缠成的残块，曾是某架飞行器的一部分。可在电熔炉中回收钢铁和零部件。</description>
+        <graphicData>
+            <texPath>Things/Item/Chunk/ChunkSlag</texPath>
+            <graphicClass>Graphic_Random</graphicClass>
+            <color>(165,161,156)</color>
+        </graphicData>
+        <statBases>
+            <Mass>10</Mass>
+        </statBases>
+        <soundDrop>ChunkSlag_Drop</soundDrop>
+        <thingCategories>
+            <li>Chunks</li>
+        </thingCategories>
+        <smeltable>true</smeltable>
+        <smeltProducts>
+            <Steel>12</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+        </smeltProducts>
+    </ThingDef>
+
+</Defs>

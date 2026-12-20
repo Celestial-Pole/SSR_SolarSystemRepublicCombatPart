@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <TerrainDef ParentName="FloorBase">
+        <defName>SSR_RunwayTile</defName>
+        <label>跑道铺装砖</label>
+        <description>平整耐磨的钢制机场道面，可成片铺设或拆除。</description>
+        <designationCategory>SSR_Aviation</designationCategory>
+        <texturePath>Things/Aviation/RunwayTile</texturePath>
+        <edgeType>Hard</edgeType>
+        <pathCost>0</pathCost>
+        <renderPrecedence>245</renderPrecedence>
+        <statBases>
+            <WorkToBuild>80</WorkToBuild>
+            <Flammability>0</Flammability>
+        </statBases>
+        <costList>
+            <Steel>2</Steel>
+        </costList>
+    </TerrainDef>
+
+</Defs>

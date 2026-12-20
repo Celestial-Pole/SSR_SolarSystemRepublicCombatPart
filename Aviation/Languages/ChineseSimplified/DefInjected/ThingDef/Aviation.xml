@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_ParkedAircraft.label>停放的飞行器</SSR_ParkedAircraft.label>
+  <SSR_ParkedAircraft.description>停在地面的飞行器。选中殖民者后右键点击机身登机。</SSR_ParkedAircraft.description>
+  <SSR_AircraftFlyer.label>飞行器</SSR_AircraftFlyer.label>
+  <SSR_AircraftFlyer.description>正在滑行或飞行的飞机。可选择目的地、盘旋中心和降落点。</SSR_AircraftFlyer.description>
+  <SSR_Ammo_AIM120D.label>AIM-120D 空空导弹</SSR_Ammo_AIM120D.label>
+  <SSR_Ammo_AIM120D.description>航空挂架与区域防空发射位使用的主动制导对空弹。</SSR_Ammo_AIM120D.description>
+  <SSR_Projectile_AIM120D.label>AIM-120D 空空导弹</SSR_Projectile_AIM120D.label>
+  <SSR_AircraftParkingSpot.label>露天停机泊位</SSR_AircraftParkingSpot.label>
+  <SSR_AircraftParkingSpot.description>标记停机位置与机头朝向，可指定专属飞机并设置往返跑道的滑行路线。</SSR_AircraftParkingSpot.description>
+  <SSR_HangarDoor_Small.label>小型机库门</SSR_HangarDoor_Small.label>
+  <SSR_HangarDoor_Small.description>净宽7格，需两端墙体支撑。飞机接近时自动开启，机身通过后再关闭。</SSR_HangarDoor_Small.description>
+  <SSR_HangarDoor_Medium.label>中型机库门</SSR_HangarDoor_Medium.label>
+  <SSR_HangarDoor_Medium.description>净宽9格，需两端墙体支撑。飞机接近时自动开启，机身通过后再关闭。</SSR_HangarDoor_Medium.description>
+  <SSR_HangarDoor_Large.label>大型机库门</SSR_HangarDoor_Large.label>
+  <SSR_HangarDoor_Large.description>净宽13格，需两端墙体支撑。飞机接近时自动开启，机身通过后再关闭。</SSR_HangarDoor_Large.description>
+  <SSR_AircraftGantry.label>航空装配天车</SSR_AircraftGantry.label>
+  <SSR_AircraftGantry.description>控制台位于东南角。四角立柱之间留有七格见方的工作区，可组装新机或改装停在中央的飞机。</SSR_AircraftGantry.description>
+  <SSR_RunwayArrestor.label>跑道端头与阻拦索</SSR_RunwayArrestor.label>
+  <SSR_RunwayArrestor.description>沿朝向划定露天跑道，调节长度和宽度并管理排队起降。完好且启用的阻拦索可缩短降落滑跑距离。</SSR_RunwayArrestor.description>
+  <SSR_HangarLift.label>地下格纳库升降井</SSR_HangarLift.label>
+  <SSR_HangarLift.description>转运停放的飞机，供垂直起降机直接出击或返回地下。没有火星仓储时，搬运工从这里交付整备物资。</SSR_HangarLift.description>
+  <SSR_HangarCatapult.label>地下固定翼弹射口</SSR_HangarCatapult.label>
+  <SSR_HangarCatapult.description>仅供非母舰级固定翼飞机单向起飞。返航时需要使用地面跑道和升降井。</SSR_HangarCatapult.description>
+  <SSR_TwinAATurret.label>双联高射防空塔</SSR_TwinAATurret.label>
+  <SSR_TwinAATurret.description>自动跟踪射程和高度范围内的敌机。反隐探测能力受目标距离和干扰影响。</SSR_TwinAATurret.description>
+  <SSR_Ammo_AerialBomb_HE.label>高爆航空炸弹</SSR_Ammo_AerialBomb_HE.label>
+  <SSR_Ammo_AerialBomb_HE.description>挂载于 BRU-61 航弹挂架，飞掠时向指定地格投放。</SSR_Ammo_AerialBomb_HE.description>
+  <SSR_Proj_AerialBomb_HE.label>高爆航弹</SSR_Proj_AerialBomb_HE.label>
+  <SSR_Proj_AntiAir_Shell.label>防空炮弹</SSR_Proj_AntiAir_Shell.label>
+  <SSR_AircraftWreck.label>飞行器残骸</SSR_AircraftWreck.label>
+  <SSR_AircraftWreck.description>熔化断裂的金属、复合材料和管线缠成的残块，曾是某架飞行器的一部分。可在电熔炉中回收钢铁和零部件。</SSR_AircraftWreck.description>
+    <SSR_AirTrafficControl.label>空中管制台</SSR_AirTrafficControl.label>
+    <SSR_AirTrafficControl.description>为基地提供远程预警、领空设置和待命拦截调度。断电后不再工作，但不会阻止人工指挥飞机起降。</SSR_AirTrafficControl.description>
+    <SSR_Ammo_Standoff.label>防区外对地导弹</SSR_Ammo_Standoff.label>
+    <SSR_Ammo_Standoff.description>挂在外侧挂点。可从世界航线上发射，也可进图进行对地打击。</SSR_Ammo_Standoff.description>
+    <SSR_Projectile_Standoff.label>防区外对地导弹</SSR_Projectile_Standoff.label>
+    <SSR_RegionalAirDefense.label>区域防空导弹站</SSR_RegionalAirDefense.label>
+    <SSR_RegionalAirDefense.description>向被己方雷达发现的敌机发射实弹，或优先拦截在途导弹。只参与世界层防空，断电后停止工作。</SSR_RegionalAirDefense.description>
+    <SSR_RegionalAirDefense.comps.CompRefuelable.fuelLabel>对空导弹</SSR_RegionalAirDefense.comps.CompRefuelable.fuelLabel>
+    <SSR_RegionalAirDefense.comps.CompRefuelable.fuelGizmoLabel>导弹库存</SSR_RegionalAirDefense.comps.CompRefuelable.fuelGizmoLabel>
+  <SSR_Ammo_AIM9M.label>AIM-9M 红外格斗导弹</SSR_Ammo_AIM9M.label>
+  <SSR_Ammo_AIM9M.description>近距空战使用的红外制导导弹。</SSR_Ammo_AIM9M.description>
+  <SSR_Projectile_AIM9M.label>AIM-9M 红外格斗导弹</SSR_Projectile_AIM9M.label>
+</LanguageData>

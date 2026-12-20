@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <AK_DLL.AssetDef>
+    <defName>SSR_Asset_Windows_Aviation_Common</defName>
+    <modID>SSR.Combat</modID>
+    <assetBundle>Windows/ssr_aviation_common</assetBundle>
+  </AK_DLL.AssetDef>
+
+  <AK_DLL.AssetDef>
+    <defName>SSR_Asset_Windows_Aviation_F15EX</defName>
+    <modID>SSR.Combat</modID>
+    <assetBundle>Windows/ssr_aviation_f15ex</assetBundle>
+  </AK_DLL.AssetDef>
+
+  <AK_DLL.AssetDef>
+    <defName>SSR_Asset_Windows_Aviation_F35</defName>
+    <modID>SSR.Combat</modID>
+    <assetBundle>Windows/ssr_aviation_f35</assetBundle>
+  </AK_DLL.AssetDef>
+
+</Defs>

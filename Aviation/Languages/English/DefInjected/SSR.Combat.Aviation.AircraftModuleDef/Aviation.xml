@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_AircraftModule_FuelTank.label>aircraft fuel tank</SSR_AircraftModule_FuelTank.label>
+  <SSR_AircraftModule_FuelTank.description>Stores energy as chemfuel. Uses whole units of spare chemfuel carried in the hold.</SSR_AircraftModule_FuelTank.description>
+  <SSR_AircraftModule_WirelessBattery.label>wireless high-density battery</SSR_AircraftModule_WirelessBattery.label>
+  <SSR_AircraftModule_WirelessBattery.description>Receives power from a wireless transmitter while parked, in flight or hovering over a covered map.</SSR_AircraftModule_WirelessBattery.description>
+  <SSR_AircraftModule_FusionReactor.label>miniature fusion reactor</SSR_AircraftModule_FusionReactor.label>
+  <SSR_AircraftModule_FusionReactor.description>Recharges the aircraft without a ground transmitter.</SSR_AircraftModule_FusionReactor.description>
+  <SSR_AircraftModule_F110.label>twin F110-GE-129 afterburning turbofans</SSR_AircraftModule_F110.label>
+  <SSR_AircraftModule_F110.description>Fixed-wing propulsion. The aircraft maintains forward speed and circles after reaching its destination.</SSR_AircraftModule_F110.description>
+  <SSR_AircraftModule_F135.label>F135-PW-100 afterburning turbofan</SSR_AircraftModule_F135.label>
+  <SSR_AircraftModule_F135.description>A single engine for the conventional Lightning II. The nozzle contracts at military power and opens under afterburner.</SSR_AircraftModule_F135.description>
+  <SSR_AircraftModule_VectorThrust.label>vectored lift conversion</SSR_AircraftModule_VectorThrust.label>
+  <SSR_AircraftModule_VectorThrust.description>Enables vertical takeoff and hovering. Hovering consumes energy.</SSR_AircraftModule_VectorThrust.description>
+  <SSR_AircraftModule_TacticalAvionics.label>crewed tactical avionics</SSR_AircraftModule_TacticalAvionics.label>
+  <SSR_AircraftModule_TacticalAvionics.description>Requires at least one able pilot on board. Seating capacity depends on the airframe.</SSR_AircraftModule_TacticalAvionics.description>
+  <SSR_AircraftModule_UnmannedAvionics.label>autonomous flight computer</SSR_AircraftModule_UnmannedAvionics.label>
+  <SSR_AircraftModule_UnmannedAvionics.description>Allows takeoff without a pilot on board.</SSR_AircraftModule_UnmannedAvionics.description>
+  <SSR_AircraftModule_NoseRadar.label>nose-mounted fire-control radar</SSR_AircraftModule_NoseRadar.label>
+  <SSR_AircraftModule_NoseRadar.description>A forward-mounted sensor for standard detection duties.</SSR_AircraftModule_NoseRadar.description>
+  <SSR_AircraftModule_DorsalRadar.label>dorsal early-warning radar</SSR_AircraftModule_DorsalRadar.label>
+  <SSR_AircraftModule_DorsalRadar.description>Extends detection range. The dorsal disc disappears if the radar is removed or destroyed.</SSR_AircraftModule_DorsalRadar.description>
+  <SSR_AircraftModule_LAU129.label>LAU-129 missile launcher (AIM-120D)</SSR_AircraftModule_LAU129.label>
+  <SSR_AircraftModule_LAU129.description>Engages aircraft and incoming missiles, not ground targets.</SSR_AircraftModule_LAU129.description>
+  <SSR_AircraftModule_TitaniumArmor.label>composite titanium armor</SSR_AircraftModule_TitaniumArmor.label>
+  <SSR_AircraftModule_TitaniumArmor.description>Reduces incoming damage while intact.</SSR_AircraftModule_TitaniumArmor.description>
+  <SSR_AircraftModule_BRU61.label>BRU-61 bomb rack (HE)</SSR_AircraftModule_BRU61.label>
+  <SSR_AircraftModule_BRU61.description>Releases bombs on a fixed-wing attack pass.</SSR_AircraftModule_BRU61.description>
+  <SSR_AircraftModule_OpticalStealthPod.label>optical stealth and electronic warfare pod</SSR_AircraftModule_OpticalStealthPod.label>
+  <SSR_AircraftModule_OpticalStealthPod.description>Makes the aircraft harder to lock on to. Advanced sensors may still detect it at close range.</SSR_AircraftModule_OpticalStealthPod.description>
+    <SSR_AircraftModule_ADU578.label>ADU-578 standoff missile rack</SSR_AircraftModule_ADU578.label>
+    <SSR_AircraftModule_ADU578.description>Delivers a strike to designated ground coordinates. Cannot engage aircraft.</SSR_AircraftModule_ADU578.description>
+  <SSR_AircraftModule_LAU7.label>LAU-7 missile launcher (AIM-9M)</SSR_AircraftModule_LAU7.label>
+  <SSR_AircraftModule_LAU7.description>Short-range infrared missiles track independently after launch.</SSR_AircraftModule_LAU7.description>
+</LanguageData>

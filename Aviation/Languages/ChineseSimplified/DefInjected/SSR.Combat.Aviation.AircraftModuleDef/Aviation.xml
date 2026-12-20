@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_AircraftModule_FuelTank.label>航空化合燃油箱</SSR_AircraftModule_FuelTank.label>
+  <SSR_AircraftModule_FuelTank.description>使用化合燃料储能。机舱中的备用燃料可按整件补充。</SSR_AircraftModule_FuelTank.description>
+  <SSR_AircraftModule_WirelessBattery.label>高密度无线接收电池组</SSR_AircraftModule_WirelessBattery.label>
+  <SSR_AircraftModule_WirelessBattery.description>在无线输电塔覆盖的地图内，停放、飞行与悬停时均可接收电力。</SSR_AircraftModule_WirelessBattery.description>
+  <SSR_AircraftModule_FusionReactor.label>微型聚变自持反应堆</SSR_AircraftModule_FusionReactor.label>
+  <SSR_AircraftModule_FusionReactor.description>持续为飞机的储能池补充能量，无需地面输电塔。</SSR_AircraftModule_FusionReactor.description>
+  <SSR_AircraftModule_F110.label>F110-GE-129 双发加力涡扇引擎</SSR_AircraftModule_F110.label>
+  <SSR_AircraftModule_F110.description>固定翼双发推进模块。飞抵目标后保持巡航速度绕点盘旋。</SSR_AircraftModule_F110.description>
+  <SSR_AircraftModule_F135.label>F135-PW-100 单发加力涡扇引擎</SSR_AircraftModule_F135.label>
+  <SSR_AircraftModule_F135.description>为常规起降型闪电 II 提供推力。军用推力下喷口收敛，加力时向外张开。</SSR_AircraftModule_F135.description>
+  <SSR_AircraftModule_VectorThrust.label>矢量悬停推进改件</SSR_AircraftModule_VectorThrust.label>
+  <SSR_AircraftModule_VectorThrust.description>允许垂直起飞和定点悬停，持续悬停时消耗更多能源。</SSR_AircraftModule_VectorThrust.description>
+  <SSR_AircraftModule_TacticalAvionics.label>有人战术航电</SSR_AircraftModule_TacticalAvionics.label>
+  <SSR_AircraftModule_TacticalAvionics.description>需要至少一名具备行动能力的驾驶员登机。乘员上限由机型决定。</SSR_AircraftModule_TacticalAvionics.description>
+  <SSR_AircraftModule_UnmannedAvionics.label>无人自主飞控核心</SSR_AircraftModule_UnmannedAvionics.label>
+  <SSR_AircraftModule_UnmannedAvionics.description>允许机体在没有驾驶员登机的情况下起飞。</SSR_AircraftModule_UnmannedAvionics.description>
+  <SSR_AircraftModule_NoseRadar.label>机鼻火控雷达</SSR_AircraftModule_NoseRadar.label>
+  <SSR_AircraftModule_NoseRadar.description>安装在机鼻的常规探测器。</SSR_AircraftModule_NoseRadar.description>
+  <SSR_AircraftModule_DorsalRadar.label>机背圆盘预警雷达罩</SSR_AircraftModule_DorsalRadar.label>
+  <SSR_AircraftModule_DorsalRadar.description>扩展探测范围。拆下或损毁后，机背圆盘不再显示。</SSR_AircraftModule_DorsalRadar.description>
+  <SSR_AircraftModule_LAU129.label>LAU-129 导弹发射架（AIM-120D）</SSR_AircraftModule_LAU129.label>
+  <SSR_AircraftModule_LAU129.description>用于超视距空战和拦截空中来弹，不能攻击地面。</SSR_AircraftModule_LAU129.description>
+  <SSR_AircraftModule_TitaniumArmor.label>复合钛合金机身装甲</SSR_AircraftModule_TitaniumArmor.label>
+  <SSR_AircraftModule_TitaniumArmor.description>装配后提高机体防护，模块损毁后不再提供减伤。</SSR_AircraftModule_TitaniumArmor.description>
+  <SSR_AircraftModule_BRU61.label>BRU-61 航弹挂架（高爆）</SSR_AircraftModule_BRU61.label>
+  <SSR_AircraftModule_BRU61.description>固定翼飞掠时向地面目标投放高爆航弹。</SSR_AircraftModule_BRU61.description>
+  <SSR_AircraftModule_OpticalStealthPod.label>光学隐身与电子对抗舱</SSR_AircraftModule_OpticalStealthPod.label>
+  <SSR_AircraftModule_OpticalStealthPod.description>降低敌方对飞机的锁定能力。近距离高等级探测器仍能发现飞机。</SSR_AircraftModule_OpticalStealthPod.description>
+    <SSR_AircraftModule_ADU578.label>ADU-578 导弹挂架（防区外对地）</SSR_AircraftModule_ADU578.label>
+    <SSR_AircraftModule_ADU578.description>为已指定的地面坐标提供远程精确打击，不能攻击飞机。</SSR_AircraftModule_ADU578.description>
+  <SSR_AircraftModule_LAU7.label>LAU-7 导弹发射架（AIM-9M）</SSR_AircraftModule_LAU7.label>
+  <SSR_AircraftModule_LAU7.description>近距红外制导导弹，发射后自主追踪目标，不需要持续雷达引导。</SSR_AircraftModule_LAU7.description>
+</LanguageData>

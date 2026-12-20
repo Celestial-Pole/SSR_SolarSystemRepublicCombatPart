@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_WorkGiver_DeliverHangarSupplies.label>deliver hangar supplies</SSR_WorkGiver_DeliverHangarSupplies.label>
+  <SSR_WorkGiver_DeliverHangarSupplies.verb>deliver hangar supplies</SSR_WorkGiver_DeliverHangarSupplies.verb>
+  <SSR_WorkGiver_DeliverHangarSupplies.gerund>delivering hangar supplies</SSR_WorkGiver_DeliverHangarSupplies.gerund>
+  <SSR_WorkGiver_RefuelAircraft.label>refuel parked aircraft</SSR_WorkGiver_RefuelAircraft.label>
+  <SSR_WorkGiver_RefuelAircraft.verb>refuel aircraft</SSR_WorkGiver_RefuelAircraft.verb>
+  <SSR_WorkGiver_RefuelAircraft.gerund>refueling aircraft</SSR_WorkGiver_RefuelAircraft.gerund>
+  <SSR_WorkGiver_TowAircraft.label>tow parked aircraft</SSR_WorkGiver_TowAircraft.label>
+  <SSR_WorkGiver_TowAircraft.verb>tow aircraft</SSR_WorkGiver_TowAircraft.verb>
+  <SSR_WorkGiver_TowAircraft.gerund>tow aircraft</SSR_WorkGiver_TowAircraft.gerund>
+  <SSR_WorkGiver_RearmAircraft.label>handle aircraft ammunition and cargo</SSR_WorkGiver_RearmAircraft.label>
+  <SSR_WorkGiver_RearmAircraft.verb>load or unload aircraft</SSR_WorkGiver_RearmAircraft.verb>
+  <SSR_WorkGiver_RearmAircraft.gerund>load or unload aircraft</SSR_WorkGiver_RearmAircraft.gerund>
+  <SSR_WorkGiver_RepairAircraft.label>repair airframes and damaged modules</SSR_WorkGiver_RepairAircraft.label>
+  <SSR_WorkGiver_RepairAircraft.verb>repair aircraft</SSR_WorkGiver_RepairAircraft.verb>
+  <SSR_WorkGiver_RepairAircraft.gerund>repair aircraft</SSR_WorkGiver_RepairAircraft.gerund>
+</LanguageData>

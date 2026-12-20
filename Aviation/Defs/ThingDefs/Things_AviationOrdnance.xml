@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="ResourceBase">
+        <defName>SSR_Ammo_AIM120D</defName>
+        <label>AIM-120D 空空导弹</label>
+        <description>航空挂架与区域防空发射位使用的主动制导对空弹。</description>
+        <graphicData>
+            <texPath>Things/Aviation/AIM120D_Isometric</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <thingCategories>
+            <li>Manufactured</li>
+        </thingCategories>
+        <stackLimit>6</stackLimit>
+        <statBases>
+            <Mass>25</Mass>
+            <MaxHitPoints>100</MaxHitPoints>
+            <MarketValue>120</MarketValue>
+        </statBases>
+    </ThingDef>
+
+    <ThingDef ParentName="ResourceBase">
+        <defName>SSR_Ammo_AIM9M</defName>
+        <label>AIM-9M 红外格斗导弹</label>
+        <description>近距空战使用的红外制导导弹。</description>
+        <graphicData>
+            <texPath>Things/Aviation/AIM9M_Isometric</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <thingCategories>
+            <li>Manufactured</li>
+        </thingCategories>
+        <stackLimit>6</stackLimit>
+        <statBases>
+            <Mass>12</Mass>
+            <MaxHitPoints>100</MaxHitPoints>
+            <MarketValue>60</MarketValue>
+        </statBases>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>SSR_Projectile_AIM120D</defName>
+        <label>AIM-120D 空空导弹</label>
+        <graphicData>
+            <texPath>Things/Aviation/AIM120D_North</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1.46,1.46)</drawSize>
+        </graphicData>
+        <projectile>
+            <damageDef>Bomb</damageDef>
+            <damageAmountBase>130</damageAmountBase>
+            <speed>65</speed>
+            <explosionRadius>1.8</explosionRadius>
+        </projectile>
+        <thingClass>SSR.Combat.Aviation.Projectile_Aviation</thingClass>
+        <drawerType>RealtimeOnly</drawerType>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>SSR_Projectile_AIM9M</defName>
+        <label>AIM-9M 红外格斗导弹</label>
+        <graphicData>
+            <texPath>Things/Aviation/AIM9M_North</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1.15,1.15)</drawSize>
+        </graphicData>
+        <projectile>
+            <damageDef>Bomb</damageDef>
+            <damageAmountBase>90</damageAmountBase>
+            <speed>70</speed>
+            <explosionRadius>1.1</explosionRadius>
+        </projectile>
+        <thingClass>SSR.Combat.Aviation.Projectile_Aviation</thingClass>
+        <drawerType>RealtimeOnly</drawerType>
+    </ThingDef>
+
+    <ThingDef ParentName="ResourceBase">
+        <defName>SSR_Ammo_AerialBomb_HE</defName>
+        <label>高爆航空炸弹</label>
+        <description>挂载于 BRU-61 航弹挂架，飞掠时向指定地格投放。</description>
+        <graphicData>
+            <texPath>Things/Aviation/F15E_Bomb_Isometric</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <thingCategories>
+            <li>Manufactured</li>
+        </thingCategories>
+        <stackLimit>4</stackLimit>
+        <statBases>
+            <Mass>45</Mass>
+            <MaxHitPoints>100</MaxHitPoints>
+            <MarketValue>95</MarketValue>
+        </statBases>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>SSR_Proj_AerialBomb_HE</defName>
+        <label>高爆航弹</label>
+        <graphicData>
+            <texPath>Things/Aviation/F15E_Bomb_North</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1.06,1.06)</drawSize>
+        </graphicData>
+        <projectile>
+            <damageDef>Bomb</damageDef>
+            <damageAmountBase>280</damageAmountBase>
+            <flyOverhead>true</flyOverhead>
+            <speed>36</speed>
+            <explosionRadius>3.8</explosionRadius>
+        </projectile>
+        <thingClass>SSR.Combat.Aviation.Projectile_Aviation</thingClass>
+        <drawerType>RealtimeOnly</drawerType>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>SSR_Proj_AntiAir_Shell</defName>
+        <label>防空炮弹</label>
+        <graphicData>
+            <texPath>Things/Aviation/F15E_Missile_North</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(0.45,0.45)</drawSize>
+        </graphicData>
+        <projectile>
+            <damageDef>Bomb</damageDef>
+            <damageAmountBase>36</damageAmountBase>
+            <speed>70</speed>
+            <explosionRadius>1.6</explosionRadius>
+        </projectile>
+        <thingClass>SSR.Combat.Aviation.Projectile_Aviation</thingClass>
+        <drawerType>RealtimeOnly</drawerType>
+    </ThingDef>
+
+    <ThingDef ParentName="ResourceBase">
+        <defName>SSR_Ammo_Standoff</defName>
+        <label>防区外对地导弹</label>
+        <description>挂在外侧挂点。可从世界航线上发射，也可进图进行对地打击。</description>
+        <graphicData>
+            <texPath>Things/Aviation/AirMissile_Isometric</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <thingCategories>
+            <li>Manufactured</li>
+        </thingCategories>
+        <stackLimit>6</stackLimit>
+        <statBases>
+            <Mass>38</Mass>
+            <MaxHitPoints>100</MaxHitPoints>
+            <MarketValue>120</MarketValue>
+        </statBases>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>SSR_Projectile_Standoff</defName>
+        <label>防区外对地导弹</label>
+        <graphicData>
+            <texPath>Things/Aviation/F15E_Missile_North</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1.46,1.46)</drawSize>
+        </graphicData>
+        <projectile>
+            <damageDef>Bomb</damageDef>
+            <damageAmountBase>95</damageAmountBase>
+            <speed>65</speed>
+            <explosionRadius>3.8</explosionRadius>
+        </projectile>
+        <thingClass>SSR.Combat.Aviation.Projectile_Aviation</thingClass>
+        <drawerType>RealtimeOnly</drawerType>
+    </ThingDef>
+
+</Defs>

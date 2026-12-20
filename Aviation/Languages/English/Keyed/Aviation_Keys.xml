@@ -1,0 +1,752 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SSRA_CancelOrder>Cancel order</SSRA_CancelOrder>
+    <SSRA_AssemblyAndRefit>Build or refit aircraft</SSRA_AssemblyAndRefit>
+    <SSRA_DeliveryBlocked>Aircraft ready. Clear the center of the work area for delivery.</SSRA_DeliveryBlocked>
+    <SSRA_AwaitingClearance>Assembly complete. Waiting for a clear work area.</SSRA_AwaitingClearance>
+    <SSRA_AssemblyProgress>Assembly progress: {0}</SSRA_AssemblyProgress>
+    <SSRA_AwaitingMaterials>Waiting for assembly materials</SSRA_AwaitingMaterials>
+    <SSRA_GantryIdle>Gantry idle</SSRA_GantryIdle>
+    <SSRA_AirframeTooLarge>The airframe is too large for this gantry.</SSRA_AirframeTooLarge>
+    <SSRA_WorkAreaOutsideMap>The work area extends beyond the map.</SSRA_WorkAreaOutsideMap>
+    <SSRA_ClearBlueprints>Remove blueprints and unfinished structures from the work area first.</SSRA_ClearBlueprints>
+    <SSRA_ClearBuildings>Move buildings and people out of the work area.</SSRA_ClearBuildings>
+    <SSRA_ClearItems>Haul items away from the work area first.</SSRA_ClearItems>
+    <SSRA_InvalidParkingArea>Cannot park this aircraft here. Check the terrain and parked aircraft definition.</SSRA_InvalidParkingArea>
+    <SSRA_CheckSlots>Check all airframe slots.</SSRA_CheckSlots>
+    <SSRA_MissingSlot>Missing slot: {0}</SSRA_MissingSlot>
+    <SSRA_RequiredSlot>Required module: {0}</SSRA_RequiredSlot>
+    <SSRA_WrongSlot>Incompatible module for slot: {0}</SSRA_WrongSlot>
+    <SSRA_UnmannedUnsupported>This airframe does not support unmanned avionics.</SSRA_UnmannedUnsupported>
+    <SSRA_GantryBusy>The gantry is busy or no longer on the map.</SSRA_GantryBusy>
+    <SSRA_DeliverFirst>Deliver the completed aircraft first.</SSRA_DeliverFirst>
+    <SSRA_MissingSupplyComp>The gantry has no material supply component.</SSRA_MissingSupplyComp>
+    <SSRA_SelectAirframe>Select an airframe.</SSRA_SelectAirframe>
+    <SSRA_RefitTargetGone>The aircraft has left the work area.</SSRA_RefitTargetGone>
+    <SSRA_RefitOwnOnly>Only your own aircraft in the work area can be refitted.</SSRA_RefitOwnOnly>
+    <SSRA_CannotChangeAirframe>Cannot change the airframe during a refit.</SSRA_CannotChangeAirframe>
+    <SSRA_MoveAircraftFirst>Move the aircraft out of the work area before starting a new build.</SSRA_MoveAircraftFirst>
+    <SSRA_LiveryUnavailable>The selected livery is unavailable.</SSRA_LiveryUnavailable>
+    <SSRA_RefitCancelled>Aircraft gone or destroyed. Refit cancelled and delivered materials returned.</SSRA_RefitCancelled>
+    <SSRA_ClearGantry>Aircraft ready. Clear the center of the gantry.</SSRA_ClearGantry>
+    <SSRA_RefitCostChanged>Refit costs have changed. Materials returned. Choose a new loadout.</SSRA_RefitCostChanged>
+    <SSRA_NoReturnSpace>No room for returned materials. Clear some space before dismantling the gantry.</SSRA_NoReturnSpace>
+    <SSRA_GantryOutsideMap>The gantry extends beyond the map.</SSRA_GantryOutsideMap>
+    <SSRA_InvalidSupportTerrain>The terrain cannot support a gantry column or console here.</SSRA_InvalidSupportTerrain>
+    <SSRA_ColumnsOverlap>Gantry columns overlap.</SSRA_ColumnsOverlap>
+    <SSRA_GantryObstructed>A gantry column or console overlaps a building.</SSRA_GantryObstructed>
+    <SSRA_OverlapsSupport>This would overlap a gantry column or console.</SSRA_OverlapsSupport>
+    <SSRA_PublicSpotFree>Shared parking: vacant</SSRA_PublicSpotFree>
+    <SSRA_PublicSpot>Shared parking: {0}</SSRA_PublicSpot>
+    <SSRA_AssignedAircraft>Assigned aircraft: {0}</SSRA_AssignedAircraft>
+    <SSRA_AssignedAway>\nAssigned aircraft absent</SSRA_AssignedAway>
+    <SSRA_AssignedPresent>\nAssigned aircraft parked</SSRA_AssignedPresent>
+    <SSRA_OtherOccupant>\nOccupied by: {0}</SSRA_OtherOccupant>
+    <SSRA_AssignAircraft>Assign aircraft</SSRA_AssignAircraft>
+    <SSRA_ClearAssignment>Clear assignment</SSRA_ClearAssignment>
+    <SSRA_DoorNeedsWalls>The hangar door needs continuous wall support on both sides.</SSRA_DoorNeedsWalls>
+    <SSRA_NoMatchingDoor>No hangar door fits this opening.</SSRA_NoMatchingDoor>
+    <SSRA_DoorWidth>The opening is {0} cells wide. Use {1}.</SSRA_DoorWidth>
+    <SSRA_CenterDoor>Center the hangar door between the walls.</SSRA_CenterDoor>
+    <SSRA_RunwayName>Runway {0}</SSRA_RunwayName>
+    <SSRA_Available>Available</SSRA_Available>
+    <SSRA_DisabledOrDamaged>Disabled or damaged</SSRA_DisabledOrDamaged>
+    <SSRA_RunwayStats>{0}: {1} × {2} cells (clear width {5})\nArresting gear: {3}    In queue: {4}</SSRA_RunwayStats>
+    <SSRA_RunwayLength>Runway length</SSRA_RunwayLength>
+    <SSRA_RunwayWidth>Runway width</SSRA_RunwayWidth>
+    <SSRA_UseArrestor>Enable arresting gear</SSRA_UseArrestor>
+    <SSRA_ArrestorDesc>Shorten the landing roll while the gear is intact.</SSRA_ArrestorDesc>
+    <SSRA_AirfieldRoutes>Airfield routes</SSRA_AirfieldRoutes>
+    <SSRA_RoutesDesc>Show all runways and taxi routes on this map.</SSRA_RoutesDesc>
+    <SSRA_ArrestorBusy>Cannot adjust arresting gear during takeoff or landing.</SSRA_ArrestorBusy>
+    <SSRA_CellCount>{0} cells</SSRA_CellCount>
+    <SSRA_RunwayBusy>Wait until the runway is clear before resizing it.</SSRA_RunwayBusy>
+    <SSRA_RunwayTooSmall>A runway must be at least 20 cells long and 5 cells wide.</SSRA_RunwayTooSmall>
+    <SSRA_OddWidthRequired>Runway width must be an odd number.</SSRA_OddWidthRequired>
+    <SSRA_RunwayOutsideMap>The runway extends beyond the map.</SSRA_RunwayOutsideMap>
+    <SSRA_RunwayOccupied>Aircraft still on the runway.</SSRA_RunwayOccupied>
+    <SSRA_AvoidRunways>Keep clear of other runways.</SSRA_AvoidRunways>
+    <SSRA_RunwayRemoved>The runway has been dismantled.</SSRA_RunwayRemoved>
+    <SSRA_NoTaxiSpace>Not enough room to taxi onto the runway.</SSRA_NoTaxiSpace>
+    <SSRA_TakeoffDistance>Takeoff requires {0} cells. Runway length: {1}.</SSRA_TakeoffDistance>
+    <SSRA_NoApproachSpace>Not enough space for the approach.</SSRA_NoApproachSpace>
+    <SSRA_LandingDistance>Landing requires {0} cells. Runway length: {1}.</SSRA_LandingDistance>
+    <SSRA_WingspanTooWide>The wingspan exceeds the runway width.</SSRA_WingspanTooWide>
+    <SSRA_ShortenRunway>The runway extends beyond the map. Shorten it.</SSRA_ShortenRunway>
+    <SSRA_RunwayOverlap>Runways overlap. Adjust the length or width.</SSRA_RunwayOverlap>
+    <SSRA_RunwayRoofed>Runways must be open to the sky. Remove the roof.</SSRA_RunwayRoofed>
+    <SSRA_RunwayBlocked>The runway is obstructed.</SSRA_RunwayBlocked>
+    <SSRA_AssignRunway>Assign default runway</SSRA_AssignRunway>
+    <SSRA_AddWaypoint>Add taxi waypoint</SSRA_AddWaypoint>
+    <SSRA_ClearRoute>Clear route</SSRA_ClearRoute>
+    <SSRA_UndoSegment>Undo last segment</SSRA_UndoSegment>
+    <SSRA_TaxiRoute>Default runway: {0}    Taxi waypoints: {1}</SSRA_TaxiRoute>
+    <SSRA_InvalidRoute>The parking route is no longer valid.</SSRA_InvalidRoute>
+    <SSRA_SpotUnavailable>Parking spot occupied, assigned to another aircraft or obstructed.</SSRA_SpotUnavailable>
+    <SSRA_GantryInUse>The gantry is assembling or delivering an aircraft.</SSRA_GantryInUse>
+    <SSRA_WaypointOutside>Choose a new taxi waypoint outside the runway.</SSRA_WaypointOutside>
+    <SSRA_FriendlyControl>Friendly air superiority</SSRA_FriendlyControl>
+    <SSRA_HostileDenial>Enemy air superiority</SSRA_HostileDenial>
+    <SSRA_Contested>Contested airspace</SSRA_Contested>
+    <SSRA_OpenAirspace>Unclaimed airspace</SSRA_OpenAirspace>
+    <SSRA_Territory>{0} airspace    Claim: {1} / Radar: {2} tiles</SSRA_Territory>
+    <SSRA_Contacts>Enemy aircraft detected: {0}.</SSRA_Contacts>
+    <SSRA_CannotEngage>Cannot lock on, or no loaded weapon can engage this target at the current altitude.</SSRA_CannotEngage>
+    <SSRA_DropBlocked>Not enough space below. Undelivered cargo remains on board.</SSRA_DropBlocked>
+    <SSRA_PickupInvalid>Select a colonist or cargo directly below or beside the aircraft. Check seating and payload limits.</SSRA_PickupInvalid>
+    <SSRA_RunwayQueue>\nRunway: {0}    Queue position: {1}/{2}</SSRA_RunwayQueue>
+    <SSRA_CancelRunway>Cancel runway request</SSRA_CancelRunway>
+    <SSRA_TaxiToParking>Taxi to parking</SSRA_TaxiToParking>
+    <SSRA_HoverAttack>Attack from hover</SSRA_HoverAttack>
+    <SSRA_FlybyStrike>Bombing / attack run</SSRA_FlybyStrike>
+    <SSRA_ScanAirspace>Scan airspace</SSRA_ScanAirspace>
+    <SSRA_HoverPickup>Pick up from hover</SSRA_HoverPickup>
+    <SSRA_HoverUnload>Unload from hover</SSRA_HoverUnload>
+    <SSRA_Rappel>Fast-rope passengers</SSRA_Rappel>
+    <SSRA_LandOnRunway>Land on runway</SSRA_LandOnRunway>
+    <SSRA_FlyTo>Fly to point</SSRA_FlyTo>
+    <SSRA_CirclePoint>Circle point</SSRA_CirclePoint>
+    <SSRA_HoverAt>Hover in place</SSRA_HoverAt>
+    <SSRA_SelectLanding>Select landing site</SSRA_SelectLanding>
+    <SSRA_ChangeAltitude>Change altitude</SSRA_ChangeAltitude>
+    <SSRA_InvalidPhase>Cannot execute this order in the current flight phase.</SSRA_InvalidPhase>
+    <SSRA_ParkNearby>Park nearby after rollout</SSRA_ParkNearby>
+    <SSRA_TaxiTo>Taxi to {0} {1}</SSRA_TaxiTo>
+    <SSRA_InvalidParking>Cannot park this aircraft at the selected location.</SSRA_InvalidParking>
+    <SSRA_TakeoffAborted>Takeoff aborted. Check the runway and aircraft.</SSRA_TakeoffAborted>
+    <SSRA_ExitBlocked>Runway exit at {0} is blocked. Clear the obstruction or choose a new stand.</SSRA_ExitBlocked>
+    <SSRA_DestinationRemoved>The destination has been removed. Choose another parking spot.</SSRA_DestinationRemoved>
+    <SSRA_GearProtected>Cannot retract landing gear on the ground or during touchdown. Automatic control restored.</SSRA_GearProtected>
+    <SSRA_LandingGear>Landing gear</SSRA_LandingGear>
+    <SSRA_GearExtended>Gear: force down</SSRA_GearExtended>
+    <SSRA_GearRetracted>Gear: force up</SSRA_GearRetracted>
+    <SSRA_GearAutoDown>Gear: auto (down)</SSRA_GearAutoDown>
+    <SSRA_GearAutoUp>Gear: auto (up)</SSRA_GearAutoUp>
+    <SSRA_GearAutoMoving>Gear: auto (in transit)</SSRA_GearAutoMoving>
+    <SSRA_InspectAircraft>Inspect aircraft</SSRA_InspectAircraft>
+    <SSRA_InspectAircraftDesc>View the aircraft and its current loadout. Drag with the right mouse button to orbit, scroll to zoom, and middle-click to reset.</SSRA_InspectAircraftDesc>
+    <SSRA_ChangeLivery>Change livery</SSRA_ChangeLivery>
+    <SSRA_AircraftDisabled>Airframe destroyed or required module missing or damaged.</SSRA_AircraftDisabled>
+    <SSRA_NoPower>No usable energy or propulsion.</SSRA_NoPower>
+    <SSRA_Overloaded>Crew, cargo and ammunition exceed the maximum payload.</SSRA_Overloaded>
+    <SSRA_CannotTakeoff>Cannot take off. Check payload, aircraft configuration and destination.</SSRA_CannotTakeoff>
+    <SSRA_CannotLand>Cannot land here. Check flight conditions and clear the entire landing area.</SSRA_CannotLand>
+    <SSRA_Low>Low</SSRA_Low>
+    <SSRA_Medium>Medium</SSRA_Medium>
+    <SSRA_High>High</SSRA_High>
+    <SSRA_OrbitalAltitude>Orbital altitude</SSRA_OrbitalAltitude>
+    <SSRA_Default>Default</SSRA_Default>
+    <SSRA_HullHealth>Hull integrity: {0} / {1}</SSRA_HullHealth>
+    <SSRA_Energy>{0} / {1}</SSRA_Energy>
+    <SSRA_EmptyRange>Maximum range (empty): {0}</SSRA_EmptyRange>
+    <SSRA_LoadedRange>Range (fully loaded): {0}</SSRA_LoadedRange>
+    <SSRA_CurrentRange>Cruise limit: {0} · Return radius: {1}</SSRA_CurrentRange>
+    <SSRA_Crew>Crew: {0} / {1}, {2} kg</SSRA_Crew>
+    <SSRA_Cargo>Cargo: {0} / {1} kg</SSRA_Cargo>
+    <SSRA_AmmoMass>Ammunition: {0} kg</SSRA_AmmoMass>
+    <SSRA_Payload>Payload: {0} / {1} kg</SSRA_Payload>
+    <SSRA_Livery>Livery: {0}</SSRA_Livery>
+    <SSRA_UnlimitedRange>Unlimited range</SSRA_UnlimitedRange>
+    <SSRA_TileCount>{0} world tiles</SSRA_TileCount>
+    <SSRA_TaxiForTakeoff>Taxi and take off</SSRA_TaxiForTakeoff>
+    <SSRA_QueueTakeoff>Queue for takeoff via assigned route</SSRA_QueueTakeoff>
+    <SSRA_VerticalDeparture>Take off vertically and fly to point</SSRA_VerticalDeparture>
+    <SSRA_VerticalHover>Take off vertically and hover</SSRA_VerticalHover>
+    <SSRA_UnloadCargo>Unload cargo</SSRA_UnloadCargo>
+    <SSRA_Disembark>Disembark crew</SSRA_Disembark>
+    <SSRA_NoCargoSpace>Not enough space nearby to unload all cargo.</SSRA_NoCargoSpace>
+    <SSRA_NoCrewSpace>Not enough space nearby for everyone to disembark.</SSRA_NoCrewSpace>
+    <SSRA_TaxiFailed>Cannot taxi for takeoff. Check aircraft, route and runway.</SSRA_TaxiFailed>
+    <SSRA_TakeoffVia>Take off from runway {0}</SSRA_TakeoffVia>
+    <SSRA_NoRunway>No runway available for takeoff.</SSRA_NoRunway>
+    <SSRA_LowFuelAndAmmo>Energy and ammunition are below target. Take off anyway?</SSRA_LowFuelAndAmmo>
+    <SSRA_LowFuel>Energy is below target. Take off anyway?</SSRA_LowFuel>
+    <SSRA_LowAmmo>The planned load is incomplete. Take off anyway?</SSRA_LowAmmo>
+    <SSRA_ConfirmTakeoff>Confirm takeoff</SSRA_ConfirmTakeoff>
+    <SSRA_CancelTakeoff>Cancel takeoff</SSRA_CancelTakeoff>
+    <SSRA_Board>Board {0}</SSRA_Board>
+    <SSRA_Patrol>Patrol or hover here</SSRA_Patrol>
+    <SSRA_Intercept>Intercept squadron</SSRA_Intercept>
+    <SSRA_RescueMission>Search and rescue</SSRA_RescueMission>
+    <SSRA_EnterFlyby>Enter map on a flyby</SSRA_EnterFlyby>
+    <SSRA_EnterHover>Enter map in a hover (VTOL only)</SSRA_EnterHover>
+    <SSRA_ApproachLanding>Approach and land</SSRA_ApproachLanding>
+    <SSRA_WorldDeparture>Deploy to world map</SSRA_WorldDeparture>
+    <SSRA_NoEligibleAircraft>No aircraft can launch from this facility.</SSRA_NoEligibleAircraft>
+    <SSRA_HoldOnMap>No landing facility available. Aircraft holding on the map.</SSRA_HoldOnMap>
+    <SSRA_CrashAlert>Aircraft down. Select a caravan and right-click the crash site, or send VTOL aircraft to search for survivors.</SSRA_CrashAlert>
+    <SSRA_CrashStats>Survivors: {0}    Salvage: {1} items\nDays remaining: {2}</SSRA_CrashStats>
+    <SSRA_Rescue>Rescue and salvage</SSRA_Rescue>
+    <SSRA_SendRescue>Send squadron {0} to the rescue</SSRA_SendRescue>
+    <SSRA_BringRescue>Right-click the site with a caravan selected, or send a VTOL squadron.</SSRA_BringRescue>
+    <SSRA_Friendly>Friendly</SSRA_Friendly>
+    <SSRA_SquadronName>{0} squadron {1}</SSRA_SquadronName>
+    <SSRA_EnemySighted>Enemy aircraft detected</SSRA_EnemySighted>
+    <SSRA_NoContacts>No enemy aircraft detected</SSRA_NoContacts>
+    <SSRA_SquadronStats>{0}\n{1}: {2} aircraft    {3}    Speed: {4} tiles/day\n{5}    {6}\n</SSRA_SquadronStats>
+    <SSRA_SquadronRadii>Airborne radar: {0}    Weapon reach: {1} tiles</SSRA_SquadronRadii>
+    <SSRA_AirCommand>Air combat command</SSRA_AirCommand>
+    <SSRA_TrackingView>Chase view</SSRA_TrackingView>
+    <SSRA_SetCourse>Set course</SSRA_SetCourse>
+    <SSRA_ReturnHome>Return to base</SSRA_ReturnHome>
+    <SSRA_CruiseAltitude>Cruising altitude</SSRA_CruiseAltitude>
+    <SSRA_SplitSquadron>Split squadron</SSRA_SplitSquadron>
+    <SSRA_CatapultLaunch>Catapult launch</SSRA_CatapultLaunch>
+    <SSRA_CatapultUnavailable>Catapult unavailable.</SSRA_CatapultUnavailable>
+    <SSRA_ChooseStored>Select an aircraft in the underground hangar.</SSRA_ChooseStored>
+    <SSRA_CarrierRejected>Airborne carriers cannot launch from underground catapults.</SSRA_CarrierRejected>
+    <SSRA_UseLift>Use a lift for vertical takeoff with hover-capable aircraft.</SSRA_UseLift>
+    <SSRA_FixedWingOnly>Catapults can only launch fixed-wing aircraft other than carriers.</SSRA_FixedWingOnly>
+    <SSRA_CatapultBlocked>The launch area is roofed or obstructed.</SSRA_CatapultBlocked>
+    <SSRA_HangarEmpty>No aircraft in the underground hangar.</SSRA_HangarEmpty>
+    <SSRA_LiftUnavailable>Lift unavailable.</SSRA_LiftUnavailable>
+    <SSRA_HoverRequired>Only hover-capable aircraft can take off and land vertically.</SSRA_HoverRequired>
+    <SSRA_LiftBusy>Lift in use.</SSRA_LiftBusy>
+    <SSRA_LiftReserved>The platform is assigned to another aircraft.</SSRA_LiftReserved>
+    <SSRA_LiftClearance>Insufficient clearance on the platform.</SSRA_LiftClearance>
+    <SSRA_LiftRoofed>A roof or gantry blocks vertical flight above this lift.</SSRA_LiftRoofed>
+    <SSRA_LiftBlocked>The platform is obstructed.</SSRA_LiftBlocked>
+    <SSRA_SelectLocal>Select an aircraft on this map.</SSRA_SelectLocal>
+    <SSRA_SelectAirborne>Select one of your airborne aircraft.</SSRA_SelectAirborne>
+    <SSRA_HangarFull>Underground hangar full.</SSRA_HangarFull>
+    <SSRA_LiftLandingSpace>Not enough room to land on the platform.</SSRA_LiftLandingSpace>
+    <SSRA_StoreAircraft>Store underground</SSRA_StoreAircraft>
+    <SSRA_RaiseAircraft>Raise to platform</SSRA_RaiseAircraft>
+    <SSRA_LiftLaunch>Vertical takeoff from lift</SSRA_LiftLaunch>
+    <SSRA_LiftLanding>Land vertically and store</SSRA_LiftLanding>
+    <SSRA_AwaitLanding>Waiting for the assigned aircraft to land for storage.</SSRA_AwaitLanding>
+    <SSRA_NoNearbyAircraft>No aircraft available for storage on the platform or adjacent parking spots.</SSRA_NoNearbyAircraft>
+    <SSRA_NoSuitableAircraft>No eligible aircraft in the hangar.</SSRA_NoSuitableAircraft>
+    <SSRA_AircraftNumber>{0}    No. {1}</SSRA_AircraftNumber>
+    <SSRA_AircraftLeftLift>Aircraft has left the lift.</SSRA_AircraftLeftLift>
+    <SSRA_OwnAircraftOnly>Only your own aircraft can be stored.</SSRA_OwnAircraftOnly>
+    <SSRA_AircraftDestroyed>Aircraft destroyed.</SSRA_AircraftDestroyed>
+    <SSRA_ParkAtLift>Park on the lift or at an adjacent free gantry or parking spot.</SSRA_ParkAtLift>
+    <SSRA_PassengersRemain>Some passengers could not disembark safely. Clear the lift before storing the aircraft.</SSRA_PassengersRemain>
+    <SSRA_NotStored>This aircraft is not in the underground hangar on this map.</SSRA_NotStored>
+    <SSRA_ServiceActive>Aircraft being serviced. Finish or cancel the order first.</SSRA_ServiceActive>
+    <SSRA_PlatformUnavailable>Platform occupied, reserved for another aircraft or obstructed.</SSRA_PlatformUnavailable>
+    <SSRA_LaunchUnavailable>Launch facility unavailable.</SSRA_LaunchUnavailable>
+    <SSRA_Unserviceable>Airframe destroyed or required modules inoperative.</SSRA_Unserviceable>
+    <SSRA_InsufficientPower>Insufficient energy or propulsion unavailable.</SSRA_InsufficientPower>
+    <SSRA_CannotCruise>Aircraft unable to cruise.</SSRA_CannotCruise>
+    <SSRA_MissingFlyer>Aircraft flight definition missing.</SSRA_MissingFlyer>
+    <SSRA_PilotsAtLaunch>Assign {0} pilots and call them aboard.</SSRA_PilotsAtLaunch>
+    <SSRA_TargetNotStored>The selected aircraft is not in storage.</SSRA_TargetNotStored>
+    <SSRA_OrderPending>This aircraft already has a pending order.</SSRA_OrderPending>
+    <SSRA_NothingToRepair>No repairable module in this slot.</SSRA_NothingToRepair>
+    <SSRA_FullHealth>Already at full integrity.</SSRA_FullHealth>
+    <SSRA_UnknownLivery>Unknown livery.</SSRA_UnknownLivery>
+    <SSRA_LiveryFailed>Cannot apply this livery.</SSRA_LiveryFailed>
+    <SSRA_OrdinaryCargoOnly>Only regular cargo can be loaded.</SSRA_OrdinaryCargoOnly>
+    <SSRA_PositiveAmount>Cargo quantity must be greater than zero.</SSRA_PositiveAmount>
+    <SSRA_PayloadLimit>Not enough payload capacity.</SSRA_PayloadLimit>
+    <SSRA_CapacityLimit>Hangar already at maximum capacity.</SSRA_CapacityLimit>
+    <SSRA_ExpansionQueued>Hangar expansion already queued.</SSRA_ExpansionQueued>
+    <SSRA_RequiredModule>Cannot remove a required module.</SSRA_RequiredModule>
+    <SSRA_IncompatibleModule>Module incompatible with this slot.</SSRA_IncompatibleModule>
+    <SSRA_UnknownSlot>Refit slot not found.</SSRA_UnknownSlot>
+    <SSRA_SupportDenied>Air strikes and combat reinforcements are unavailable in contested or enemy-controlled airspace.</SSRA_SupportDenied>
+    <SSRA_ModName>SSR Aviation</SSRA_ModName>
+    <SSRA_CombatPause>Pause on urgent world air combat letters</SSRA_CombatPause>
+    <SSRA_PauseDefault>Follow the game's urgent letter pause setting</SSRA_PauseDefault>
+    <SSRA_PauseAlways>Always pause on engagement</SSRA_PauseAlways>
+    <SSRA_PauseNever>Never pause on engagement</SSRA_PauseNever>
+    <SSRA_CombatAlert>Air combat alert</SSRA_CombatAlert>
+    <SSRA_CombatLetter>Your squadron is engaged. Jump to the squadron and select Air combat command or Chase camera.</SSRA_CombatLetter>
+    <SSRA_AllyMarker>Ally</SSRA_AllyMarker>
+    <SSRA_EnemyMarker>Foe</SSRA_EnemyMarker>
+    <SSRA_MissileTarget>Missile  {0} → {1}</SSRA_MissileTarget>
+    <SSRA_Selection>{0}    {1}    Selected: {2}</SSRA_Selection>
+    <SSRA_LauncherGuidance>Aircraft guidance</SSRA_LauncherGuidance>
+    <SSRA_AutonomousTracking>Autonomous tracking</SSRA_AutonomousTracking>
+    <SSRA_GuidanceLost>Lock lost: guidance ended</SSRA_GuidanceLost>
+    <SSRA_MissileEvaded>Lock lost: target evaded</SSRA_MissileEvaded>
+    <SSRA_MissileContactLost>Lock lost: contact lost</SSRA_MissileContactLost>
+    <SSRA_MissileOvershot>Missile overshot target</SSRA_MissileOvershot>
+    <SSRA_MissileHud>Missile cam    {0}  →  {1}     {2} tiles/s    {3} ticks left</SSRA_MissileHud>
+    <SSRA_Heading>{0}  #{1}   {2}  Heading {3}°</SSRA_Heading>
+    <SSRA_Attitude>Pitch {0}°  Bank {1}°  {2} tiles/day</SSRA_Attitude>
+    <SSRA_CombatStats>Hull {0}/{1}    Missiles {2}    Bombs {3}</SSRA_CombatStats>
+    <SSRA_CombatEnergy>Energy {0}</SSRA_CombatEnergy>
+    <SSRA_ExitTracking>World map</SSRA_ExitTracking>
+    <SSRA_PreviousTarget>Previous</SSRA_PreviousTarget>
+    <SSRA_NextTarget>Next</SSRA_NextTarget>
+    <SSRA_TrackInbound>Incoming</SSRA_TrackInbound>
+    <SSRA_SelectAll>Select squadron</SSRA_SelectAll>
+    <SSRA_Pause>Pause</SSRA_Pause>
+    <SSRA_FocusFire>Focus fire</SSRA_FocusFire>
+    <SSRA_Evade>Evade and jam</SSRA_Evade>
+    <SSRA_Disengage>Break off and return</SSRA_Disengage>
+    <SSRA_Redirect>Split and redirect</SSRA_Redirect>
+    <SSRA_ClearSelection>Clear selection</SSRA_ClearSelection>
+    <SSRA_NoInbound>No missiles inbound on this aircraft.</SSRA_NoInbound>
+    <SSRA_SelectFriendFirst>Select your aircraft first, then choose a detected enemy aircraft.</SSRA_SelectFriendFirst>
+    <SSRA_SameSquadron>Select aircraft from the same squadron to split off.</SSRA_SameSquadron>
+    <SSRA_AssemblyWork>Assembly work: {0}</SSRA_AssemblyWork>
+    <SSRA_RangePreview>Maximum range (empty): {0}\nRange (fully loaded): {1}\n</SSRA_RangePreview>
+    <SSRA_SpeedPreview>Cruise speed: {0} tiles/day\nMap speed: {1} cells/s\n</SSRA_SpeedPreview>
+    <SSRA_PayloadPreview>Maximum payload: {0} kg\nPilots required: {1}</SSRA_PayloadPreview>
+    <SSRA_DefaultLivery>Default livery</SSRA_DefaultLivery>
+    <SSRA_ChooseChanges>Choose a module or livery to change.</SSRA_ChooseChanges>
+    <SSRA_BuildTitle>Aircraft gantry  /  New build</SSRA_BuildTitle>
+    <SSRA_RefitTitle>Aircraft gantry  /  Refit</SSRA_RefitTitle>
+    <SSRA_NoAirframes>No airframes fit this gantry.</SSRA_NoAirframes>
+    <SSRA_Airframe>Airframe</SSRA_Airframe>
+    <SSRA_NotInstalled>Not installed</SSRA_NotInstalled>
+    <SSRA_AircraftLivery>Livery</SSRA_AircraftLivery>
+    <SSRA_Performance>Performance after assembly</SSRA_Performance>
+    <SSRA_MaterialsNeeded>Materials required</SSRA_MaterialsNeeded>
+    <SSRA_Refunds>Materials returned</SSRA_Refunds>
+    <SSRA_None>None</SSRA_None>
+    <SSRA_OrderSubmitted>Order submitted. Work will continue after you close this window.</SSRA_OrderSubmitted>
+    <SSRA_ReadyToBuild>Work area clear. Ready for assembly.</SSRA_ReadyToBuild>
+    <SSRA_StartBuild>Start assembly</SSRA_StartBuild>
+    <SSRA_StartRefit>Start refit</SSRA_StartRefit>
+    <SSRA_NoSlotOptions>No modules available for this slot.</SSRA_NoSlotOptions>
+    <SSRA_Hangar>Underground hangar</SSRA_Hangar>
+    <SSRA_HangarDesc>Manage aircraft, repairs, refits, cargo, expansion and sorties.</SSRA_HangarDesc>
+    <SSRA_StorageAvailable>Mars storage + haulers</SSRA_StorageAvailable>
+    <SSRA_ManualHaul>Manual delivery</SSRA_ManualHaul>
+    <SSRA_ServicePaused>No lift available. Servicing paused.</SSRA_ServicePaused>
+    <SSRA_HangarTitle>Underground hangar   {0} / {1}    Level {2}    {3}</SSRA_HangarTitle>
+    <SSRA_Service>Orders and expansion</SSRA_Service>
+    <SSRA_NoOrders>No work orders</SSRA_NoOrders>
+    <SSRA_HangarFacility>Hangar</SSRA_HangarFacility>
+    <SSRA_Serial>No. {0}</SSRA_Serial>
+    <SSRA_ExpansionProgress>Expansion {0}</SSRA_ExpansionProgress>
+    <SSRA_LoadRemaining>Loading: {0} × {1} remaining</SSRA_LoadRemaining>
+    <SSRA_RefitProgress>Refit {0}</SSRA_RefitProgress>
+    <SSRA_RepairProgress>Repair {0}</SSRA_RepairProgress>
+    <SSRA_Cancel>Cancel</SSRA_Cancel>
+    <SSRA_Shortfall>Shortfall: {0} × {1}</SSRA_Shortfall>
+    <SSRA_AwaitReturns>Items awaiting return: {0}</SSRA_AwaitReturns>
+    <SSRA_ExpansionWork>Expand hangar   Work: {0}</SSRA_ExpansionWork>
+    <SSRA_Expand>Expand</SSRA_Expand>
+    <SSRA_Required>Required: {0} × {1}</SSRA_Required>
+    <SSRA_HullStatus>Hull  {0} / {1}</SSRA_HullStatus>
+    <SSRA_EnergyStatus>{0}  {1} / {2}</SSRA_EnergyStatus>
+    <SSRA_RepairHull>Repair hull</SSRA_RepairHull>
+    <SSRA_HullCost>Hull repair</SSRA_HullCost>
+    <SSRA_HangarRanges>Max range (empty) {0}    Full load {1}</SSRA_HangarRanges>
+    <SSRA_MassStatus>Payload {0}/{1} kg    Pilots required: {2}</SSRA_MassStatus>
+    <SSRA_SlotStatus>{0}: {1}</SSRA_SlotStatus>
+    <SSRA_Configure>Configure</SSRA_Configure>
+    <SSRA_RepairCost>Repair cost</SSRA_RepairCost>
+    <SSRA_RepairModule>Repair module</SSRA_RepairModule>
+    <SSRA_Remove>Remove</SSRA_Remove>
+    <SSRA_Supply>Supply</SSRA_Supply>
+    <SSRA_Return>Return</SSRA_Return>
+    <SSRA_RefitWork>Refit work: {0}</SSRA_RefitWork>
+    <SSRA_SubmitRefit>Submit refit</SSRA_SubmitRefit>
+    <SSRA_MaterialCost>{0}: {1} × {2}</SSRA_MaterialCost>
+    <SSRA_AmmoType>Ammo type</SSRA_AmmoType>
+    <SSRA_ReloadHint>Unload and clear targets</SSRA_ReloadHint>
+    <SSRA_UnloadSlot>Unload slot</SSRA_UnloadSlot>
+    <SSRA_CargoFree>Cargo capacity left: {0} kg</SSRA_CargoFree>
+    <SSRA_UnloadAll>Unload all cargo</SSRA_UnloadAll>
+    <SSRA_StoreHint>No aircraft in storage. Select Store underground at a lift.</SSRA_StoreHint>
+    <SSRA_Maintenance>Repair and refit</SSRA_Maintenance>
+    <SSRA_Loadout>Weapons and cargo</SSRA_Loadout>
+    <SSRA_FuelTarget>Target  {0}</SSRA_FuelTarget>
+    <SSRA_SaveDesign>Save design</SSRA_SaveDesign>
+    <SSRA_ApplyDesign>Apply design</SSRA_ApplyDesign>
+    <SSRA_CargoAmount>Quantity</SSRA_CargoAmount>
+    <SSRA_LoadSupplies>Select and load cargo</SSRA_LoadSupplies>
+    <SSRA_Retrieve>Raise aircraft</SSRA_Retrieve>
+    <SSRA_VerticalTakeoff>Vertical takeoff</SSRA_VerticalTakeoff>
+    <SSRA_NameRequired>Enter a design name first.</SSRA_NameRequired>
+    <SSRA_DuplicateDesign>This airframe already has a design with that name. Choose another.</SSRA_DuplicateDesign>
+    <SSRA_DesignSaved>Design saved: {0}</SSRA_DesignSaved>
+    <SSRA_NoDesigns>No saved designs for this airframe.</SSRA_NoDesigns>
+    <SSRA_NoCompatibleModule>No compatible modules for this slot.</SSRA_NoCompatibleModule>
+    <SSRA_NoLivery>No liveries available.</SSRA_NoLivery>
+    <SSRA_NoAmmo>No ammunition types available.</SSRA_NoAmmo>
+    <SSRA_NoSupplies>No supplies available.</SSRA_NoSupplies>
+    <SSRA_NoFacilities>No launch or landing facilities available on this map.</SSRA_NoFacilities>
+    <SSRA_DevRefill>DEV: Replenish energy and ammunition</SSRA_DevRefill>
+    <SSRA_DevRadar>DEV: Toggle dorsal radar</SSRA_DevRadar>
+    <SSRA_DevEnergy>DEV: Switch battery / fuel tank</SSRA_DevEnergy>
+    <SSRA_PatrolStatus>Patrol maneuver: {0}</SSRA_PatrolStatus>
+    <SSRA_PatrolMode>Patrol maneuvers</SSRA_PatrolMode>
+    <SSRA_PatrolDesc>Choose a patrol circuit or formation maneuver. Automatic rotation changes maneuvers every minute.</SSRA_PatrolDesc>
+    <SSRA_AutoPatrol>Cycle patrol maneuvers</SSRA_AutoPatrol>
+    <SSRA_Racetrack>Perimeter racetrack</SSRA_Racetrack>
+    <SSRA_LazyEight>Lazy eight crossover</SSRA_LazyEight>
+    <SSRA_Chandelle>Low pass and chandelle</SSRA_Chandelle>
+    <SSRA_BreakTurn>Break turn and rejoin</SSRA_BreakTurn>
+    <SSRA_RunwayDepartureHelp>With one usable runway, queue, taxi and take off on patrol. With several, choose a runway and destination.</SSRA_RunwayDepartureHelp>
+    <SSRA_OverheadBlocked>A roof or gantry blocks vertical flight. Taxi to an open stand first.</SSRA_OverheadBlocked>
+    <SSRA_RepositionHelp>Choose an open stand or the center of a gantry or lift. The aircraft taxis around obstacles and parks facing the stand’s direction.</SSRA_RepositionHelp>
+    <SSRA_TaxiStandoff>No room to pass. Clear the taxiway or choose another stand. The aircraft will retry.</SSRA_TaxiStandoff>
+    <SSRA_ClimbBlocked>A roof or building blocks the initial climb.</SSRA_ClimbBlocked>
+    <SSRA_RunwayOrderExpired>Runway request cancelled after a prolonged obstruction. Check the route, power and runway before trying again.</SSRA_RunwayOrderExpired>
+    <SSRA_TaxiBlocked>Taxi route blocked. The aircraft is holding. Clear room for a turn or choose another stand.</SSRA_TaxiBlocked>
+    <SSRA_NoOpenField>The test airfield requires a map at least 34 × 72 cells in size.</SSRA_NoOpenField>
+    <SSRA_FieldReady>Flight line ready. All four aircraft can fly unmanned. Taxi to the runway or take off vertically in the F-35B on the lift.</SSRA_FieldReady>
+    <SSRA_FlapPosition>Flaps: {0}</SSRA_FlapPosition>
+    <SSRA_FlapsUp>Up</SSRA_FlapsUp>
+    <SSRA_FlapsTakeoff>Takeoff</SSRA_FlapsTakeoff>
+    <SSRA_FlapsLanding>Landing</SSRA_FlapsLanding>
+    <SSRA_InboundWarning>INBOUND  ×{0}    {1} tiles</SSRA_InboundWarning>
+    <SSRA_LockRange>LOCK  #{0}    {1} tiles</SSRA_LockRange>
+    <SSRA_InboundRange>OWN  #{0}    {1} tiles</SSRA_InboundRange>
+    <SSRA_CameraControls>Drag to orbit, scroll to zoom, or middle-click to reset the chase camera. Amber marks a hostile, cyan a friendly. Red points to an incoming missile.</SSRA_CameraControls>
+    <SSRA_FollowAircraft>Back to #{0}</SSRA_FollowAircraft>
+    <SSRA_IncomingShot>IN  {0} → {1}</SSRA_IncomingShot>
+    <SSRA_TransportDenied>Enemy air control prevents transport support.</SSRA_TransportDenied>
+    <SSRA_Uncontrolled>No air control</SSRA_Uncontrolled>
+    <SSRA_AutomaticFire>Engage at will</SSRA_AutomaticFire>
+    <SSRA_SelfDefense>Self-defense only</SSRA_SelfDefense>
+    <SSRA_HoldFire>Hold fire</SSRA_HoldFire>
+    <SSRA_Escort>Escort</SSRA_Escort>
+    <SSRA_Expel>Identify and escort out</SSRA_Expel>
+    <SSRA_ReturnReserve>{0} has reached its fuel reserve. The squadron is returning to base.</SSRA_ReturnReserve>
+    <SSRA_ReturnWinchester>{0} is out of air-to-air ammunition. The squadron is returning to base.</SSRA_ReturnWinchester>
+    <SSRA_ReturnLostMap>The destination map has closed. {0} is returning to base.</SSRA_ReturnLostMap>
+    <SSRA_Returning>Returning to base</SSRA_Returning>
+    <SSRA_ContactLost>Contact lost</SSRA_ContactLost>
+    <SSRA_UnknownContact>Unidentified</SSRA_UnknownContact>
+    <SSRA_AirEntryDenied>{0} cannot enter enemy-controlled airspace and is returning to base.</SSRA_AirEntryDenied>
+    <SSRA_DivertNeeded>No open airfield for {0}. Choose a diversion airfield.</SSRA_DivertNeeded>
+    <SSRA_DivertLift>No free hangar bay. Another aircraft may be inbound. Choose another landing site.</SSRA_DivertLift>
+    <SSRA_RecoveryBlocked>Catapult launch aborted. Clear the parking area beneath the aircraft or order it to taxi.</SSRA_RecoveryBlocked>
+    <SSRA_AlternateExit>The original stand is unavailable. The aircraft is taking an alternate runway exit.</SSRA_AlternateExit>
+    <SSRA_NeutralMarker>Neutral</SSRA_NeutralMarker>
+    <SSRA_AircraftLost>Aircraft #{0} shot down</SSRA_AircraftLost>
+    <SSRA_WithinRadius>Target: {0} · Estimated return radius: {1}</SSRA_WithinRadius>
+    <SSRA_BeyondRadius>Target: {0}. Beyond the estimated return radius of {1}. Plan a diversion or refuel.</SSRA_BeyondRadius>
+    <SSRA_FuelLabel>Fuel · {0}</SSRA_FuelLabel>
+    <SSRA_ElectricLabel>Battery · Wd</SSRA_ElectricLabel>
+    <SSRA_ReactorLabel>Reactor · Wd</SSRA_ReactorLabel>
+    <SSRA_StoredEnergy>Energy · Wd</SSRA_StoredEnergy>
+    <SSRA_Bingo>Landing reserve: {0}</SSRA_Bingo>
+    <SSRA_BingoMark>Bingo</SSRA_BingoMark>
+    <SSRA_BingoHelp>The yellow line covers approach, queuing and a go-around. At this line the gauge turns red and the aircraft requests landing.</SSRA_BingoHelp>
+    <SSRA_FuelSliderHelp>Click or drag to set the supply target. Return radius allows for departure, turns and landing, not extended combat or loitering.</SSRA_FuelSliderHelp>
+    <SSRA_EnergyReady>At target</SSRA_EnergyReady>
+    <SSRA_FuelDeparting>Departure pending; fueling suspended</SSRA_FuelDeparting>
+    <SSRA_GridConnected>Wireless grid connected</SSRA_GridConnected>
+    <SSRA_ReactorRunning>Reactor charging</SSRA_ReactorRunning>
+    <SSRA_NoWireless>No wireless connection</SSRA_NoWireless>
+    <SSRA_FuelDisabled>Automatic refueling off</SSRA_FuelDisabled>
+    <SSRA_AwaitFuel>Awaiting fuel</SSRA_AwaitFuel>
+    <SSRA_FuelFraction>Less than one unit needed</SSRA_FuelFraction>
+    <SSRA_AutoRefuel>Allow refueling</SSRA_AutoRefuel>
+    <SSRA_StopFuel>Stop refueling</SSRA_StopFuel>
+    <SSRA_AutoRefuelHelp>Allow haulers and the underground hangar to refuel this aircraft. Fuel carried aboard remains available in flight.</SSRA_AutoRefuelHelp>
+    <SSRA_ServiceStatus>{0}: {1} · Target: {2} · {3}</SSRA_ServiceStatus>
+    <SSRA_LocalReserve>{0} has reached its landing reserve and is returning to land.</SSRA_LocalReserve>
+    <SSRA_NoLandingArea>{0} has reached its landing reserve with no safe landing site. Clear a runway or designate another site.</SSRA_NoLandingArea>
+    <SSRA_Diverting>The home airfield is unavailable. {0} is diverting to tile {1}.</SSRA_Diverting>
+    <SSRA_StatNone>—</SSRA_StatNone>
+    <SSRA_SecondsCount>{0} s</SSRA_SecondsCount>
+    <SSRA_StatCruiseSpeed>World cruise speed</SSRA_StatCruiseSpeed>
+    <SSRA_StatCruiseSpeedValue>{0} tiles/day</SSRA_StatCruiseSpeedValue>
+    <SSRA_StatCruiseSpeedDesc>Travel speed while cruising across the world map.</SSRA_StatCruiseSpeedDesc>
+    <SSRA_StatMapSpeed>Map max speed</SSRA_StatMapSpeed>
+    <SSRA_StatMapSpeedValue>{0} cells/s</SSRA_StatMapSpeedValue>
+    <SSRA_StatMapSpeedDesc>Maximum speed on a local map. Also determines takeoff and landing roll speeds and turn time.</SSRA_StatMapSpeedDesc>
+    <SSRA_StatMinTurnRadius>Min turn radius</SSRA_StatMinTurnRadius>
+    <SSRA_StatMinTurnRadiusDesc>Minimum turning radius during local map flight, combining airframe geometry and propulsion turn factor.</SSRA_StatMinTurnRadiusDesc>
+    <SSRA_StatTurnTime>Full turn time</SSRA_StatTurnTime>
+    <SSRA_StatTurnTimeDesc>Theoretical time to complete a level 360-degree turn at full map speed along the minimum turn radius (2πR / speed).</SSRA_StatTurnTimeDesc>
+    <SSRA_StatMaxAltitude>Max altitude</SSRA_StatMaxAltitude>
+    <SSRA_StatMaxAltitudeDesc>Highest airspace altitude layer reachable with the current airframe and intact propulsion modules.</SSRA_StatMaxAltitudeDesc>
+    <SSRA_StatTakeoffRunway>Takeoff runway</SSRA_StatTakeoffRunway>
+    <SSRA_StatTakeoffRunwayDesc>Minimum runway length needed for a rolling takeoff, including airframe length. Optional when VTOL hover is available.</SSRA_StatTakeoffRunwayDesc>
+    <SSRA_StatLandingRunway>Landing runway</SSRA_StatLandingRunway>
+    <SSRA_StatLandingRunwayValue>{0} cells (arrested {1})</SSRA_StatLandingRunwayValue>
+    <SSRA_StatLandingRunwayDesc>Minimum runway length for a normal rolling landing; parentheses show the length with an active intact arrestor cable.</SSRA_StatLandingRunwayDesc>
+    <SSRA_StatLaunchModes>Launch modes</SSRA_StatLaunchModes>
+    <SSRA_StatLaunchModesDesc>Takeoff and landing facilities supported by the current configuration.</SSRA_StatLaunchModesDesc>
+    <SSRA_CapRunway>Runway</SSRA_CapRunway>
+    <SSRA_CapVtol>VTOL</SSRA_CapVtol>
+    <SSRA_CapVtolReady>VTOL-ready</SSRA_CapVtolReady>
+    <SSRA_CapCatapult>Catapult</SSRA_CapCatapult>
+    <SSRA_CapCarrierClass>Carrier-class</SSRA_CapCarrierClass>
+    <SSRA_StatWorldDetection>World detection radius</SSRA_StatWorldDetection>
+    <SSRA_StatWorldDetectionDesc>Maximum base detection range on the world map and in air combat from intact onboard sensors.</SSRA_StatWorldDetectionDesc>
+    <SSRA_StatMapDetection>Map detection radius</SSRA_StatMapDetection>
+    <SSRA_StatMapDetectionDesc>Maximum base detection radius on a local map from intact onboard sensors.</SSRA_StatMapDetectionDesc>
+    <SSRA_StatStealthDetection>Stealth detection</SSRA_StatStealthDetection>
+    <SSRA_StatStealthDetectionDesc>Highest target concealment rating that onboard sensors can reveal.</SSRA_StatStealthDetectionDesc>
+    <SSRA_StatGuidanceAngle>Guidance half-angle</SSRA_StatGuidanceAngle>
+    <SSRA_GuidanceAngleValue>±{0}°</SSRA_GuidanceAngleValue>
+    <SSRA_StatGuidanceAngleDesc>Maximum angle to either side of the nose at which this aircraft can guide a radar missile. Allies share contacts but cannot guide the missile for it.</SSRA_StatGuidanceAngleDesc>
+    <SSRA_StatMissileGuidance>{0} · Guidance</SSRA_StatMissileGuidance>
+    <SSRA_ActiveMissileValue>Active radar · {0} tiles · loss ×{1}</SSRA_ActiveMissileValue>
+    <SSRA_SemiActiveMissileValue>Semi-active radar · loss ×{0}</SSRA_SemiActiveMissileValue>
+    <SSRA_InfraredMissileValue>Infrared · loss ×{0}</SSRA_InfraredMissileValue>
+    <SSRA_StatMissileGuidanceDesc>Active radar missiles track independently inside the indicated range in world tiles. Semi-active missiles need aircraft guidance throughout. Infrared missiles track independently from launch. A lower multiplier reduces the risk of losing lock when the target evades.</SSRA_StatMissileGuidanceDesc>
+    <SSRA_StatStealth>Stealth rating</SSRA_StatStealth>
+    <SSRA_StatStealthValue>Optical {0} / Radar {1}</SSRA_StatStealthValue>
+    <SSRA_StatStealthDesc>Optical and radar stealth raise the detection threshold and shorten detection range on the world map. Radar stealth alone cannot prevent visual tracking on a local map.</SSRA_StatStealthDesc>
+    <SSRA_StatElectronicJamming>Electronic jamming</SSRA_StatElectronicJamming>
+    <SSRA_StatElectronicJammingDesc>Jamming increases concealment on the world map. At visual range on a local map, it helps only aircraft with optical stealth.</SSRA_StatElectronicJammingDesc>
+    <SSRA_RunwaySummary>T/O {0} / Ldg {1} (arrested {2})</SSRA_RunwaySummary>
+    <SSRA_FlightPreview>\nTurn radius: {0} (360° {1})\nMax altitude: {2} · World radar: {3}</SSRA_FlightPreview>
+    <SSRA_LaunchModesPreview>\nLaunch modes: {0}</SSRA_LaunchModesPreview>
+    <SSRA_HangarFlight>Speed {0} tiles/day · {1} cells/s    Turn {2} ({3})</SSRA_HangarFlight>
+    <SSRA_HangarRunway>Ceiling {0}    {1}    {2}</SSRA_HangarRunway>
+    <SSRA_VisitCrashSite>Enter crash site</SSRA_VisitCrashSite>
+    <SSRA_VisitingCrashSite>Approaching crash site.</SSRA_VisitingCrashSite>
+    <SSRA_ShowHud>H · Show</SSRA_ShowHud>
+    <SSRA_HideHud>H · Hide</SSRA_HideHud>
+    <SSRA_ExpandRoster>Targets {0}  +</SSRA_ExpandRoster>
+    <SSRA_CollapseRoster>Targets {0}  −</SSRA_CollapseRoster>
+    <SSRA_TacticalMap>Tactical map</SSRA_TacticalMap>
+    <SSRA_BattleOrders>Orders</SSRA_BattleOrders>
+    <SSRA_TimeRate>{0}×</SSRA_TimeRate>
+    <SSRA_TimeHint>Space pauses or resumes. Press 1, 2 or 3 for 1×, 3× or 6× speed.</SSRA_TimeHint>
+    <SSRA_CompactEmpty>Empty  {0}</SSRA_CompactEmpty>
+    <SSRA_CompactFull>Full load  {0}</SSRA_CompactFull>
+    <SSRA_CompactLimit>Payload  {0} kg</SSRA_CompactLimit>
+    <SSRA_CompactPilots>Pilots  {0}</SSRA_CompactPilots>
+    <SSRA_CompactLoad>Payload  {0} / {1} kg</SSRA_CompactLoad>
+    <SSRA_CompactCrew>Crew  {0}  ·  Pilots needed {1}</SSRA_CompactCrew>
+    <SSRA_CompactSpeed>Speed  {0} tiles/d · {1} cells/s</SSRA_CompactSpeed>
+    <SSRA_CompactTurn>Turn  {0} · {1}</SSRA_CompactTurn>
+    <SSRA_CompactCeiling>{0} · {1}</SSRA_CompactCeiling>
+    <SSRA_CompactRunway>{0}</SSRA_CompactRunway>
+    <SSRA_HangarCapacity>Hangar   {0} / {1}    Level {2}</SSRA_HangarCapacity>
+    <SSRA_InspectControls>Right-drag to rotate    ·    Scroll to zoom    ·    Middle-click to reset</SSRA_InspectControls>
+    <SSRA_MissileAttitude>{0}  Heading {1}°  Pitch {2}°</SSRA_MissileAttitude>
+    <SSRA_AntiAirRadii>Range {0} (orange) · Detection {1} (cyan)</SSRA_AntiAirRadii>
+    <SSRA_AntiAirScan>Scan: {0} ticks ({1} s)</SSRA_AntiAirScan>
+    <SSRA_AntiAirLocked>Locked #{0}</SSRA_AntiAirLocked>
+    <SSRA_AntiAirSearching>No lock</SSRA_AntiAirSearching>
+    <SSRA_NoRunwayCapability>This airframe cannot take off or land on a runway.</SSRA_NoRunwayCapability>
+    <SSRA_RunwayGround>Insufficient support at {0}. The runway needs terrain rated for medium or heavy structures.</SSRA_RunwayGround>
+    <SSRA_RunwayHeadWidth>The gap between the drums accommodates a wingspan of {0} cells at most. Widening the strip does not widen this gap.</SSRA_RunwayHeadWidth>
+    <SSRA_NoRunwayBuilt>There are no friendly runways on this map.</SSRA_NoRunwayBuilt>
+    <SSRA_WheelLandingDesc>Total length required for a rolling landing, including the airframe footprint.</SSRA_WheelLandingDesc>
+    <SSRA_UnassistedRunway>T/O {0} / Ldg {1}</SSRA_UnassistedRunway>
+    <SSRA_InvalidMount>This load does not fit this station.</SSRA_InvalidMount>
+    <SSRA_ServiceOverload>Payload capacity short by {0} kg.</SSRA_ServiceOverload>
+    <SSRA_PilotAutonomous>Autonomous avionics</SSRA_PilotAutonomous>
+    <SSRA_PilotUnfit>Pilot unable to operate the aircraft.</SSRA_PilotUnfit>
+    <SSRA_PilotDown>Pilot {0} is downed.</SSRA_PilotDown>
+    <SSRA_PilotAway>Pilot {0} is away.</SSRA_PilotAway>
+    <SSRA_PilotWaiting>Waiting for pilot {0} to board.</SSRA_PilotWaiting>
+    <SSRA_PilotOnBoard>Pilot {0} on board.</SSRA_PilotOnBoard>
+    <SSRA_PilotOrders>Pilots</SSRA_PilotOrders>
+    <SSRA_AssignPilot>Assign pilot: {0}</SSRA_AssignPilot>
+    <SSRA_RemovePilot>Unassign: {0}</SSRA_RemovePilot>
+    <SSRA_CallPilot>Call aboard: {0}</SSRA_CallPilot>
+    <SSRA_PilotBlocked>The pilot cannot reach the boarding point.</SSRA_PilotBlocked>
+    <SSRA_EmptyStation>Empty</SSRA_EmptyStation>
+    <SSRA_ServiceBusy>Aircraft reserved, refitting or scheduled for departure.</SSRA_ServiceBusy>
+    <SSRA_TowTo>Tow to: {0}</SSRA_TowTo>
+    <SSRA_Tow>Tow aircraft</SSRA_Tow>
+    <SSRA_CancelTow>Cancel tow</SSRA_CancelTow>
+    <SSRA_TowInvalid>Choose a reachable, vacant friendly stand, gantry or lift on this map.</SSRA_TowInvalid>
+    <SSRA_AutoRepair>Allow field repair</SSRA_AutoRepair>
+    <SSRA_AutoRearm>Allow rearming</SSRA_AutoRearm>
+    <SSRA_ServiceArms>Manage stores</SSRA_ServiceArms>
+    <SSRA_CancelLoad>Cancel cargo order</SSRA_CancelLoad>
+    <SSRA_Disarm>Unload all weapons and clear targets</SSRA_Disarm>
+    <SSRA_NoServiceStock>No accessible {0}. Still needed: {1}.</SSRA_NoServiceStock>
+    <SSRA_CannotService>Aircraft reserved by another worker or unreachable.</SSRA_CannotService>
+    <SSRA_NoFuelWork>No refueling needed or automatic refueling disabled.</SSRA_NoFuelWork>
+    <SSRA_NoAmmoWork>No stores to handle or automatic rearming disabled.</SSRA_NoAmmoWork>
+    <SSRA_NoRepairWork>No damage or field repairs disabled.</SSRA_NoRepairWork>
+    <SSRA_NoTowOrder>Choose a towing destination first.</SSRA_NoTowOrder>
+    <SSRA_LoadoutReadOnly>In flight · view only</SSRA_LoadoutReadOnly>
+    <SSRA_StationLeftOuter>Left outer</SSRA_StationLeftOuter>
+    <SSRA_StationLeftInner>Left inner</SSRA_StationLeftInner>
+    <SSRA_StationRightOuter>Right outer</SSRA_StationRightOuter>
+    <SSRA_StationRightInner>Right inner</SSRA_StationRightInner>
+    <SSRA_StationCenter>Center</SSRA_StationCenter>
+    <SSRA_StationLeft>Left {0}</SSRA_StationLeft>
+    <SSRA_StationRight>Right {0}</SSRA_StationRight>
+    <SSRA_StationAbsent>No station here</SSRA_StationAbsent>
+    <SSRA_StationBroken>Rack destroyed</SSRA_StationBroken>
+    <SSRA_StationRemoved>No rack installed</SSRA_StationRemoved>
+    <SSRA_StationReady>Ready</SSRA_StationReady>
+    <SSRA_StationWaiting>Awaiting delivery</SSRA_StationWaiting>
+    <SSRA_StationOffload>Awaiting unloading</SSRA_StationOffload>
+    <SSRA_StationShort>Short by {0} here, {1} across the aircraft.</SSRA_StationShort>
+    <SSRA_StationPayload>Fitted: {0} ×{1}    Planned: {2} ×{3}</SSRA_StationPayload>
+    <SSRA_StationStats>{0} kg each    Range: {1} cells    Cooldown: {2} s</SSRA_StationStats>
+    <SSRA_StationWorld>World range: {0} tiles</SSRA_StationWorld>
+    <SSRA_StationSource>Aboard {0}    Ground {1}    Mars {2}    In transit {3}</SSRA_StationSource>
+    <SSRA_StationSupply>Allocated elsewhere: {0}    Available here: {1}</SSRA_StationSupply>
+    <SSRA_LoadoutCurrent>Current load    {0} / {1} kg</SSRA_LoadoutCurrent>
+    <SSRA_LoadoutPlan>Planned load    {0} / {1} kg</SSRA_LoadoutPlan>
+    <SSRA_LoadoutOver>Over by {0} kg</SSRA_LoadoutOver>
+    <SSRA_LoadoutLack>Need {0} ×{1}</SSRA_LoadoutLack>
+    <SSRA_LoadoutReset>Reset</SSRA_LoadoutReset>
+    <SSRA_LoadoutApply>Confirm loadout</SSRA_LoadoutApply>
+    <SSRA_LoadoutPaint>Livery</SSRA_LoadoutPaint>
+    <SSRA_LoadoutHealth>Airframe  {0}%</SSRA_LoadoutHealth>
+    <SSRA_LoadoutStored>3D loadout</SSRA_LoadoutStored>
+    <SSRA_LoadoutWeight>Station / Payload</SSRA_LoadoutWeight>
+    <SSRA_LoadoutDisabled>Automatic rearming is off</SSRA_LoadoutDisabled>
+    <SSRA_LoadoutMissing>Rack unavailable</SSRA_LoadoutMissing>
+    <SSRA_LoadoutDraft>Preview · not confirmed</SSRA_LoadoutDraft>
+    <SSRA_LoadoutQuantity>Fitted / Planned</SSRA_LoadoutQuantity>
+    <SSRA_LoadoutActual>Fitted stores</SSRA_LoadoutActual>
+    <SSRA_LoadoutHardware>Installed rack hardware. Choose ammunition in aircraft inspection or in the underground hangar.</SSRA_LoadoutHardware>
+    <SSRA_LoadoutPassenger>Aboard: {0}</SSRA_LoadoutPassenger>
+    <SSRA_LoadoutEmptyCargo>Cargo hold empty</SSRA_LoadoutEmptyCargo>
+    <SSRA_LoadoutService>Auto-rearm</SSRA_LoadoutService>
+    <SSRA_LoadoutStock>Hangar supply</SSRA_LoadoutStock>
+    <SSRA_LoadoutBay>Internal bay</SSRA_LoadoutBay>
+    <SSRA_LoadoutPylon>External station</SSRA_LoadoutPylon>
+    <SSRA_StopRearm>Pause rearming</SSRA_StopRearm>
+    <SSRA_UnloadBeforeChanging>Unload this rack before selecting a different ammunition type.</SSRA_UnloadBeforeChanging>
+    <SSRA_ShortMissile>AIM-120D</SSRA_ShortMissile>
+    <SSRA_ShortBomb>HE bomb</SSRA_ShortBomb>
+    <SSRA_RunwayPeople>People or animals are on the roll path.</SSRA_RunwayPeople>
+    <SSRA_RunwayHazard>{0}\nRunway: {1} cells. Required: {2}. People or animals in the path: {3}.\nForcing the operation does not shorten the roll. Overruns and collisions can damage aircraft and buildings or kill bystanders.</SSRA_RunwayHazard>
+    <SSRA_ForceLanding>Force landing</SSRA_ForceLanding>
+    <SSRA_ForceTakeoff>Force takeoff</SSRA_ForceTakeoff>
+    <SSRA_WaitForClearance>Wait for clearance</SSRA_WaitForClearance>
+    <SSRA_RollStopped>Roll interrupted by an impact. Clear the obstacle before taxiing away.</SSRA_RollStopped>
+    <SSRA_VerticalImpact>At risk: {0} roof cells, {1} structures and {2} people or animals in the footprint.</SSRA_VerticalImpact>
+    <SSRA_VerticalRisk>Nearby units will be warned. Forcing a vertical landing can damage the aircraft and cause serious casualties.</SSRA_VerticalRisk>
+    <SSRA_VerticalBlocked>{0} is blocked or outside the map.</SSRA_VerticalBlocked>
+    <SSRA_VerticalInterrupted>Landing zone no longer safe. Vertical landing aborted.</SSRA_VerticalInterrupted>
+    <SSRA_TowNeeded>Aircraft stopped with no power. Designate a towing destination.</SSRA_TowNeeded>
+    <SSRA_GlideArrival>Power exhausted. Gliding into the map for an emergency landing.</SSRA_GlideArrival>
+    <SSRA_GlideSite>An aircraft made a forced landing. The airframe is repairable. Send a caravan or a VTOL aircraft.</SSRA_GlideSite>
+    <SSRA_RepairableSite>Recoverable aircraft: {0}  Durability {1}%</SSRA_RepairableSite>
+    <SSRA_GroupSortie>Launch a flight</SSRA_GroupSortie>
+    <SSRA_DispatchCount>Choose mission ({0} aircraft)</SSRA_DispatchCount>
+    <SSRA_JoinSortie>Add: {0}</SSRA_JoinSortie>
+    <SSRA_LeaveSortie>Remove: {0}</SSRA_LeaveSortie>
+    <SSRA_SortieShort>Some aircraft have less fuel or ammunition than requested. Launch anyway?</SSRA_SortieShort>
+    <SSRA_SortieUnarmed>No fighter in this flight has usable air weapons, ammunition and guidance.</SSRA_SortieUnarmed>
+    <SSRA_Assembling>Gathering near base: {0}/{1} aircraft</SSRA_Assembling>
+    <SSRA_DepartNow>Depart now</SSRA_DepartNow>
+    <SSRA_CancelSortie>Cancel sortie and return</SSRA_CancelSortie>
+    <SSRA_AutoAltitude>Use automatic altitude</SSRA_AutoAltitude>
+    <SSRA_AutomaticCruise>Auto ({0})</SSRA_AutomaticCruise>
+    <SSRA_NoFlightMap>Aircraft cannot operate on underground or non-planetary maps.</SSRA_NoFlightMap>
+    <SSRA_PlanStrike>Plan a strike…</SSRA_PlanStrike>
+    <SSRA_OrderStrike>Launch strike · {0} assignments</SSRA_OrderStrike>
+    <SSRA_UndoAttack>Undo last assignment</SSRA_UndoAttack>
+    <SSRA_StrikePoint>Point strike ×{0}</SSRA_StrikePoint>
+    <SSRA_StrikeLine>Line strike ×{0} · pick start and end</SSRA_StrikeLine>
+    <SSRA_StrikeMount>{0} · {1} · {2} ×{3} (ground)</SSRA_StrikeMount>
+    <SSRA_MissingEscort>Requires an armed escort</SSRA_MissingEscort>
+    <SSRA_EntryThreat>Evading an incoming missile before entry</SSRA_EntryThreat>
+    <SSRA_ViewAirspace>Airspace &amp; air defense</SSRA_ViewAirspace>
+    <SSRA_SetTerritory>Airspace: {0} tiles</SSRA_SetTerritory>
+    <SSRA_ControlNoPower>Console unpowered or broken</SSRA_ControlNoPower>
+    <SSRA_StandbyFighter>Assign interceptor</SSRA_StandbyFighter>
+    <SSRA_Scramble>Auto-intercept</SSRA_Scramble>
+    <SSRA_ClearStandby>Clear standby assignment</SSRA_ClearStandby>
+    <SSRA_ControlRadar>Base radar: 16 tiles · Detection: 1.5</SSRA_ControlRadar>
+    <SSRA_NoStandby>Not assigned</SSRA_NoStandby>
+    <SSRA_AlertAircraft>On standby: {0}</SSRA_AlertAircraft>
+    <SSRA_AirspaceLegend>Solid lines mark claims, amber marks disputes and dashed cyan shows radar coverage. Blue and red areas show known friendly and hostile control. Stripes indicate contested airspace.</SSRA_AirspaceLegend>
+    <SSRA_OverlapResolved>Airspace dispute with {0} resolved.</SSRA_OverlapResolved>
+    <SSRA_Overlap>Territorial airspace overlaps {0}. Goodwill decreases by {1} per day. Reduce your radius at the console.</SSRA_Overlap>
+    <SSRA_LeaveAirspace>Leave airspace</SSRA_LeaveAirspace>
+    <SSRA_RequestPass>Request transit</SSRA_RequestPass>
+    <SSRA_RefuseExit>Refuse exit (−5)</SSRA_RefuseExit>
+    <SSRA_ExitDemand>{0}: {1} requests departure. Request transit or head out within {2} ticks.</SSRA_ExitDemand>
+    <SSRA_PassageGranted>Transit through {0} granted for one day.</SSRA_PassageGranted>
+    <SSRA_NeutralArrival>Aircraft of {0} entered {1} without permission. Grant transit or order them to leave.</SSRA_NeutralArrival>
+    <SSRA_FlightContact>{0} detects hostiles: Bearing {1}°, {2} aircraft, about {3} tiles away.</SSRA_FlightContact>
+    <SSRA_HostileEntry> Inside {0} airspace. {1} aircraft ready.</SSRA_HostileEntry>
+    <SSRA_PassMenu>Airspace permits</SSRA_PassMenu>
+    <SSRA_RevokePass>Revoke transit · {0}</SSRA_RevokePass>
+    <SSRA_GrantPass>Allow one day of transit · {0}</SSRA_GrantPass>
+    <SSRA_RequestFlightPass>Request one day of transit · {0}</SSRA_RequestFlightPass>
+    <SSRA_ExpelContact>Order departure · {0}</SSRA_ExpelContact>
+    <SSRA_NoPassCandidates>No eligible neutral factions or airborne flights.</SSRA_NoPassCandidates>
+    <SSRA_DefenseAircraft>Engage aircraft</SSRA_DefenseAircraft>
+    <SSRA_DefenseMissiles>Missiles first</SSRA_DefenseMissiles>
+    <SSRA_DefenseHold>Hold fire</SSRA_DefenseHold>
+    <SSRA_MissileReserve>Keep {0} in reserve</SSRA_MissileReserve>
+    <SSRA_DefenseReach>World range: {0} tiles · Intercept chance {1}\n{2}</SSRA_DefenseReach>
+    <SSRA_MissileIntercepted>Missile intercepted</SSRA_MissileIntercepted>
+    <SSRA_GroundStation>Ground launcher</SSRA_GroundStation>
+    <SSRA_GroundAim>Ground target</SSRA_GroundAim>
+    <SSRA_StrikeProgress>Standoff strike: Fired {0} / {1}</SSRA_StrikeProgress>
+    <SSRA_CoverMissiles>Missile defense</SSRA_CoverMissiles>
+    <SSRA_StandoffStrike>Standoff strike…</SSRA_StandoffStrike>
+    <SSRA_StationDefenseTarget>Air defense ammunition or grounded aircraft</SSRA_StationDefenseTarget>
+    <SSRA_ConfirmStandoff>{0} · {1}\nFire {2} ×{3} and return to base.</SSRA_ConfirmStandoff>
+    <SSRA_StandoffDistance>Distance: {0} tiles · Launch range: {1} tiles\nLowest estimated energy margin in the flight after approach and return: {2}</SSRA_StandoffDistance>
+    <SSRA_ShortStandoff>Standoff</SSRA_ShortStandoff>
+    <SSRA_InterceptOdds>Intercept chance: {0}</SSRA_InterceptOdds>
+    <SSRA_GroundGuidance>Ground guidance</SSRA_GroundGuidance>
+    <SSRA_AirLayerClaims>Claims</SSRA_AirLayerClaims>
+    <SSRA_AirLayerRadar>Radar</SSRA_AirLayerRadar>
+    <SSRA_AirLayerControl>Control</SSRA_AirLayerControl>
+    <SSRA_AirKeyHostile>Hostile</SSRA_AirKeyHostile>
+    <SSRA_AirKeyContested>Contested</SSRA_AirKeyContested>
+    <SSRA_AirKeyDispute>Disputed</SSRA_AirKeyDispute>
+    <SSRA_AirKeyNeutral>Neutral border</SSRA_AirKeyNeutral>
+    <SSRA_CommandFold>Air defense  ·  {0} threats</SSRA_CommandFold>
+    <SSRA_CommandTitle>{0}  ·  Air defense</SSRA_CommandTitle>
+    <SSRA_CommandThreats>Threats</SSRA_CommandThreats>
+    <SSRA_CommandHostiles>Hostiles</SSRA_CommandHostiles>
+    <SSRA_CommandInbound>Ammunition</SSRA_CommandInbound>
+    <SSRA_CommandNeutral>Neutral</SSRA_CommandNeutral>
+    <SSRA_CommandId>ID</SSRA_CommandId>
+    <SSRA_CommandType>Type</SSRA_CommandType>
+    <SSRA_CommandBand>Alt.</SSRA_CommandBand>
+    <SSRA_CommandDistance>Tiles</SSRA_CommandDistance>
+    <SSRA_CommandCourse>Course</SSRA_CommandCourse>
+    <SSRA_CommandFire>Response</SSRA_CommandFire>
+    <SSRA_CommandClosing>Closing</SSRA_CommandClosing>
+    <SSRA_CommandCrossing>Crossing</SSRA_CommandCrossing>
+    <SSRA_CommandAway>Leaving</SSRA_CommandAway>
+    <SSRA_CommandHover>Hover</SSRA_CommandHover>
+    <SSRA_CommandClosest>Closest pass in 1 min: {0} tiles</SSRA_CommandClosest>
+    <SSRA_CommandFree>Unassigned</SSRA_CommandFree>
+    <SSRA_CommandAwayFighter>Scrambled</SSRA_CommandAwayFighter>
+    <SSRA_CommandShots>In flight ×{0}</SSRA_CommandShots>
+    <SSRA_CommandMissed>Missed</SSRA_CommandMissed>
+    <SSRA_CommandSelect>Select a contact to observe</SSRA_CommandSelect>
+    <SSRA_CommandWatch>Observe</SSRA_CommandWatch>
+    <SSRA_CommandStations>Missile batteries</SSRA_CommandStations>
+    <SSRA_CommandStandby>Interceptors</SSRA_CommandStandby>
+    <SSRA_CommandEmpty>No contacts</SSRA_CommandEmpty>
+    <SSRA_CommandReserve>Reserve {0}</SSRA_CommandReserve>
+    <SSRA_CommandReady>Ready</SSRA_CommandReady>
+    <SSRA_CommandPower>No power</SSRA_CommandPower>
+    <SSRA_CommandFault>Fault</SSRA_CommandFault>
+    <SSRA_CommandCooling>Cooling</SSRA_CommandCooling>
+    <SSRA_CommandSpent>Empty</SSRA_CommandSpent>
+    <SSRA_CommandStation>Site {0}</SSRA_CommandStation>
+    <SSRA_CommandIntercept>Intercept</SSRA_CommandIntercept>
+    <SSRA_CommandAuto>Auto</SSRA_CommandAuto>
+    <SSRA_CommandManual>Manual</SSRA_CommandManual>
+    <SSRA_CommandNoCrew>No pilot</SSRA_CommandNoCrew>
+    <SSRA_CommandNoFuel>No fuel</SSRA_CommandNoFuel>
+    <SSRA_CommandUnarmed>No air weapons</SSRA_CommandUnarmed>
+    <SSRA_CommandUnfit>Grounded</SSRA_CommandUnfit>
+    <SSRA_CommandBusy>Deployed</SSRA_CommandBusy>
+    <SSRA_CommandAmmo>Rounds {0}</SSRA_CommandAmmo>
+    <SSRA_CommandDispatchFailed>Unable to launch. Check the contact, combat radius and available runway.</SSRA_CommandDispatchFailed>
+    <SSRA_ContactWarning>AEW</SSRA_ContactWarning>
+    <SSRA_ContactMissile>Missile {0}</SSRA_ContactMissile>
+    <SSRA_ContactRange>{0} tiles</SSRA_ContactRange>
+    <SSRA_ObservedMissile>Inbound {0}    Speed {1} tiles/s</SSRA_ObservedMissile>
+    <SSRA_SharedMissile>Allied missile {0}    Speed {1} tiles/s</SSRA_SharedMissile>
+    <SSRA_CommandMiddle>Mid</SSRA_CommandMiddle>
+    <SSRA_RadarJet>JET</SSRA_RadarJet>
+    <SSRA_RadarMultiJet>MULTIJET</SSRA_RadarMultiJet>
+    <SSRA_RadarHeli>HELI</SSRA_RadarHeli>
+    <SSRA_RadarRocket>ROCKET</SSRA_RadarRocket>
+    <SSRA_RadarUnknown>?</SSRA_RadarUnknown>
+    <SSRA_ShortInfrared>AIM-9M</SSRA_ShortInfrared>
+    <SSRA_DrillHome>Start this exercise on a player colony map on the surface.</SSRA_DrillHome>
+    <SSRA_DrillResume>Continue watching</SSRA_DrillResume>
+    <SSRA_DrillRestart>Clear and restart</SSRA_DrillRestart>
+    <SSRA_DrillBusy>Exercise aircraft have been moved, loaded or merged. Cleanup is unsafe.</SSRA_DrillBusy>
+    <SSRA_DrillDefs>Required exercise aircraft or facilities are missing.</SSRA_DrillDefs>
+    <SSRA_DrillReadiness>Exercise wave cancelled. Check tower and SAM power, six loaded rounds and interceptor readiness.</SSRA_DrillReadiness>
+    <SSRA_DrillSpace>No safe site clear of rooms, people and existing facilities was found.</SSRA_DrillSpace>
+    <SSRA_DrillNoEnemy>No hostile faction or safe flight corridor is available. World combat skipped.</SSRA_DrillNoEnemy>
+    <SSRA_DrillStart>Radar aircraft on station. Air defense opens in 4 seconds. Interact to stay at the airfield.</SSRA_DrillStart>
+    <SSRA_DrillManual>Automatic switch canceled. Open the world map to start combat. Click here for the control tower.</SSRA_DrillManual>
+    <SSRA_DrillMerge>Fighters are closing on the flank. Select the flight to open the tracking view.</SSRA_DrillMerge>
+    <SSRA_DrillRange>Local range ready. Click to locate it. Keep it in view and clear of people and animals for live bombing.</SSRA_DrillRange>
+</LanguageData>

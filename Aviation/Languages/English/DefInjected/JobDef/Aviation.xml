@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_Job_BoardAircraft.reportString>boarding TargetA.</SSR_Job_BoardAircraft.reportString>
+  <SSR_Job_DeliverHangarSupplies.reportString>delivering TargetA to TargetB.</SSR_Job_DeliverHangarSupplies.reportString>
+  <SSR_Job_RefuelAircraft.reportString>refueling TargetA with TargetB.</SSR_Job_RefuelAircraft.reportString>
+  <SSR_Job_TowAircraft.reportString>towing TargetA to TargetB.</SSR_Job_TowAircraft.reportString>
+  <SSR_Job_RearmAircraft.reportString>handling ammunition and cargo for TargetA.</SSR_Job_RearmAircraft.reportString>
+  <SSR_Job_RepairAircraft.reportString>repairing TargetA.</SSR_Job_RepairAircraft.reportString>
+</LanguageData>

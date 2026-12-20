@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_WorkGiver_DeliverHangarSupplies.label>向地下格纳库运送物资</SSR_WorkGiver_DeliverHangarSupplies.label>
+  <SSR_WorkGiver_DeliverHangarSupplies.verb>运送整备物资</SSR_WorkGiver_DeliverHangarSupplies.verb>
+  <SSR_WorkGiver_DeliverHangarSupplies.gerund>运送整备物资</SSR_WorkGiver_DeliverHangarSupplies.gerund>
+  <SSR_WorkGiver_RefuelAircraft.label>为停放的飞机加油</SSR_WorkGiver_RefuelAircraft.label>
+  <SSR_WorkGiver_RefuelAircraft.verb>为飞机加油</SSR_WorkGiver_RefuelAircraft.verb>
+  <SSR_WorkGiver_RefuelAircraft.gerund>为飞机加油</SSR_WorkGiver_RefuelAircraft.gerund>
+  <SSR_WorkGiver_TowAircraft.label>拖移停放的飞机</SSR_WorkGiver_TowAircraft.label>
+  <SSR_WorkGiver_TowAircraft.verb>拖移飞机</SSR_WorkGiver_TowAircraft.verb>
+  <SSR_WorkGiver_TowAircraft.gerund>拖移飞机</SSR_WorkGiver_TowAircraft.gerund>
+  <SSR_WorkGiver_RearmAircraft.label>为飞机装卸弹药与货物</SSR_WorkGiver_RearmAircraft.label>
+  <SSR_WorkGiver_RearmAircraft.verb>为飞机装卸</SSR_WorkGiver_RearmAircraft.verb>
+  <SSR_WorkGiver_RearmAircraft.gerund>为飞机装卸</SSR_WorkGiver_RearmAircraft.gerund>
+  <SSR_WorkGiver_RepairAircraft.label>维修机体与受损模块</SSR_WorkGiver_RepairAircraft.label>
+  <SSR_WorkGiver_RepairAircraft.verb>维修飞机</SSR_WorkGiver_RepairAircraft.verb>
+  <SSR_WorkGiver_RepairAircraft.gerund>维修飞机</SSR_WorkGiver_RepairAircraft.gerund>
+</LanguageData>

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_ParkedAircraft.label>parked aircraft</SSR_ParkedAircraft.label>
+  <SSR_ParkedAircraft.description>An aircraft on the ground. Select a colonist and right-click the aircraft to board.</SSR_ParkedAircraft.description>
+  <SSR_AircraftFlyer.label>aircraft</SSR_AircraftFlyer.label>
+  <SSR_AircraftFlyer.description>An aircraft in motion. Set a destination, a patrol area or a landing point.</SSR_AircraftFlyer.description>
+  <SSR_Ammo_AIM120D.label>AIM-120D air-to-air missile</SSR_Ammo_AIM120D.label>
+  <SSR_Ammo_AIM120D.description>Active-guided missile for aircraft launchers and regional air defenses.</SSR_Ammo_AIM120D.description>
+  <SSR_Projectile_AIM120D.label>AIM-120D air-to-air missile</SSR_Projectile_AIM120D.label>
+  <SSR_AircraftParkingSpot.label>aircraft parking spot</SSR_AircraftParkingSpot.label>
+  <SSR_AircraftParkingSpot.description>Marks a parking position and heading. Assign an aircraft and set a taxi route to and from a runway.</SSR_AircraftParkingSpot.description>
+  <SSR_HangarDoor_Small.label>small hangar door</SSR_HangarDoor_Small.label>
+  <SSR_HangarDoor_Small.description>A seven-cell opening supported at both ends. Opens for approaching aircraft and stays open until the entire airframe clears the door.</SSR_HangarDoor_Small.description>
+  <SSR_HangarDoor_Medium.label>medium hangar door</SSR_HangarDoor_Medium.label>
+  <SSR_HangarDoor_Medium.description>A nine-cell opening supported at both ends. Opens for approaching aircraft and stays open until the entire airframe clears the door.</SSR_HangarDoor_Medium.description>
+  <SSR_HangarDoor_Large.label>large hangar door</SSR_HangarDoor_Large.label>
+  <SSR_HangarDoor_Large.description>A thirteen-cell opening supported at both ends. Opens for approaching aircraft and stays open until the entire airframe clears the door.</SSR_HangarDoor_Large.description>
+  <SSR_AircraftGantry.label>aircraft assembly gantry</SSR_AircraftGantry.label>
+  <SSR_AircraftGantry.description>The console is at the southeast corner. Build or refit aircraft in the seven-cell square between the columns.</SSR_AircraftGantry.description>
+  <SSR_RunwayArrestor.label>runway threshold and arresting gear</SSR_RunwayArrestor.label>
+  <SSR_RunwayArrestor.description>Defines a directional runway. Adjust its dimensions and manage departures and arrivals. An intact, enabled cable shortens the landing roll.</SSR_RunwayArrestor.description>
+  <SSR_HangarLift.label>underground hangar lift</SSR_HangarLift.label>
+  <SSR_HangarLift.description>Transfers parked aircraft. Vertical-lift aircraft can take off or land directly. Haulers deliver service supplies here when Mars Storage is unavailable.</SSR_HangarLift.description>
+  <SSR_HangarCatapult.label>underground launch catapult</SSR_HangarCatapult.label>
+  <SSR_HangarCatapult.description>Launches fixed-wing aircraft, excluding airborne carriers. Returning aircraft must land on a runway and enter the hangar by lift.</SSR_HangarCatapult.description>
+  <SSR_TwinAATurret.label>twin anti-aircraft gun</SSR_TwinAATurret.label>
+  <SSR_TwinAATurret.description>Tracks hostile aircraft within its firing envelope. Range and jamming affect its ability to see through stealth.</SSR_TwinAATurret.description>
+  <SSR_Ammo_AerialBomb_HE.label>high-explosive aerial bomb</SSR_Ammo_AerialBomb_HE.label>
+  <SSR_Ammo_AerialBomb_HE.description>Loaded onto a BRU-61 bomb rack for release over a designated target.</SSR_Ammo_AerialBomb_HE.description>
+  <SSR_Proj_AerialBomb_HE.label>high-explosive bomb</SSR_Proj_AerialBomb_HE.label>
+  <SSR_Proj_AntiAir_Shell.label>anti-aircraft shell</SSR_Proj_AntiAir_Shell.label>
+  <SSR_AircraftWreck.label>aircraft wreckage</SSR_AircraftWreck.label>
+  <SSR_AircraftWreck.description>An unrecognizable piece of an aircraft, a tangle of melted metal, broken composites and pipes. Smelt it at an electric smelter to recover steel and components.</SSR_AircraftWreck.description>
+    <SSR_AirTrafficControl.label>air traffic control console</SSR_AirTrafficControl.label>
+    <SSR_AirTrafficControl.description>Provides base radar, territorial airspace settings and automatic dispatch of a standby fighter. Manual flights do not require a powered controller.</SSR_AirTrafficControl.description>
+    <SSR_Ammo_Standoff.label>standoff land-attack missile</SSR_Ammo_Standoff.label>
+    <SSR_Ammo_Standoff.description>For an outer hardpoint. Can be fired at a ground position from the world map or during a flyby.</SSR_Ammo_Standoff.description>
+    <SSR_Projectile_Standoff.label>standoff land-attack missile</SSR_Projectile_Standoff.label>
+    <SSR_RegionalAirDefense.label>regional air defense station</SSR_RegionalAirDefense.label>
+    <SSR_RegionalAirDefense.description>Fires real missiles at hostile aircraft detected by friendly sensors or intercepts incoming missiles. Requires power. World airspace only.</SSR_RegionalAirDefense.description>
+    <SSR_RegionalAirDefense.comps.CompRefuelable.fuelLabel>air defense missiles</SSR_RegionalAirDefense.comps.CompRefuelable.fuelLabel>
+    <SSR_RegionalAirDefense.comps.CompRefuelable.fuelGizmoLabel>Missile supply</SSR_RegionalAirDefense.comps.CompRefuelable.fuelGizmoLabel>
+  <SSR_Ammo_AIM9M.label>AIM-9M infrared missile</SSR_Ammo_AIM9M.label>
+  <SSR_Ammo_AIM9M.description>Short-range, heat-seeking air-to-air missile.</SSR_Ammo_AIM9M.description>
+  <SSR_Projectile_AIM9M.label>AIM-9M infrared missile</SSR_Projectile_AIM9M.label>
+</LanguageData>

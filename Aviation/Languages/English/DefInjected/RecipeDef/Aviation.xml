@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_MakeAmmo_AIM120.label>make an AIM-120D air-to-air missile</SSR_MakeAmmo_AIM120.label>
+  <SSR_MakeAmmo_AIM120.description>Assemble one AIM-120D air-to-air missile at a machining table or CNC machine tool.</SSR_MakeAmmo_AIM120.description>
+  <SSR_MakeAmmo_AIM120.jobString>assembling an AIM-120D.</SSR_MakeAmmo_AIM120.jobString>
+  <SSR_MakeAmmo_AerialBomb_HE.label>make a high-explosive aerial bomb</SSR_MakeAmmo_AerialBomb_HE.label>
+  <SSR_MakeAmmo_AerialBomb_HE.description>Assemble one high-explosive bomb at a machining table or CNC machine tool.</SSR_MakeAmmo_AerialBomb_HE.description>
+  <SSR_MakeAmmo_AerialBomb_HE.jobString>assembling an aerial bomb.</SSR_MakeAmmo_AerialBomb_HE.jobString>
+  <SSR_SmeltAircraftWreck.label>smelt aircraft wreckage</SSR_SmeltAircraftWreck.label>
+  <SSR_SmeltAircraftWreck.description>Recover steel and components from a piece of aircraft wreckage.</SSR_SmeltAircraftWreck.description>
+  <SSR_SmeltAircraftWreck.jobString>Smelting aircraft wreckage.</SSR_SmeltAircraftWreck.jobString>
+    <SSR_MakeAmmo_Standoff.label>make a standoff land-attack missile</SSR_MakeAmmo_Standoff.label>
+    <SSR_MakeAmmo_Standoff.description>Assemble one standoff land-attack missile at a machining table or CNC machine tool.</SSR_MakeAmmo_Standoff.description>
+    <SSR_MakeAmmo_Standoff.jobString>assembling standoff missile.</SSR_MakeAmmo_Standoff.jobString>
+  <SSR_MakeAmmo_AIM9M.label>make an AIM-9M infrared missile</SSR_MakeAmmo_AIM9M.label>
+  <SSR_MakeAmmo_AIM9M.description>Assemble one AIM-9M infrared missile at a machining table or CNC machine tool.</SSR_MakeAmmo_AIM9M.description>
+  <SSR_MakeAmmo_AIM9M.jobString>assembling an AIM-9M.</SSR_MakeAmmo_AIM9M.jobString>
+</LanguageData>

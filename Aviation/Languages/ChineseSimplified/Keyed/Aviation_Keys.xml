@@ -1,0 +1,752 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SSRA_CancelOrder>取消订单</SSRA_CancelOrder>
+    <SSRA_AssemblyAndRefit>造机与改装</SSRA_AssemblyAndRefit>
+    <SSRA_DeliveryBlocked>新机已完工，请清空中央工作区以便交付。</SSRA_DeliveryBlocked>
+    <SSRA_AwaitingClearance>装配完毕，等待工作区净空。</SSRA_AwaitingClearance>
+    <SSRA_AssemblyProgress>装配进度：{0}</SSRA_AssemblyProgress>
+    <SSRA_AwaitingMaterials>等待运送装配材料</SSRA_AwaitingMaterials>
+    <SSRA_GantryIdle>天车空闲</SSRA_GantryIdle>
+    <SSRA_AirframeTooLarge>机体超出天车工作区。</SSRA_AirframeTooLarge>
+    <SSRA_WorkAreaOutsideMap>中央工作区超出地图。</SSRA_WorkAreaOutsideMap>
+    <SSRA_ClearBlueprints>请先清理中央工作区的蓝图与施工框架。</SSRA_ClearBlueprints>
+    <SSRA_ClearBuildings>请移开中央工作区的建筑或人员。</SSRA_ClearBuildings>
+    <SSRA_ClearItems>请先搬走中央工作区的物品。</SSRA_ClearItems>
+    <SSRA_InvalidParkingArea>中央工作区无法停放该机型，请检查地形和停放建筑定义。</SSRA_InvalidParkingArea>
+    <SSRA_CheckSlots>请检查机体的全部槽位。</SSRA_CheckSlots>
+    <SSRA_MissingSlot>缺少槽位：{0}</SSRA_MissingSlot>
+    <SSRA_RequiredSlot>必须安装：{0}</SSRA_RequiredSlot>
+    <SSRA_WrongSlot>模块与槽位不匹配：{0}</SSRA_WrongSlot>
+    <SSRA_UnmannedUnsupported>机体不支持无人航电。</SSRA_UnmannedUnsupported>
+    <SSRA_GantryBusy>天车已有订单或已离开地图。</SSRA_GantryBusy>
+    <SSRA_DeliverFirst>请先交付已完工的飞机。</SSRA_DeliverFirst>
+    <SSRA_MissingSupplyComp>天车缺少供料组件。</SSRA_MissingSupplyComp>
+    <SSRA_SelectAirframe>请选择机型。</SSRA_SelectAirframe>
+    <SSRA_RefitTargetGone>待改装飞机已离开工作区。</SSRA_RefitTargetGone>
+    <SSRA_RefitOwnOnly>只能改装在位的己方飞机。</SSRA_RefitOwnOnly>
+    <SSRA_CannotChangeAirframe>改装时不能更换机型。</SSRA_CannotChangeAirframe>
+    <SSRA_MoveAircraftFirst>中央已有飞机，请移开后再造新机。</SSRA_MoveAircraftFirst>
+    <SSRA_LiveryUnavailable>所选涂装不可用。</SSRA_LiveryUnavailable>
+    <SSRA_RefitCancelled>改装目标已离开或损毁，订单取消并退还已交材料。</SSRA_RefitCancelled>
+    <SSRA_ClearGantry>新机已完工，请清空天车中央工作区。</SSRA_ClearGantry>
+    <SSRA_RefitCostChanged>改装材料差额已变化，已退料，请重新选配。</SSRA_RefitCostChanged>
+    <SSRA_NoReturnSpace>地图没有空位安放天车退料，请清理后再拆除。</SSRA_NoReturnSpace>
+    <SSRA_GantryOutsideMap>天车外框超出地图。</SSRA_GantryOutsideMap>
+    <SSRA_InvalidSupportTerrain>天车立柱或控制台处的地形不允许建造。</SSRA_InvalidSupportTerrain>
+    <SSRA_ColumnsOverlap>天车立柱重叠。</SSRA_ColumnsOverlap>
+    <SSRA_GantryObstructed>天车立柱或控制台与建筑重叠。</SSRA_GantryObstructed>
+    <SSRA_OverlapsSupport>此处与天车支撑立柱或控制台重叠。</SSRA_OverlapsSupport>
+    <SSRA_PublicSpotFree>公共泊位：空闲</SSRA_PublicSpotFree>
+    <SSRA_PublicSpot>公共泊位：{0}</SSRA_PublicSpot>
+    <SSRA_AssignedAircraft>专属飞机：{0}</SSRA_AssignedAircraft>
+    <SSRA_AssignedAway>\n专属飞机未停入</SSRA_AssignedAway>
+    <SSRA_AssignedPresent>\n专属飞机已停入</SSRA_AssignedPresent>
+    <SSRA_OtherOccupant>\n其他飞机占用：{0}</SSRA_OtherOccupant>
+    <SSRA_AssignAircraft>指定停放飞机</SSRA_AssignAircraft>
+    <SSRA_ClearAssignment>解除专属绑定</SSRA_ClearAssignment>
+    <SSRA_DoorNeedsWalls>机库门两端需要连续墙体支撑。</SSRA_DoorNeedsWalls>
+    <SSRA_NoMatchingDoor>当前墙口净宽没有对应的机库门。</SSRA_NoMatchingDoor>
+    <SSRA_DoorWidth>当前墙口净宽为 {0} 格，请使用{1}。</SSRA_DoorWidth>
+    <SSRA_CenterDoor>请将机库门对准两侧墙口的中心。</SSRA_CenterDoor>
+    <SSRA_RunwayName>跑道 {0}</SSRA_RunwayName>
+    <SSRA_Available>可用</SSRA_Available>
+    <SSRA_DisabledOrDamaged>关闭或受损</SSRA_DisabledOrDamaged>
+    <SSRA_RunwayStats>{0}：{1} × {2} 格（净宽 {5} 格）\n阻拦索：{3}　排队：{4}</SSRA_RunwayStats>
+    <SSRA_RunwayLength>跑道长度</SSRA_RunwayLength>
+    <SSRA_RunwayWidth>跑道宽度</SSRA_RunwayWidth>
+    <SSRA_UseArrestor>启用阻拦索</SSRA_UseArrestor>
+    <SSRA_ArrestorDesc>完好时缩短飞机降落滑跑距离。</SSRA_ArrestorDesc>
+    <SSRA_AirfieldRoutes>机场路线</SSRA_AirfieldRoutes>
+    <SSRA_RoutesDesc>显示本地图的全部跑道与滑行路线。</SSRA_RoutesDesc>
+    <SSRA_ArrestorBusy>起降过程中不能切换阻拦索。</SSRA_ArrestorBusy>
+    <SSRA_CellCount>{0} 格</SSRA_CellCount>
+    <SSRA_RunwayBusy>请等待跑道空闲后再调整尺寸。</SSRA_RunwayBusy>
+    <SSRA_RunwayTooSmall>跑道至少需要 20 格长、5 格宽。</SSRA_RunwayTooSmall>
+    <SSRA_OddWidthRequired>跑道宽度必须为奇数。</SSRA_OddWidthRequired>
+    <SSRA_RunwayOutsideMap>跑道超出地图。</SSRA_RunwayOutsideMap>
+    <SSRA_RunwayOccupied>跑道上还有飞机。</SSRA_RunwayOccupied>
+    <SSRA_AvoidRunways>请避开其他跑道的起降区域。</SSRA_AvoidRunways>
+    <SSRA_RunwayRemoved>跑道已拆除。</SSRA_RunwayRemoved>
+    <SSRA_NoTaxiSpace>跑道入口没有足够的滑行空间。</SSRA_NoTaxiSpace>
+    <SSRA_TakeoffDistance>起飞至少需要 {0} 格，当前跑道长 {1} 格。</SSRA_TakeoffDistance>
+    <SSRA_NoApproachSpace>跑道前方没有足够的进近空间。</SSRA_NoApproachSpace>
+    <SSRA_LandingDistance>降落至少需要 {0} 格，当前跑道长 {1} 格。</SSRA_LandingDistance>
+    <SSRA_WingspanTooWide>飞机翼展超过跑道宽度。</SSRA_WingspanTooWide>
+    <SSRA_ShortenRunway>跑道超出地图，请缩短跑道。</SSRA_ShortenRunway>
+    <SSRA_RunwayOverlap>跑道与其他起降区域重叠，请调整长度或宽度。</SSRA_RunwayOverlap>
+    <SSRA_RunwayRoofed>跑道必须露天，请移除屋顶。</SSRA_RunwayRoofed>
+    <SSRA_RunwayBlocked>跑道上有障碍物。</SSRA_RunwayBlocked>
+    <SSRA_AssignRunway>绑定默认跑道</SSRA_AssignRunway>
+    <SSRA_AddWaypoint>添加滑行拐点</SSRA_AddWaypoint>
+    <SSRA_ClearRoute>清除路线</SSRA_ClearRoute>
+    <SSRA_UndoSegment>撤销末段</SSRA_UndoSegment>
+    <SSRA_TaxiRoute>默认跑道：{0}　滑行拐点：{1}</SSRA_TaxiRoute>
+    <SSRA_InvalidRoute>停机路线已失效。</SSRA_InvalidRoute>
+    <SSRA_SpotUnavailable>泊位被占用、已指定其他飞机或净空不足。</SSRA_SpotUnavailable>
+    <SSRA_GantryInUse>天车正在装配或交付飞机。</SSRA_GantryInUse>
+    <SSRA_WaypointOutside>请在跑道外选择新的滑行拐点。</SSRA_WaypointOutside>
+    <SSRA_FriendlyControl>我方控空</SSRA_FriendlyControl>
+    <SSRA_HostileDenial>敌方夺空</SSRA_HostileDenial>
+    <SSRA_Contested>交战空域</SSRA_Contested>
+    <SSRA_OpenAirspace>公共空域</SSRA_OpenAirspace>
+    <SSRA_Territory>{0}领空　声明 {1} / 探测 {2} 格</SSRA_Territory>
+    <SSRA_Contacts>侦察到 {0} 架敌机。</SSRA_Contacts>
+    <SSRA_CannotEngage>目标不可锁定，或没有符合当前高度与目标类型的已装弹模块。</SSRA_CannotEngage>
+    <SSRA_DropBlocked>机下空间不足，未投放的货物仍在机舱。</SSRA_DropBlocked>
+    <SSRA_PickupInvalid>请在机身下方或邻格选择可接载的殖民者或物资，并检查座位和载重。</SSRA_PickupInvalid>
+    <SSRA_RunwayQueue>\n跑道：{0}　排队顺序：{1}/{2}</SSRA_RunwayQueue>
+    <SSRA_CancelRunway>取消跑道请求</SSRA_CancelRunway>
+    <SSRA_TaxiToParking>滑行至停放点</SSRA_TaxiToParking>
+    <SSRA_HoverAttack>悬停攻击</SSRA_HoverAttack>
+    <SSRA_FlybyStrike>飞掠轰炸 / 攻击</SSRA_FlybyStrike>
+    <SSRA_ScanAirspace>侦察空域</SSRA_ScanAirspace>
+    <SSRA_HoverPickup>悬停接载</SSRA_HoverPickup>
+    <SSRA_HoverUnload>悬停卸货</SSRA_HoverUnload>
+    <SSRA_Rappel>索降乘员</SSRA_Rappel>
+    <SSRA_LandOnRunway>在指定跑道降落</SSRA_LandOnRunway>
+    <SSRA_FlyTo>飞往指定点</SSRA_FlyTo>
+    <SSRA_CirclePoint>绕点盘旋</SSRA_CirclePoint>
+    <SSRA_HoverAt>定点悬停</SSRA_HoverAt>
+    <SSRA_SelectLanding>选择降落点</SSRA_SelectLanding>
+    <SSRA_ChangeAltitude>切换高度</SSRA_ChangeAltitude>
+    <SSRA_InvalidPhase>当前飞行状态无法执行该指令。</SSRA_InvalidPhase>
+    <SSRA_ParkNearby>滑跑后就近停放</SSRA_ParkNearby>
+    <SSRA_TaxiTo>滑入{0} {1}</SSRA_TaxiTo>
+    <SSRA_InvalidParking>目标格无法停放该机型。</SSRA_InvalidParking>
+    <SSRA_TakeoffAborted>起飞中止，请检查跑道和飞机状态。</SSRA_TakeoffAborted>
+    <SSRA_ExitBlocked>跑道出口 {0} 受阻，请清理障碍或指定滑行停放点。</SSRA_ExitBlocked>
+    <SSRA_DestinationRemoved>目标停机设施已移除，请重新指定停放点。</SSRA_DestinationRemoved>
+    <SSRA_GearProtected>地面和接地阶段不可收起起落架，已恢复自动控制。</SSRA_GearProtected>
+    <SSRA_LandingGear>起落架</SSRA_LandingGear>
+    <SSRA_GearExtended>起落架：强制放下</SSRA_GearExtended>
+    <SSRA_GearRetracted>起落架：强制收起</SSRA_GearRetracted>
+    <SSRA_GearAutoDown>起落架：自动（已放下）</SSRA_GearAutoDown>
+    <SSRA_GearAutoUp>起落架：自动（已收起）</SSRA_GearAutoUp>
+    <SSRA_GearAutoMoving>起落架：自动（收放中）</SSRA_GearAutoMoving>
+    <SSRA_InspectAircraft>检视飞机</SSRA_InspectAircraft>
+    <SSRA_InspectAircraftDesc>查看机体和当前挂载。按住鼠标右键拖动旋转视角，滚轮缩放，按中键复位。</SSRA_InspectAircraftDesc>
+    <SSRA_ChangeLivery>切换涂装</SSRA_ChangeLivery>
+    <SSRA_AircraftDisabled>机体损毁，或必装模块缺失、损坏。</SSRA_AircraftDisabled>
+    <SSRA_NoPower>没有可用的能源或推进动力。</SSRA_NoPower>
+    <SSRA_Overloaded>乘员、货物和实弹的总质量已超过最大有效载重。</SSRA_Overloaded>
+    <SSRA_CannotTakeoff>无法起飞，请检查舱内载荷、飞行构型与起飞目标。</SSRA_CannotTakeoff>
+    <SSRA_CannotLand>无法在此降落，请检查飞行状态和整机占地范围内的障碍物。</SSRA_CannotLand>
+    <SSRA_Low>低空</SSRA_Low>
+    <SSRA_Medium>中空</SSRA_Medium>
+    <SSRA_High>高空</SSRA_High>
+    <SSRA_OrbitalAltitude>轨道高度</SSRA_OrbitalAltitude>
+    <SSRA_Default>默认</SSRA_Default>
+    <SSRA_HullHealth>机体耐久：{0} / {1}</SSRA_HullHealth>
+    <SSRA_Energy>{0} / {1}</SSRA_Energy>
+    <SSRA_EmptyRange>空载最大航程：{0}</SSRA_EmptyRange>
+    <SSRA_LoadedRange>满载航程：{0}</SSRA_LoadedRange>
+    <SSRA_CurrentRange>巡航上限：{0}　往返半径：{1}</SSRA_CurrentRange>
+    <SSRA_Crew>乘员：{0} / {1}，{2} kg</SSRA_Crew>
+    <SSRA_Cargo>普通货物：{0} / {1} kg</SSRA_Cargo>
+    <SSRA_AmmoMass>已挂实弹：{0} kg</SSRA_AmmoMass>
+    <SSRA_Payload>有效载荷：{0} / {1} kg</SSRA_Payload>
+    <SSRA_Livery>当前涂装：{0}</SSRA_Livery>
+    <SSRA_UnlimitedRange>无限航程</SSRA_UnlimitedRange>
+    <SSRA_TileCount>{0} 世界格</SSRA_TileCount>
+    <SSRA_TaxiForTakeoff>滑行起飞</SSRA_TaxiForTakeoff>
+    <SSRA_QueueTakeoff>按预设路线排队起飞</SSRA_QueueTakeoff>
+    <SSRA_VerticalDeparture>垂直起飞并飞往指定点</SSRA_VerticalDeparture>
+    <SSRA_VerticalHover>垂直起飞并悬停</SSRA_VerticalHover>
+    <SSRA_UnloadCargo>卸出货物</SSRA_UnloadCargo>
+    <SSRA_Disembark>弹出乘员</SSRA_Disembark>
+    <SSRA_NoCargoSpace>附近没有足够的空间卸出全部货物。</SSRA_NoCargoSpace>
+    <SSRA_NoCrewSpace>附近没有足够的空间让全部乘员离机。</SSRA_NoCrewSpace>
+    <SSRA_TaxiFailed>无法滑行起飞，请检查飞机、路线和跑道状态。</SSRA_TaxiFailed>
+    <SSRA_TakeoffVia>经跑道 {0} 起飞</SSRA_TakeoffVia>
+    <SSRA_NoRunway>没有可供起飞的跑道。</SSRA_NoRunway>
+    <SSRA_LowFuelAndAmmo>当前能源与实弹均未达到整备目标，是否仍要起飞？</SSRA_LowFuelAndAmmo>
+    <SSRA_LowFuel>当前能源尚未达到整备目标，是否仍要起飞？</SSRA_LowFuel>
+    <SSRA_LowAmmo>实弹未达到计划数量，是否仍要起飞？</SSRA_LowAmmo>
+    <SSRA_ConfirmTakeoff>确定起飞</SSRA_ConfirmTakeoff>
+    <SSRA_CancelTakeoff>取消起飞</SSRA_CancelTakeoff>
+    <SSRA_Board>登机：{0}</SSRA_Board>
+    <SSRA_Patrol>飞赴此地并巡逻 / 悬停</SSRA_Patrol>
+    <SSRA_Intercept>拦截编队</SSRA_Intercept>
+    <SSRA_RescueMission>前往搜救与打捞</SSRA_RescueMission>
+    <SSRA_EnterFlyby>飞掠进入地图</SSRA_EnterFlyby>
+    <SSRA_EnterHover>悬停进入地图（仅垂直起降机）</SSRA_EnterHover>
+    <SSRA_ApproachLanding>进场降落</SSRA_ApproachLanding>
+    <SSRA_WorldDeparture>出击大地图</SSRA_WorldDeparture>
+    <SSRA_NoEligibleAircraft>没有符合本设施出击条件的飞机。</SSRA_NoEligibleAircraft>
+    <SSRA_HoldOnMap>没有可用的降落设施，飞机已在图内待命。</SSRA_HoldOnMap>
+    <SSRA_CrashAlert>飞机坠毁，已标记现场。选中远行队后右键点击坠毁点，或派垂直起降机前往搜救。</SSRA_CrashAlert>
+    <SSRA_CrashStats>幸存者 {0} 人　可打捞 {1} 件\n剩余 {2} 天</SSRA_CrashStats>
+    <SSRA_Rescue>搜救与打捞</SSRA_Rescue>
+    <SSRA_SendRescue>派遣航空编队 {0} 前往搜救</SSRA_SendRescue>
+    <SSRA_BringRescue>右键坠毁点派远行队进入，或选择可垂直起降的编队。</SSRA_BringRescue>
+    <SSRA_Friendly>我方</SSRA_Friendly>
+    <SSRA_SquadronName>{0}编队 {1}</SSRA_SquadronName>
+    <SSRA_EnemySighted>发现敌机</SSRA_EnemySighted>
+    <SSRA_NoContacts>未发现敌机</SSRA_NoContacts>
+    <SSRA_SquadronStats>{0}\n{1}：{2} 架　{3}　速度 {4} 格/天\n{5}　{6}\n</SSRA_SquadronStats>
+    <SSRA_SquadronRadii>机载探测 {0}　对空火力 {1} 格</SSRA_SquadronRadii>
+    <SSRA_AirCommand>空战指挥</SSRA_AirCommand>
+    <SSRA_TrackingView>追踪视景</SSRA_TrackingView>
+    <SSRA_SetCourse>指定航线</SSRA_SetCourse>
+    <SSRA_ReturnHome>编队返航</SSRA_ReturnHome>
+    <SSRA_CruiseAltitude>编队巡航高度</SSRA_CruiseAltitude>
+    <SSRA_SplitSquadron>拆分编队</SSRA_SplitSquadron>
+    <SSRA_CatapultLaunch>弹射起飞</SSRA_CatapultLaunch>
+    <SSRA_CatapultUnavailable>弹射口不可用。</SSRA_CatapultUnavailable>
+    <SSRA_ChooseStored>请选择格纳库内的飞机。</SSRA_ChooseStored>
+    <SSRA_CarrierRejected>空中母舰无法通过地下弹射口起飞。</SSRA_CarrierRejected>
+    <SSRA_UseLift>具备悬停能力的飞机请使用升降井垂直起飞。</SSRA_UseLift>
+    <SSRA_FixedWingOnly>弹射口仅允许非母舰级固定翼飞机起飞。</SSRA_FixedWingOnly>
+    <SSRA_CatapultBlocked>弹射区域存在屋顶或障碍物。</SSRA_CatapultBlocked>
+    <SSRA_HangarEmpty>地下格纳库内没有飞机。</SSRA_HangarEmpty>
+    <SSRA_LiftUnavailable>升降井不可用。</SSRA_LiftUnavailable>
+    <SSRA_HoverRequired>只有具备悬停能力的飞机才能垂直起降。</SSRA_HoverRequired>
+    <SSRA_LiftBusy>升降井正在使用。</SSRA_LiftBusy>
+    <SSRA_LiftReserved>井台已指定其他飞机。</SSRA_LiftReserved>
+    <SSRA_LiftClearance>井台净空不足。</SSRA_LiftClearance>
+    <SSRA_LiftRoofed>井台上方有屋顶或天车横梁，无法垂直起降。</SSRA_LiftRoofed>
+    <SSRA_LiftBlocked>井台有障碍物。</SSRA_LiftBlocked>
+    <SSRA_SelectLocal>请选择本地图的飞机。</SSRA_SelectLocal>
+    <SSRA_SelectAirborne>请选择空中的己方飞机。</SSRA_SelectAirborne>
+    <SSRA_HangarFull>地下格纳库已满。</SSRA_HangarFull>
+    <SSRA_LiftLandingSpace>井台没有足够的降落空间。</SSRA_LiftLandingSpace>
+    <SSRA_StoreAircraft>收入地下格纳库</SSRA_StoreAircraft>
+    <SSRA_RaiseAircraft>升至井台</SSRA_RaiseAircraft>
+    <SSRA_LiftLaunch>从井台垂直起飞</SSRA_LiftLaunch>
+    <SSRA_LiftLanding>垂直降落入库</SSRA_LiftLanding>
+    <SSRA_AwaitLanding>等待指定飞机降落入库。</SSRA_AwaitLanding>
+    <SSRA_NoNearbyAircraft>井台及邻接停机位置没有可入库的飞机。</SSRA_NoNearbyAircraft>
+    <SSRA_NoSuitableAircraft>格纳库内没有符合条件的飞机。</SSRA_NoSuitableAircraft>
+    <SSRA_AircraftNumber>{0}　编号 {1}</SSRA_AircraftNumber>
+    <SSRA_AircraftLeftLift>飞机已离开升降井。</SSRA_AircraftLeftLift>
+    <SSRA_OwnAircraftOnly>只能收入己方飞机。</SSRA_OwnAircraftOnly>
+    <SSRA_AircraftDestroyed>飞机已损毁。</SSRA_AircraftDestroyed>
+    <SSRA_ParkAtLift>请将飞机停在井台或邻接的空闲天车、泊位。</SSRA_ParkAtLift>
+    <SSRA_PassengersRemain>仍有乘员未能安全离机，请清理井口后再入库。</SSRA_PassengersRemain>
+    <SSRA_NotStored>飞机不在本地图的地下格纳库。</SSRA_NotStored>
+    <SSRA_ServiceActive>飞机正在整备，请先完成或取消订单。</SSRA_ServiceActive>
+    <SSRA_PlatformUnavailable>井台已占用、已指定其他飞机或净空不足。</SSRA_PlatformUnavailable>
+    <SSRA_LaunchUnavailable>起飞设施不可用。</SSRA_LaunchUnavailable>
+    <SSRA_Unserviceable>机体已损毁或缺少有效的必装模块。</SSRA_Unserviceable>
+    <SSRA_InsufficientPower>飞机能源不足或推进器不可用。</SSRA_InsufficientPower>
+    <SSRA_CannotCruise>飞机无法巡航。</SSRA_CannotCruise>
+    <SSRA_MissingFlyer>缺少飞行器运动定义。</SSRA_MissingFlyer>
+    <SSRA_PilotsAtLaunch>需要指派 {0} 名驾驶员并通知登机。</SSRA_PilotsAtLaunch>
+    <SSRA_TargetNotStored>目标飞机不在库内。</SSRA_TargetNotStored>
+    <SSRA_OrderPending>该机已有未完成的订单。</SSRA_OrderPending>
+    <SSRA_NothingToRepair>该槽位没有可维修的模块。</SSRA_NothingToRepair>
+    <SSRA_FullHealth>目标已是满耐久。</SSRA_FullHealth>
+    <SSRA_UnknownLivery>未知涂装。</SSRA_UnknownLivery>
+    <SSRA_LiveryFailed>无法应用涂装。</SSRA_LiveryFailed>
+    <SSRA_OrdinaryCargoOnly>只能装入普通货物。</SSRA_OrdinaryCargoOnly>
+    <SSRA_PositiveAmount>装货数量必须大于零。</SSRA_PositiveAmount>
+    <SSRA_PayloadLimit>剩余载重不足。</SSRA_PayloadLimit>
+    <SSRA_CapacityLimit>格纳库已达最大容量。</SSRA_CapacityLimit>
+    <SSRA_ExpansionQueued>已安排格纳库扩容。</SSRA_ExpansionQueued>
+    <SSRA_RequiredModule>不能拆除必装模块。</SSRA_RequiredModule>
+    <SSRA_IncompatibleModule>模块与槽位不匹配。</SSRA_IncompatibleModule>
+    <SSRA_UnknownSlot>改装目标槽位不存在。</SSRA_UnknownSlot>
+    <SSRA_SupportDenied>交战空域或敌方夺空时无法呼叫空中火力。请先夺取当地制空权。</SSRA_SupportDenied>
+    <SSRA_ModName>SSR 航空</SSRA_ModName>
+    <SSRA_CombatPause>大地图空战接战紧急信件自动暂停</SSRA_CombatPause>
+    <SSRA_PauseDefault>跟随原版紧急信件暂停设置</SSRA_PauseDefault>
+    <SSRA_PauseAlways>接战时总是自动暂停</SSRA_PauseAlways>
+    <SSRA_PauseNever>接战时不自动暂停</SSRA_PauseNever>
+    <SSRA_CombatAlert>空战警报</SSRA_CombatAlert>
+    <SSRA_CombatLetter>我方航空编队已接战。跳转至编队，选择「空战指挥」或「第三人称追踪视景」。</SSRA_CombatLetter>
+    <SSRA_AllyMarker>我</SSRA_AllyMarker>
+    <SSRA_EnemyMarker>敌</SSRA_EnemyMarker>
+    <SSRA_MissileTarget>导弹  {0} → {1}</SSRA_MissileTarget>
+    <SSRA_Selection>{0}    {1}    已选 {2} 架</SSRA_Selection>
+    <SSRA_LauncherGuidance>载机引导</SSRA_LauncherGuidance>
+    <SSRA_AutonomousTracking>自主追踪</SSRA_AutonomousTracking>
+    <SSRA_GuidanceLost>导弹失锁：射手脱离</SSRA_GuidanceLost>
+    <SSRA_MissileEvaded>导弹失锁：目标规避</SSRA_MissileEvaded>
+    <SSRA_MissileContactLost>导弹失锁：失去接触</SSRA_MissileContactLost>
+    <SSRA_MissileOvershot>导弹失锁：飞越目标</SSRA_MissileOvershot>
+    <SSRA_MissileHud>跟拍导弹    {0}  →  {1}     航速 {2} 格/秒    剩余 {3} 刻</SSRA_MissileHud>
+    <SSRA_Heading>{0}  #{1}   {2}  航向 {3}°</SSRA_Heading>
+    <SSRA_Attitude>俯仰 {0}°  滚转 {1}°  {2} 格/天</SSRA_Attitude>
+    <SSRA_CombatStats>耐久 {0}/{1}    导弹 {2}    航弹 {3}</SSRA_CombatStats>
+    <SSRA_CombatEnergy>能源 {0}</SSRA_CombatEnergy>
+    <SSRA_ExitTracking>返回大地图</SSRA_ExitTracking>
+    <SSRA_PreviousTarget>上一个</SSRA_PreviousTarget>
+    <SSRA_NextTarget>下一个</SSRA_NextTarget>
+    <SSRA_TrackInbound>追踪来弹</SSRA_TrackInbound>
+    <SSRA_SelectAll>选择整队</SSRA_SelectAll>
+    <SSRA_Pause>暂停</SSRA_Pause>
+    <SSRA_FocusFire>集火当前敌机</SSRA_FocusFire>
+    <SSRA_Evade>规避与干扰</SSRA_Evade>
+    <SSRA_Disengage>脱离返航</SSRA_Disengage>
+    <SSRA_Redirect>分队改向</SSRA_Redirect>
+    <SSRA_ClearSelection>清除选择</SSRA_ClearSelection>
+    <SSRA_NoInbound>当前飞机没有来袭导弹。</SSRA_NoInbound>
+    <SSRA_SelectFriendFirst>请先选择己方飞机，再点选探测范围内的敌机。</SSRA_SelectFriendFirst>
+    <SSRA_SameSquadron>请在同一编队内选择需要分离的飞机。</SSRA_SameSquadron>
+    <SSRA_AssemblyWork>装配工作量：{0}</SSRA_AssemblyWork>
+    <SSRA_RangePreview>空载最大航程：{0}\n满载航程：{1}\n</SSRA_RangePreview>
+    <SSRA_SpeedPreview>世界巡航速度：{0} 格/天\n图内速度：{1} 格/秒\n</SSRA_SpeedPreview>
+    <SSRA_PayloadPreview>最大有效载重：{0} kg\n所需驾驶员：{1} 人</SSRA_PayloadPreview>
+    <SSRA_DefaultLivery>默认涂装</SSRA_DefaultLivery>
+    <SSRA_ChooseChanges>请选择需要更换的模块或涂装。</SSRA_ChooseChanges>
+    <SSRA_BuildTitle>航空装配天车  /  建造新机</SSRA_BuildTitle>
+    <SSRA_RefitTitle>航空装配天车  /  在位改装</SSRA_RefitTitle>
+    <SSRA_NoAirframes>没有适配当前天车的机型。</SSRA_NoAirframes>
+    <SSRA_Airframe>机型</SSRA_Airframe>
+    <SSRA_NotInstalled>未安装</SSRA_NotInstalled>
+    <SSRA_AircraftLivery>机体涂装</SSRA_AircraftLivery>
+    <SSRA_Performance>装配后性能</SSRA_Performance>
+    <SSRA_MaterialsNeeded>本次需补交材料</SSRA_MaterialsNeeded>
+    <SSRA_Refunds>本次净退回材料</SSRA_Refunds>
+    <SSRA_None>无</SSRA_None>
+    <SSRA_OrderSubmitted>已提交订单。关闭窗口后天车将继续工作。</SSRA_OrderSubmitted>
+    <SSRA_ReadyToBuild>中央工作区净空，允许装配。</SSRA_ReadyToBuild>
+    <SSRA_StartBuild>开始装配</SSRA_StartBuild>
+    <SSRA_StartRefit>开始改装</SSRA_StartRefit>
+    <SSRA_NoSlotOptions>当前槽位没有可用模块。</SSRA_NoSlotOptions>
+    <SSRA_Hangar>地下格纳库</SSRA_Hangar>
+    <SSRA_HangarDesc>查看机群与整备进度，维修、改装、装卸、扩容或安排出击。</SSRA_HangarDesc>
+    <SSRA_StorageAvailable>火星仓储 · 缺料转人工</SSRA_StorageAvailable>
+    <SSRA_ManualHaul>人工搬运</SSRA_ManualHaul>
+    <SSRA_ServicePaused>无可用升降井，整备暂停</SSRA_ServicePaused>
+    <SSRA_HangarTitle>地下格纳库   {0} / {1}    等级 {2}    {3}</SSRA_HangarTitle>
+    <SSRA_Service>工单与扩容</SSRA_Service>
+    <SSRA_NoOrders>暂无施工订单</SSRA_NoOrders>
+    <SSRA_HangarFacility>机库</SSRA_HangarFacility>
+    <SSRA_Serial>编号 {0}</SSRA_Serial>
+    <SSRA_ExpansionProgress>扩容 {0}</SSRA_ExpansionProgress>
+    <SSRA_LoadRemaining>装货 还需{0} ×{1}</SSRA_LoadRemaining>
+    <SSRA_RefitProgress>改装 {0}</SSRA_RefitProgress>
+    <SSRA_RepairProgress>维修 {0}</SSRA_RepairProgress>
+    <SSRA_Cancel>取消</SSRA_Cancel>
+    <SSRA_Shortfall>待补：{0} × {1}</SSRA_Shortfall>
+    <SSRA_AwaitReturns>等待退回物资：{0} 件</SSRA_AwaitReturns>
+    <SSRA_ExpansionWork>扩容地下机库   工时 {0}</SSRA_ExpansionWork>
+    <SSRA_Expand>扩容</SSRA_Expand>
+    <SSRA_Required>需要：{0} × {1}</SSRA_Required>
+    <SSRA_HullStatus>机身耐久  {0} / {1}</SSRA_HullStatus>
+    <SSRA_EnergyStatus>{0}  {1} / {2}</SSRA_EnergyStatus>
+    <SSRA_RepairHull>维修机身</SSRA_RepairHull>
+    <SSRA_HullCost>机身维修需</SSRA_HullCost>
+    <SSRA_HangarRanges>空载最大航程 {0}    满载航程 {1}</SSRA_HangarRanges>
+    <SSRA_MassStatus>有效载重 {0}/{1} kg    需驾驶员 {2} 人</SSRA_MassStatus>
+    <SSRA_SlotStatus>{0}：{1}</SSRA_SlotStatus>
+    <SSRA_Configure>选配</SSRA_Configure>
+    <SSRA_RepairCost>维修需</SSRA_RepairCost>
+    <SSRA_RepairModule>维修模块</SSRA_RepairModule>
+    <SSRA_Remove>拆除</SSRA_Remove>
+    <SSRA_Supply>补交</SSRA_Supply>
+    <SSRA_Return>退回</SSRA_Return>
+    <SSRA_RefitWork>改装工作量 {0}</SSRA_RefitWork>
+    <SSRA_SubmitRefit>提交改装</SSRA_SubmitRefit>
+    <SSRA_MaterialCost>{0}：{1} × {2}</SSRA_MaterialCost>
+    <SSRA_AmmoType>选择弹种</SSRA_AmmoType>
+    <SSRA_ReloadHint>卸下实弹并清空目标</SSRA_ReloadHint>
+    <SSRA_UnloadSlot>卸载本槽</SSRA_UnloadSlot>
+    <SSRA_CargoFree>货舱剩余 {0} kg</SSRA_CargoFree>
+    <SSRA_UnloadAll>卸载全部货物</SSRA_UnloadAll>
+    <SSRA_StoreHint>暂无在库飞机，请在地表升降井选择「收入地下格纳库」。</SSRA_StoreHint>
+    <SSRA_Maintenance>维修与改装</SSRA_Maintenance>
+    <SSRA_Loadout>挂载与运输</SSRA_Loadout>
+    <SSRA_FuelTarget>补给目标  {0}</SSRA_FuelTarget>
+    <SSRA_SaveDesign>保存方案</SSRA_SaveDesign>
+    <SSRA_ApplyDesign>套用方案</SSRA_ApplyDesign>
+    <SSRA_CargoAmount>装货件数</SSRA_CargoAmount>
+    <SSRA_LoadSupplies>选择物资并装货</SSRA_LoadSupplies>
+    <SSRA_Retrieve>升井出库</SSRA_Retrieve>
+    <SSRA_VerticalTakeoff>垂直起飞</SSRA_VerticalTakeoff>
+    <SSRA_NameRequired>请先输入方案名称。</SSRA_NameRequired>
+    <SSRA_DuplicateDesign>同机型已有同名方案，请换一个名称。</SSRA_DuplicateDesign>
+    <SSRA_DesignSaved>已保存方案：{0}</SSRA_DesignSaved>
+    <SSRA_NoDesigns>尚未保存本机型的方案。</SSRA_NoDesigns>
+    <SSRA_NoCompatibleModule>没有适配此槽位的模块。</SSRA_NoCompatibleModule>
+    <SSRA_NoLivery>没有可用涂装。</SSRA_NoLivery>
+    <SSRA_NoAmmo>没有可选弹种。</SSRA_NoAmmo>
+    <SSRA_NoSupplies>没有可用的物资。</SSRA_NoSupplies>
+    <SSRA_NoFacilities>本地图没有可用的起降设施。</SSRA_NoFacilities>
+    <SSRA_DevRefill>DEV：补满能源与实弹</SSRA_DevRefill>
+    <SSRA_DevRadar>DEV：切换机背雷达</SSRA_DevRadar>
+    <SSRA_DevEnergy>DEV：纯电 / 燃油</SSRA_DevEnergy>
+    <SSRA_PatrolStatus>巡逻机动：{0}</SSRA_PatrolStatus>
+    <SSRA_PatrolMode>巡逻与表演</SSRA_PatrolMode>
+    <SSRA_PatrolDesc>选择全图巡逻航线或编队表演机动。选择自动轮换后，每分钟切换一次机动。</SSRA_PatrolDesc>
+    <SSRA_AutoPatrol>自动轮换巡逻机动</SSRA_AutoPatrol>
+    <SSRA_Racetrack>全图跑马场巡航</SSRA_Racetrack>
+    <SSRA_LazyEight>立体懒八字交叉</SSRA_LazyEight>
+    <SSRA_Chandelle>低空通场与跃升</SSRA_Chandelle>
+    <SSRA_BreakTurn>编队开花与再汇合</SSRA_BreakTurn>
+    <SSRA_RunwayDepartureHelp>只有一条可用跑道时，自动排队滑行，起飞后巡逻。多条跑道可用时，可指定跑道和目的地。</SSRA_RunwayDepartureHelp>
+    <SSRA_OverheadBlocked>上方有屋顶或天车横梁，请先滑行到露天机位。</SSRA_OverheadBlocked>
+    <SSRA_RepositionHelp>选择露天停机位、天车或升降井中心。飞机会自行绕开障碍，滑到目标位置后对正停稳。</SSRA_RepositionHelp>
+    <SSRA_TaxiStandoff>两机之间没有足够的避让空间。请清空滑行道或改选机位，飞机会定时重试。</SSRA_TaxiStandoff>
+    <SSRA_ClimbBlocked>离场方向的低空通道有屋顶或建筑阻挡。</SSRA_ClimbBlocked>
+    <SSRA_RunwayOrderExpired>起降条件持续不满足，已退出跑道队列。请检查航线、动力和跑道后重新下令。</SSRA_RunwayOrderExpired>
+    <SSRA_TaxiBlocked>滑行路线被挡住了，飞机正在等待。请留出转弯空间，或改选停机位。</SSRA_TaxiBlocked>
+    <SSRA_NoOpenField>地图过小，生成试飞场至少需要 34×72 格。</SSRA_NoOpenField>
+    <SSRA_FieldReady>试飞场已就绪，四架飞机均可无人起飞。选择滑行起飞，或让升降井上的 F-35B 垂直起飞。</SSRA_FieldReady>
+    <SSRA_FlapPosition>襟翼：{0}</SSRA_FlapPosition>
+    <SSRA_FlapsUp>收起</SSRA_FlapsUp>
+    <SSRA_FlapsTakeoff>起飞档</SSRA_FlapsTakeoff>
+    <SSRA_FlapsLanding>降落档</SSRA_FlapsLanding>
+    <SSRA_InboundWarning>来弹 ×{0}    距离 {1} 格</SSRA_InboundWarning>
+    <SSRA_LockRange>锁定  #{0}    距离 {1} 格</SSRA_LockRange>
+    <SSRA_InboundRange>本机  #{0}    相距 {1} 格</SSRA_InboundRange>
+    <SSRA_CameraControls>拖动环绕观察，滚轮缩放，按鼠标中键回到机尾。黄框标记敌机，青框标记我方，红箭头指向来弹。</SSRA_CameraControls>
+    <SSRA_FollowAircraft>返回 #{0}</SSRA_FollowAircraft>
+    <SSRA_IncomingShot>来弹  {0} → {1}</SSRA_IncomingShot>
+    <SSRA_TransportDenied>敌方控制当地空域，运输支援无法进入。</SSRA_TransportDenied>
+    <SSRA_Uncontrolled>无制空投射</SSRA_Uncontrolled>
+    <SSRA_AutomaticFire>自动交战</SSRA_AutomaticFire>
+    <SSRA_SelfDefense>仅自卫</SSRA_SelfDefense>
+    <SSRA_HoldFire>禁火</SSRA_HoldFire>
+    <SSRA_Escort>护航</SSRA_Escort>
+    <SSRA_Expel>识别驱离</SSRA_Expel>
+    <SSRA_ReturnReserve>{0} 已到返航余量，编队正在返航。</SSRA_ReturnReserve>
+    <SSRA_ReturnWinchester>{0} 已无对空弹药，编队正在返航。</SSRA_ReturnWinchester>
+    <SSRA_ReturnLostMap>目标地图已关闭，{0} 正在返航。</SSRA_ReturnLostMap>
+    <SSRA_Returning>正在返航</SSRA_Returning>
+    <SSRA_ContactLost>失去接触</SSRA_ContactLost>
+    <SSRA_UnknownContact>未识别</SSRA_UnknownContact>
+    <SSRA_AirEntryDenied>{0} 无法进入敌方控制的空域，正在返航。</SSRA_AirEntryDenied>
+    <SSRA_DivertNeeded>{0} 暂无可用返航机场，请改派目的地。</SSRA_DivertNeeded>
+    <SSRA_DivertLift>地下库已满或最后的库位已有来机，请改降其他泊位。</SSRA_DivertLift>
+    <SSRA_RecoveryBlocked>弹射中止，停放位置受阻。清理飞机下方或指定滑行停放点。</SSRA_RecoveryBlocked>
+    <SSRA_AlternateExit>原泊位不可用，飞机正从备用出口脱离跑道。</SSRA_AlternateExit>
+    <SSRA_NeutralMarker>中立</SSRA_NeutralMarker>
+    <SSRA_AircraftLost>{0} 号机已被击落</SSRA_AircraftLost>
+    <SSRA_WithinRadius>目标距离：{0}　预计往返半径：{1}</SSRA_WithinRadius>
+    <SSRA_BeyondRadius>目标距离：{0}，超出预计往返半径 {1}。需另备降落点或补给。</SSRA_BeyondRadius>
+    <SSRA_FuelLabel>燃油 · {0}</SSRA_FuelLabel>
+    <SSRA_ElectricLabel>电池 · 瓦日</SSRA_ElectricLabel>
+    <SSRA_ReactorLabel>反应堆 · 瓦日</SSRA_ReactorLabel>
+    <SSRA_StoredEnergy>储能 · 瓦日</SSRA_StoredEnergy>
+    <SSRA_Bingo>着陆预留 {0}</SSRA_Bingo>
+    <SSRA_BingoMark>预留线</SSRA_BingoMark>
+    <SSRA_BingoHelp>黄线表示进近、等待和复飞所需的储量；触线后变红并自动申请降落。</SSRA_BingoHelp>
+    <SSRA_FuelSliderHelp>点击或拖动油量条设置补给目标。往返半径预留离场、掉头和着陆用量，不含持续作战和滞空。</SSRA_FuelSliderHelp>
+    <SSRA_EnergyReady>已达目标</SSRA_EnergyReady>
+    <SSRA_FuelDeparting>离场中，暂停加油</SSRA_FuelDeparting>
+    <SSRA_GridConnected>已接入无线电网</SSRA_GridConnected>
+    <SSRA_ReactorRunning>反应堆供能中</SSRA_ReactorRunning>
+    <SSRA_NoWireless>未接入无线电网</SSRA_NoWireless>
+    <SSRA_FuelDisabled>已关闭自动加油</SSRA_FuelDisabled>
+    <SSRA_AwaitFuel>等待加油</SSRA_AwaitFuel>
+    <SSRA_FuelFraction>差额不足一单位</SSRA_FuelFraction>
+    <SSRA_AutoRefuel>允许自动加油</SSRA_AutoRefuel>
+    <SSRA_StopFuel>停止自动加油</SSRA_StopFuel>
+    <SSRA_AutoRefuelHelp>允许搬运工为停放的飞机加油，也允许地下机库补油。起飞后，机上携带的备用燃料仍可使用。</SSRA_AutoRefuelHelp>
+    <SSRA_ServiceStatus>{0}：{1}　目标 {2}　{3}</SSRA_ServiceStatus>
+    <SSRA_LocalReserve>{0} 已到着陆预留线，正在自动降落。</SSRA_LocalReserve>
+    <SSRA_NoLandingArea>{0} 已到着陆预留线，未找到安全着陆点。请清理跑道或指定其他降落点。</SSRA_NoLandingArea>
+    <SSRA_Diverting>原机场无法接收，{0} 正在改降至地块 {1}。</SSRA_Diverting>
+    <SSRA_StatNone>—</SSRA_StatNone>
+    <SSRA_SecondsCount>{0} 秒</SSRA_SecondsCount>
+    <SSRA_StatCruiseSpeed>世界巡航速度</SSRA_StatCruiseSpeed>
+    <SSRA_StatCruiseSpeedValue>{0} 世界格/天</SSRA_StatCruiseSpeedValue>
+    <SSRA_StatCruiseSpeedDesc>飞机在世界地图上巡航时的移动速度。</SSRA_StatCruiseSpeedDesc>
+    <SSRA_StatMapSpeed>图内最大速度</SSRA_StatMapSpeed>
+    <SSRA_StatMapSpeedValue>{0} 格/秒</SSRA_StatMapSpeedValue>
+    <SSRA_StatMapSpeedDesc>飞机在本地地图空域飞行时的最大速度，同时也决定起降滑跑速度与盘旋一圈耗时。</SSRA_StatMapSpeedDesc>
+    <SSRA_StatMinTurnRadius>最小转弯半径</SSRA_StatMinTurnRadius>
+    <SSRA_StatMinTurnRadiusDesc>飞机在本地地图空域机动时的最小转弯半径，受机体与推进模块转向系数共同影响。</SSRA_StatMinTurnRadiusDesc>
+    <SSRA_StatTurnTime>满速盘旋耗时</SSRA_StatTurnTime>
+    <SSRA_StatTurnTimeDesc>按当前图内最大速度沿最小转弯半径水平转完 360 度所需的理论时间（2πR / 速度）。</SSRA_StatTurnTimeDesc>
+    <SSRA_StatMaxAltitude>最高升限</SSRA_StatMaxAltitude>
+    <SSRA_StatMaxAltitudeDesc>当前机体与完好推进模块允许达到的最高空域高度层。</SSRA_StatMaxAltitudeDesc>
+    <SSRA_StatTakeoffRunway>起飞跑道长度</SSRA_StatTakeoffRunway>
+    <SSRA_StatTakeoffRunwayDesc>从跑道滑跑起飞所需的最小跑道长度（含机身长度）。具备垂直起降能力时无需依赖跑道。</SSRA_StatTakeoffRunwayDesc>
+    <SSRA_StatLandingRunway>降落跑道长度</SSRA_StatLandingRunway>
+    <SSRA_StatLandingRunwayValue>{0} 格（阻拦 {1} 格）</SSRA_StatLandingRunwayValue>
+    <SSRA_StatLandingRunwayDesc>在跑道上常规滑跑减速停稳所需的最小长度；括号内为阻拦索完好并启用时的长度。</SSRA_StatLandingRunwayDesc>
+    <SSRA_StatLaunchModes>起降方式</SSRA_StatLaunchModes>
+    <SSRA_StatLaunchModesDesc>当前构型支持的起降设施类型。</SSRA_StatLaunchModesDesc>
+    <SSRA_CapRunway>跑道起降</SSRA_CapRunway>
+    <SSRA_CapVtol>垂直起降</SSRA_CapVtol>
+    <SSRA_CapVtolReady>可装垂起推进</SSRA_CapVtolReady>
+    <SSRA_CapCatapult>地下弹射</SSRA_CapCatapult>
+    <SSRA_CapCarrierClass>空中母舰级</SSRA_CapCarrierClass>
+    <SSRA_StatWorldDetection>世界侦察半径</SSRA_StatWorldDetection>
+    <SSRA_StatWorldDetectionDesc>机载完好传感器在世界地图与空战中的最大基础探测距离。</SSRA_StatWorldDetectionDesc>
+    <SSRA_StatMapDetection>图内侦察半径</SSRA_StatMapDetection>
+    <SSRA_StatMapDetectionDesc>机载完好传感器在本地地图上的最大基础探测半径。</SSRA_StatMapDetectionDesc>
+    <SSRA_StatStealthDetection>反隐侦察等级</SSRA_StatStealthDetection>
+    <SSRA_StatStealthDetectionDesc>机载传感器可发现的最高目标综合隐蔽值。</SSRA_StatStealthDetectionDesc>
+    <SSRA_StatGuidanceAngle>武器引导半角</SSRA_StatGuidanceAngle>
+    <SSRA_GuidanceAngleValue>±{0}°</SSRA_GuidanceAngleValue>
+    <SSRA_StatGuidanceAngleDesc>载机能在机头左右各多大角度内引导雷达制导导弹。友军可共享发现的目标，但不能代替载机引导。</SSRA_StatGuidanceAngleDesc>
+    <SSRA_StatMissileGuidance>{0} · 导引方式</SSRA_StatMissileGuidance>
+    <SSRA_ActiveMissileValue>主动雷达 · {0} 格自主 · 失锁 ×{1}</SSRA_ActiveMissileValue>
+    <SSRA_SemiActiveMissileValue>半主动雷达 · 失锁 ×{0}</SSRA_SemiActiveMissileValue>
+    <SSRA_InfraredMissileValue>红外 · 失锁 ×{0}</SSRA_InfraredMissileValue>
+    <SSRA_StatMissileGuidanceDesc>主动雷达弹进入标示的世界距离后自主追踪，半主动雷达弹全程需要载机引导，红外弹离架后自主追踪。倍率越低，目标规避时导弹越不容易失锁。</SSRA_StatMissileGuidanceDesc>
+    <SSRA_StatStealth>隐身等级</SSRA_StatStealth>
+    <SSRA_StatStealthValue>光学 {0} / 雷达 {1}</SSRA_StatStealthValue>
+    <SSRA_StatStealthDesc>光学与雷达隐身会提高世界地图上的反隐门槛并缩短探测距离。图内目视交战时，单独的雷达隐身不能阻止追踪。</SSRA_StatStealthDesc>
+    <SSRA_StatElectronicJamming>电子干扰强度</SSRA_StatElectronicJamming>
+    <SSRA_StatElectronicJammingDesc>电子干扰会提高世界地图上的综合隐蔽值。图内近距交战时，只有具备光学隐身的飞机能借此增强隐蔽。</SSRA_StatElectronicJammingDesc>
+    <SSRA_RunwaySummary>跑道  起飞 {0} / 降落 {1}（阻拦 {2}）</SSRA_RunwaySummary>
+    <SSRA_FlightPreview>\n转弯半径：{0}（一圈 {1}）\n最高升限：{2}　世界侦察：{3}</SSRA_FlightPreview>
+    <SSRA_LaunchModesPreview>\n起降方式：{0}</SSRA_LaunchModesPreview>
+    <SSRA_HangarFlight>速度 {0} 格/天 · {1} 格/秒    转弯 {2}（{3}）</SSRA_HangarFlight>
+    <SSRA_HangarRunway>升限 {0}    {1}    {2}</SSRA_HangarRunway>
+    <SSRA_VisitCrashSite>进入坠毁现场</SSRA_VisitCrashSite>
+    <SSRA_VisitingCrashSite>正在前往坠毁现场。</SSRA_VisitingCrashSite>
+    <SSRA_ShowHud>H · 显示</SSRA_ShowHud>
+    <SSRA_HideHud>H · 隐藏</SSRA_HideHud>
+    <SSRA_ExpandRoster>目标 {0}  +</SSRA_ExpandRoster>
+    <SSRA_CollapseRoster>目标 {0}  −</SSRA_CollapseRoster>
+    <SSRA_TacticalMap>战术图</SSRA_TacticalMap>
+    <SSRA_BattleOrders>指令</SSRA_BattleOrders>
+    <SSRA_TimeRate>{0}×</SSRA_TimeRate>
+    <SSRA_TimeHint>空格暂停或恢复，数字键 1、2、3 分别切换至 1×、3×、6×。</SSRA_TimeHint>
+    <SSRA_CompactEmpty>空载航程  {0}</SSRA_CompactEmpty>
+    <SSRA_CompactFull>满载航程  {0}</SSRA_CompactFull>
+    <SSRA_CompactLimit>载重上限  {0} kg</SSRA_CompactLimit>
+    <SSRA_CompactPilots>驾驶员  {0} 人</SSRA_CompactPilots>
+    <SSRA_CompactLoad>载重  {0} / {1} kg</SSRA_CompactLoad>
+    <SSRA_CompactCrew>乘员  {0}  ·  需驾驶员 {1}</SSRA_CompactCrew>
+    <SSRA_CompactSpeed>航速  {0} 格/天 · {1} 格/秒</SSRA_CompactSpeed>
+    <SSRA_CompactTurn>转弯  {0} · {1}</SSRA_CompactTurn>
+    <SSRA_CompactCeiling>升限  {0} · {1}</SSRA_CompactCeiling>
+    <SSRA_CompactRunway>{0}</SSRA_CompactRunway>
+    <SSRA_HangarCapacity>地下格纳库   {0} / {1}    等级 {2}</SSRA_HangarCapacity>
+    <SSRA_InspectControls>右键拖动旋转    ·    滚轮缩放    ·    中键复位</SSRA_InspectControls>
+    <SSRA_MissileAttitude>{0}  航向 {1}°  俯仰 {2}°</SSRA_MissileAttitude>
+    <SSRA_AntiAirRadii>射程 {0} 格（橙）　反隐探测 {1} 格（青）</SSRA_AntiAirRadii>
+    <SSRA_AntiAirScan>扫描周期 {0} 刻（{1} 秒）</SSRA_AntiAirScan>
+    <SSRA_AntiAirLocked>锁定 #{0}</SSRA_AntiAirLocked>
+    <SSRA_AntiAirSearching>未锁定</SSRA_AntiAirSearching>
+    <SSRA_NoRunwayCapability>此机体不支持滑跑起降。</SSRA_NoRunwayCapability>
+    <SSRA_RunwayGround>{0} 地面承载不足，跑道需要中型或重型承载地面。</SSRA_RunwayGround>
+    <SSRA_RunwayHeadWidth>此端头卷筒之间仅能通过翼展不超过 {0} 格的飞机，拓宽道面不能增加净宽。</SSRA_RunwayHeadWidth>
+    <SSRA_NoRunwayBuilt>本地图没有己方跑道。</SSRA_NoRunwayBuilt>
+    <SSRA_WheelLandingDesc>正常滑跑着陆所需跑道总长，已计入机身占地。</SSRA_WheelLandingDesc>
+    <SSRA_UnassistedRunway>跑道  起飞 {0} / 降落 {1}</SSRA_UnassistedRunway>
+    <SSRA_InvalidMount>此位置不支持该挂载。</SSRA_InvalidMount>
+    <SSRA_ServiceOverload>载重不足，还差 {0} 千克。</SSRA_ServiceOverload>
+    <SSRA_PilotAutonomous>无人航电可独立起飞</SSRA_PilotAutonomous>
+    <SSRA_PilotUnfit>驾驶员不具备操纵能力。</SSRA_PilotUnfit>
+    <SSRA_PilotDown>驾驶员 {0} 已倒地。</SSRA_PilotDown>
+    <SSRA_PilotAway>驾驶员 {0} 不在本地图。</SSRA_PilotAway>
+    <SSRA_PilotWaiting>驾驶员 {0} 尚未登机。</SSRA_PilotWaiting>
+    <SSRA_PilotOnBoard>驾驶员 {0} 已登机。</SSRA_PilotOnBoard>
+    <SSRA_PilotOrders>驾驶员</SSRA_PilotOrders>
+    <SSRA_AssignPilot>指派驾驶员：{0}</SSRA_AssignPilot>
+    <SSRA_RemovePilot>解除指派：{0}</SSRA_RemovePilot>
+    <SSRA_CallPilot>通知登机：{0}</SSRA_CallPilot>
+    <SSRA_PilotBlocked>驾驶员无法前往登机位置。</SSRA_PilotBlocked>
+    <SSRA_EmptyStation>空挂</SSRA_EmptyStation>
+    <SSRA_ServiceBusy>飞机已被预约、正在改装或等待出发。</SSRA_ServiceBusy>
+    <SSRA_TowTo>拖往：{0}</SSRA_TowTo>
+    <SSRA_Tow>地勤拖移</SSRA_Tow>
+    <SSRA_CancelTow>取消拖移</SSRA_CancelTow>
+    <SSRA_TowInvalid>请指定同地图可通行的己方空泊位、天车或升降井。</SSRA_TowInvalid>
+    <SSRA_AutoRepair>允许地勤维修</SSRA_AutoRepair>
+    <SSRA_AutoRearm>允许自动装弹</SSRA_AutoRearm>
+    <SSRA_ServiceArms>装卸实弹</SSRA_ServiceArms>
+    <SSRA_CancelLoad>取消装货</SSRA_CancelLoad>
+    <SSRA_Disarm>全部卸弹并清空挂载目标</SSRA_Disarm>
+    <SSRA_NoServiceStock>没有可取用的{0}，尚需 {1} 件。</SSRA_NoServiceStock>
+    <SSRA_CannotService>飞机已被其他人员预约，或无法安全到达。</SSRA_CannotService>
+    <SSRA_NoFuelWork>不需要加油或已关闭自动加油。</SSRA_NoFuelWork>
+    <SSRA_NoAmmoWork>无装卸需求，或已关闭自动装弹。</SSRA_NoAmmoWork>
+    <SSRA_NoRepairWork>无需维修或已关闭地勤维修。</SSRA_NoRepairWork>
+    <SSRA_NoTowOrder>请先为飞机指定拖移目的地。</SSRA_NoTowOrder>
+    <SSRA_LoadoutReadOnly>飞行中仅可检视实际挂载。</SSRA_LoadoutReadOnly>
+    <SSRA_StationLeftOuter>左外</SSRA_StationLeftOuter>
+    <SSRA_StationLeftInner>左内</SSRA_StationLeftInner>
+    <SSRA_StationRightOuter>右外</SSRA_StationRightOuter>
+    <SSRA_StationRightInner>右内</SSRA_StationRightInner>
+    <SSRA_StationCenter>中线</SSRA_StationCenter>
+    <SSRA_StationLeft>左 {0}</SSRA_StationLeft>
+    <SSRA_StationRight>右 {0}</SSRA_StationRight>
+    <SSRA_StationAbsent>此处没有挂点</SSRA_StationAbsent>
+    <SSRA_StationBroken>挂架损毁</SSRA_StationBroken>
+    <SSRA_StationRemoved>未安装挂架</SSRA_StationRemoved>
+    <SSRA_StationReady>已就绪</SSRA_StationReady>
+    <SSRA_StationWaiting>等待补给</SSRA_StationWaiting>
+    <SSRA_StationOffload>等待卸弹</SSRA_StationOffload>
+    <SSRA_StationShort>本挂点缺 {0} 发，全机同类共缺 {1} 发。</SSRA_StationShort>
+    <SSRA_StationPayload>实装：{0} ×{1}    目标：{2} ×{3}</SSRA_StationPayload>
+    <SSRA_StationStats>每发 {0} kg   射程 {1} 格   冷却 {2} 秒</SSRA_StationStats>
+    <SSRA_StationWorld>世界射程 {0} 格</SSRA_StationWorld>
+    <SSRA_StationSource>本机可用 {0}    地面 {1}    火星仓储 {2}    在途 {3}</SSRA_StationSource>
+    <SSRA_StationSupply>已分给其他飞机 {0}    本机可用共 {1}</SSRA_StationSupply>
+    <SSRA_LoadoutCurrent>当前载重    {0} / {1} kg</SSRA_LoadoutCurrent>
+    <SSRA_LoadoutPlan>计划载重    {0} / {1} kg</SSRA_LoadoutPlan>
+    <SSRA_LoadoutOver>超重 {0} kg</SSRA_LoadoutOver>
+    <SSRA_LoadoutLack>缺少 {0} ×{1}</SSRA_LoadoutLack>
+    <SSRA_LoadoutReset>恢复当前</SSRA_LoadoutReset>
+    <SSRA_LoadoutApply>确认整备</SSRA_LoadoutApply>
+    <SSRA_LoadoutPaint>涂装</SSRA_LoadoutPaint>
+    <SSRA_LoadoutHealth>机体耐久  {0}%</SSRA_LoadoutHealth>
+    <SSRA_LoadoutStored>3D 检视与选挂</SSRA_LoadoutStored>
+    <SSRA_LoadoutWeight>挂载 / 全机载重</SSRA_LoadoutWeight>
+    <SSRA_LoadoutDisabled>已关闭自动装弹</SSRA_LoadoutDisabled>
+    <SSRA_LoadoutMissing>挂架不可用</SSRA_LoadoutMissing>
+    <SSRA_LoadoutDraft>预览中，尚未确认</SSRA_LoadoutDraft>
+    <SSRA_LoadoutQuantity>实装 / 目标</SSRA_LoadoutQuantity>
+    <SSRA_LoadoutActual>实际挂载</SSRA_LoadoutActual>
+    <SSRA_LoadoutHardware>固定挂架设备。日常选弹请在飞机检视或地下格纳库中操作。</SSRA_LoadoutHardware>
+    <SSRA_LoadoutPassenger>乘员：{0}</SSRA_LoadoutPassenger>
+    <SSRA_LoadoutEmptyCargo>货舱为空</SSRA_LoadoutEmptyCargo>
+    <SSRA_LoadoutService>自动装弹</SSRA_LoadoutService>
+    <SSRA_LoadoutStock>机库补给</SSRA_LoadoutStock>
+    <SSRA_LoadoutBay>内置弹舱</SSRA_LoadoutBay>
+    <SSRA_LoadoutPylon>外挂点</SSRA_LoadoutPylon>
+    <SSRA_StopRearm>暂停装弹</SSRA_StopRearm>
+    <SSRA_UnloadBeforeChanging>请先卸下原有弹药，再为该设备选择其他弹种。</SSRA_UnloadBeforeChanging>
+    <SSRA_ShortMissile>AIM-120D</SSRA_ShortMissile>
+    <SSRA_ShortBomb>高爆航弹</SSRA_ShortBomb>
+    <SSRA_RunwayPeople>滑跑带上有人员或动物。</SSRA_RunwayPeople>
+    <SSRA_RunwayHazard>{0}\n跑道 {1} 格，标准需要 {2} 格。滑跑带上有 {3} 名人员或动物。\n强行起降不会缩短滑跑距离。冲出道面或撞击障碍可能损坏飞机和建筑，并造成伤亡。</SSRA_RunwayHazard>
+    <SSRA_ForceLanding>强行降落</SSRA_ForceLanding>
+    <SSRA_ForceTakeoff>强行起飞</SSRA_ForceTakeoff>
+    <SSRA_WaitForClearance>等待清空</SSRA_WaitForClearance>
+    <SSRA_RollStopped>滑跑被迫中止。飞机受损停在原地，请清理障碍后滑离。</SSRA_RollStopped>
+    <SSRA_VerticalImpact>预计破坏屋顶 {0} 格、设施 {1} 件。占地区内有 {2} 名人员或动物。</SSRA_VerticalImpact>
+    <SSRA_VerticalRisk>将通知地面单位撤离。强行垂降可能损伤机体，并造成严重伤亡。</SSRA_VerticalRisk>
+    <SSRA_VerticalBlocked>{0} 有无法突破的障碍或超出地图。</SSRA_VerticalBlocked>
+    <SSRA_VerticalInterrupted>着陆区已不安全，垂降中止。</SSRA_VerticalInterrupted>
+    <SSRA_TowNeeded>飞机已停稳但失去动力，请指定拖移目的地。</SSRA_TowNeeded>
+    <SSRA_GlideArrival>动力耗尽，已滑翔进入地图并寻找迫降地带。</SSRA_GlideArrival>
+    <SSRA_GlideSite>飞机在野外迫降，机体仍可维修。可派远行队或垂起机前往。</SSRA_GlideSite>
+    <SSRA_RepairableSite>可维修机体：{0}  耐久 {1}%</SSRA_RepairableSite>
+    <SSRA_GroupSortie>编队出击</SSRA_GroupSortie>
+    <SSRA_DispatchCount>选择任务（共 {0} 架）</SSRA_DispatchCount>
+    <SSRA_JoinSortie>加入：{0}</SSRA_JoinSortie>
+    <SSRA_LeaveSortie>移出：{0}</SSRA_LeaveSortie>
+    <SSRA_SortieShort>编队中有飞机尚未补足计划油量或弹药。仍要出发吗？</SSRA_SortieShort>
+    <SSRA_SortieUnarmed>编队没有具备有效武器、弹药和引导能力的战斗机。</SSRA_SortieUnarmed>
+    <SSRA_Assembling>在基地附近会合：{0}/{1} 架</SSRA_Assembling>
+    <SSRA_DepartNow>现有飞机立即出发</SSRA_DepartNow>
+    <SSRA_CancelSortie>取消出击并返航</SSRA_CancelSortie>
+    <SSRA_AutoAltitude>恢复自动高度</SSRA_AutoAltitude>
+    <SSRA_AutomaticCruise>自动（{0}）</SSRA_AutomaticCruise>
+    <SSRA_NoFlightMap>该地图不具备地表空域，无法起降。</SSRA_NoFlightMap>
+    <SSRA_PlanStrike>规划对地飞掠…</SSRA_PlanStrike>
+    <SSRA_OrderStrike>确认出击 · 已分配 {0} 组投送</SSRA_OrderStrike>
+    <SSRA_UndoAttack>撤销上一次分配</SSRA_UndoAttack>
+    <SSRA_StrikePoint>单点投送 ×{0}</SSRA_StrikePoint>
+    <SSRA_StrikeLine>沿线投送 ×{0} · 选择起点和终点</SSRA_StrikeLine>
+    <SSRA_StrikeMount>{0} · {1} · {2} ×{3}（对地）</SSRA_StrikeMount>
+    <SSRA_MissingEscort>需要有战斗力的护航飞机</SSRA_MissingEscort>
+    <SSRA_EntryThreat>规避在途来弹，暂缓进图</SSRA_EntryThreat>
+    <SSRA_ViewAirspace>空域与防空指挥</SSRA_ViewAirspace>
+    <SSRA_SetTerritory>领空半径：{0} 格</SSRA_SetTerritory>
+    <SSRA_ControlNoPower>管制台未通电或已故障</SSRA_ControlNoPower>
+    <SSRA_StandbyFighter>指派值班机</SSRA_StandbyFighter>
+    <SSRA_Scramble>自动拦截</SSRA_Scramble>
+    <SSRA_ClearStandby>解除值班</SSRA_ClearStandby>
+    <SSRA_ControlRadar>基地雷达：16 格　反隐：1.5</SSRA_ControlRadar>
+    <SSRA_NoStandby>未指派</SSRA_NoStandby>
+    <SSRA_AlertAircraft>值班机：{0}</SSRA_AlertAircraft>
+    <SSRA_AirspaceLegend>实线表示领空，琥珀色表示争议。青色虚线表示雷达。蓝、红色块表示已知的我方和敌方制空区，斜纹表示双方交战区。</SSRA_AirspaceLegend>
+    <SSRA_OverlapResolved>与{0}的领空争议已解除。</SSRA_OverlapResolved>
+    <SSRA_Overlap>与{0}的声明领空重叠。每日好感度下降 {1} 点，可在管制台缩小领空。</SSRA_Overlap>
+    <SSRA_LeaveAirspace>接受驱离</SSRA_LeaveAirspace>
+    <SSRA_RequestPass>申请临时通行</SSRA_RequestPass>
+    <SSRA_RefuseExit>拒绝离境（−5）</SSRA_RefuseExit>
+    <SSRA_ExitDemand>{0}：{1} 要求离境。请在 {2} 刻内申请许可或向外飞行。</SSRA_ExitDemand>
+    <SSRA_PassageGranted>已取得 {0} 的临时通行许可，有效期一天。</SSRA_PassageGranted>
+    <SSRA_NeutralArrival>{0} 的飞机未经许可进入 {1} 领空。可授权通行或要求离境。</SSRA_NeutralArrival>
+    <SSRA_FlightContact>{0} 发现敌机：方位 {1}°，{2} 架，距离约 {3} 格。</SSRA_FlightContact>
+    <SSRA_HostileEntry> 已进入 {0} 领空，地面可出动 {1} 架。</SSRA_HostileEntry>
+    <SSRA_PassMenu>领空通行许可</SSRA_PassMenu>
+    <SSRA_RevokePass>撤销通行 · {0}</SSRA_RevokePass>
+    <SSRA_GrantPass>允许通行一天 · {0}</SSRA_GrantPass>
+    <SSRA_RequestFlightPass>申请通行一天 · {0}</SSRA_RequestFlightPass>
+    <SSRA_ExpelContact>要求离境 · {0}</SSRA_ExpelContact>
+    <SSRA_NoPassCandidates>没有可办理通行的中立派系或在空编队。</SSRA_NoPassCandidates>
+    <SSRA_DefenseAircraft>自动拦截敌机</SSRA_DefenseAircraft>
+    <SSRA_DefenseMissiles>优先拦截导弹</SSRA_DefenseMissiles>
+    <SSRA_DefenseHold>停止射击</SSRA_DefenseHold>
+    <SSRA_MissileReserve>保留 {0} 枚导弹</SSRA_MissileReserve>
+    <SSRA_DefenseReach>世界射程：{0} 格 · 反导成功率 {1}\n{2}</SSRA_DefenseReach>
+    <SSRA_MissileIntercepted>导弹被拦截</SSRA_MissileIntercepted>
+    <SSRA_GroundStation>地面发射站</SSRA_GroundStation>
+    <SSRA_GroundAim>地面目标</SSRA_GroundAim>
+    <SSRA_StrikeProgress>远程对地打击：已发射 {0} / {1}</SSRA_StrikeProgress>
+    <SSRA_CoverMissiles>反导掩护</SSRA_CoverMissiles>
+    <SSRA_StandoffStrike>远程对地打击…</SSRA_StandoffStrike>
+    <SSRA_StationDefenseTarget>防空弹药或留场飞机</SSRA_StationDefenseTarget>
+    <SSRA_ConfirmStandoff>{0} · {1}\n使用 {2} ×{3}，发射后返航。</SSRA_ConfirmStandoff>
+    <SSRA_StandoffDistance>当前距离 {0} 格 · 发射距离 {1} 格\n按全队最低余量估算，扣除接敌和返航所需后剩余能源：{2}</SSRA_StandoffDistance>
+    <SSRA_ShortStandoff>远程对地弹</SSRA_ShortStandoff>
+    <SSRA_InterceptOdds>来弹拦截成功率：{0}</SSRA_InterceptOdds>
+    <SSRA_GroundGuidance>地面引导</SSRA_GroundGuidance>
+    <SSRA_AirLayerClaims>领空</SSRA_AirLayerClaims>
+    <SSRA_AirLayerRadar>雷达</SSRA_AirLayerRadar>
+    <SSRA_AirLayerControl>制空</SSRA_AirLayerControl>
+    <SSRA_AirKeyHostile>敌方</SSRA_AirKeyHostile>
+    <SSRA_AirKeyContested>交战</SSRA_AirKeyContested>
+    <SSRA_AirKeyDispute>争议领空</SSRA_AirKeyDispute>
+    <SSRA_AirKeyNeutral>中立边界</SSRA_AirKeyNeutral>
+    <SSRA_CommandFold>防空  ·  {0} 个威胁</SSRA_CommandFold>
+    <SSRA_CommandTitle>{0}  ·  防空指挥</SSRA_CommandTitle>
+    <SSRA_CommandThreats>威胁</SSRA_CommandThreats>
+    <SSRA_CommandHostiles>敌机</SSRA_CommandHostiles>
+    <SSRA_CommandInbound>弹药</SSRA_CommandInbound>
+    <SSRA_CommandNeutral>中立</SSRA_CommandNeutral>
+    <SSRA_CommandId>编号</SSRA_CommandId>
+    <SSRA_CommandType>类型</SSRA_CommandType>
+    <SSRA_CommandBand>高度</SSRA_CommandBand>
+    <SSRA_CommandDistance>距离</SSRA_CommandDistance>
+    <SSRA_CommandCourse>航向</SSRA_CommandCourse>
+    <SSRA_CommandFire>火力</SSRA_CommandFire>
+    <SSRA_CommandClosing>接近</SSRA_CommandClosing>
+    <SSRA_CommandCrossing>横过</SSRA_CommandCrossing>
+    <SSRA_CommandAway>远离</SSRA_CommandAway>
+    <SSRA_CommandHover>悬停</SSRA_CommandHover>
+    <SSRA_CommandClosest>1 分钟内距基地最近约 {0} 格</SSRA_CommandClosest>
+    <SSRA_CommandFree>未分配</SSRA_CommandFree>
+    <SSRA_CommandAwayFighter>已派机</SSRA_CommandAwayFighter>
+    <SSRA_CommandShots>在途 ×{0}</SSRA_CommandShots>
+    <SSRA_CommandMissed>拦截失败</SSRA_CommandMissed>
+    <SSRA_CommandSelect>选择目标查看战况</SSRA_CommandSelect>
+    <SSRA_CommandWatch>观察战斗</SSRA_CommandWatch>
+    <SSRA_CommandStations>区域防空站</SSRA_CommandStations>
+    <SSRA_CommandStandby>待命战机</SSRA_CommandStandby>
+    <SSRA_CommandEmpty>暂无目标</SSRA_CommandEmpty>
+    <SSRA_CommandReserve>保留 {0} 枚</SSRA_CommandReserve>
+    <SSRA_CommandReady>就绪</SSRA_CommandReady>
+    <SSRA_CommandPower>断电</SSRA_CommandPower>
+    <SSRA_CommandFault>故障</SSRA_CommandFault>
+    <SSRA_CommandCooling>冷却中</SSRA_CommandCooling>
+    <SSRA_CommandSpent>缺弹</SSRA_CommandSpent>
+    <SSRA_CommandStation>防空站 {0}</SSRA_CommandStation>
+    <SSRA_CommandIntercept>派机拦截</SSRA_CommandIntercept>
+    <SSRA_CommandAuto>自动出击</SSRA_CommandAuto>
+    <SSRA_CommandManual>手动出击</SSRA_CommandManual>
+    <SSRA_CommandNoCrew>缺驾驶员</SSRA_CommandNoCrew>
+    <SSRA_CommandNoFuel>缺油</SSRA_CommandNoFuel>
+    <SSRA_CommandUnarmed>无可用对空武器</SSRA_CommandUnarmed>
+    <SSRA_CommandUnfit>无法起飞</SSRA_CommandUnfit>
+    <SSRA_CommandBusy>执行任务</SSRA_CommandBusy>
+    <SSRA_CommandAmmo>余弹 {0}</SSRA_CommandAmmo>
+    <SSRA_CommandDispatchFailed>无法出击：请检查目标、作战半径与可用跑道。</SSRA_CommandDispatchFailed>
+    <SSRA_ContactWarning>预警</SSRA_ContactWarning>
+    <SSRA_ContactMissile>导弹 {0}</SSRA_ContactMissile>
+    <SSRA_ContactRange>{0} 格</SSRA_ContactRange>
+    <SSRA_ObservedMissile>来弹 {0}    速度 {1} 格/秒</SSRA_ObservedMissile>
+    <SSRA_SharedMissile>友方导弹 {0}    速度 {1} 格/秒</SSRA_SharedMissile>
+    <SSRA_CommandMiddle>中空</SSRA_CommandMiddle>
+    <SSRA_RadarJet>单发喷气</SSRA_RadarJet>
+    <SSRA_RadarMultiJet>多发喷气</SSRA_RadarMultiJet>
+    <SSRA_RadarHeli>直升机</SSRA_RadarHeli>
+    <SSRA_RadarRocket>火箭</SSRA_RadarRocket>
+    <SSRA_RadarUnknown>?</SSRA_RadarUnknown>
+    <SSRA_ShortInfrared>AIM-9M</SSRA_ShortInfrared>
+    <SSRA_DrillHome>请在地表的玩家殖民地启动航空演习。</SSRA_DrillHome>
+    <SSRA_DrillResume>继续观察</SSRA_DrillResume>
+    <SSRA_DrillRestart>清理并重开</SSRA_DrillRestart>
+    <SSRA_DrillBusy>演习飞机已转运、载人或混编，无法安全清理。</SSRA_DrillBusy>
+    <SSRA_DrillDefs>缺少航空演习所需的机型或设施。</SSRA_DrillDefs>
+    <SSRA_DrillReadiness>已取消演习来袭波次。请检查管制台与导弹站供电、6 枚备弹及截击机出动条件。</SSRA_DrillReadiness>
+    <SSRA_DrillSpace>没有找到能避开房间、人员和已有设施的安全场地。</SSRA_DrillSpace>
+    <SSRA_DrillNoEnemy>没有可用的敌对派系或安全航路，跳过世界交战。</SSRA_DrillNoEnemy>
+    <SSRA_DrillStart>预警机在站。4 秒后转入防空指挥，操作地图可留在机场。</SSRA_DrillStart>
+    <SSRA_DrillManual>已取消自动切换。打开世界地图可开始空战，点击此消息定位管制台。</SSRA_DrillManual>
+    <SSRA_DrillMerge>侧翼近战机正在接近，选中编队可打开追踪视景。</SSRA_DrillMerge>
+    <SSRA_DrillRange>本地靶区就绪。点击定位，人员撤离后保持靶区在画面内放行实弹投放。</SSRA_DrillRange>
+</LanguageData>

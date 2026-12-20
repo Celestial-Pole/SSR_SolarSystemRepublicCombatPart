@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <JobDef>
+        <defName>SSR_Job_BoardAircraft</defName>
+        <driverClass>SSR.Combat.Aviation.JobDriver_BoardAircraft</driverClass>
+        <reportString>正在登上 TargetA。</reportString>
+    </JobDef>
+
+    <JobDef>
+        <defName>SSR_Job_TowAircraft</defName>
+        <driverClass>SSR.Combat.Aviation.JobDriver_TowAircraft</driverClass>
+        <reportString>正在将 TargetA 拖往 TargetB。</reportString>
+        <carryThingAfterJob>false</carryThingAfterJob>
+    </JobDef>
+
+    <JobDef>
+        <defName>SSR_Job_RearmAircraft</defName>
+        <driverClass>SSR.Combat.Aviation.JobDriver_RearmAircraft</driverClass>
+        <reportString>正在为 TargetA 装卸弹药与货物。</reportString>
+        <carryThingAfterJob>false</carryThingAfterJob>
+    </JobDef>
+
+    <JobDef>
+        <defName>SSR_Job_RepairAircraft</defName>
+        <driverClass>SSR.Combat.Aviation.JobDriver_RepairAircraft</driverClass>
+        <reportString>正在维修 TargetA。</reportString>
+        <carryThingAfterJob>false</carryThingAfterJob>
+    </JobDef>
+
+    <JobDef>
+        <defName>SSR_Job_RefuelAircraft</defName>
+        <driverClass>SSR.Combat.Aviation.JobDriver_RefuelAircraft</driverClass>
+        <reportString>正在用 TargetB 为 TargetA 加油。</reportString>
+        <carryThingAfterJob>false</carryThingAfterJob>
+    </JobDef>
+
+    <JobDef>
+        <defName>SSR_Job_DeliverHangarSupplies</defName>
+        <driverClass>SSR.Combat.Aviation.JobDriver_DeliverHangarSupplies</driverClass>
+        <reportString>正在向 TargetB 运送 TargetA。</reportString>
+    </JobDef>
+
+</Defs>

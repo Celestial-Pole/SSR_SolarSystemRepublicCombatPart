@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>SSR_AirTrafficControl</defName>
+        <label>空中管制台</label>
+        <description>为基地提供远程预警、领空设置和待命拦截调度。断电后不再工作，但不会阻止人工指挥飞机起降。</description>
+        <thingClass>SSR.Combat.Aviation.Building_AirTrafficControl</thingClass>
+        <designationCategory>SSR_Aviation</designationCategory>
+        <size>(3,2)</size>
+        <altitudeLayer>Building</altitudeLayer>
+        <passability>PassThroughOnly</passability>
+        <pathCost>50</pathCost>
+        <fillPercent>0.5</fillPercent>
+        <defaultPlacingRot>South</defaultPlacingRot>
+        <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+        <graphicData>
+            <texPath>Things/Building/Misc/CommsConsole</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(5,4)</drawSize>
+            <color>(0.74,0.91,0.92)</color>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>250</MaxHitPoints>
+            <WorkToBuild>2600</WorkToBuild>
+            <Flammability>0.5</Flammability>
+        </statBases>
+        <costList>
+            <Steel>130</Steel>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+        <building>
+            <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+        </building>
+        <comps>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>250</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="CompProperties_Breakdownable"/>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>SSR_TwinAATurret</defName>
+        <label>双联高射防空塔</label>
+        <description>自动跟踪射程和高度范围内的敌机。反隐探测能力受目标距离和干扰影响。</description>
+        <thingClass>SSR.Combat.Aviation.Building_AntiAirTurret</thingClass>
+        <placeWorkers>
+            <li>SSR.Combat.Aviation.PlaceWorker_AntiAirRange</li>
+        </placeWorkers>
+        <designationCategory>SSR_Aviation</designationCategory>
+        <size>(3,3)</size>
+        <rotatable>true</rotatable>
+        <selectable>true</selectable>
+        <passability>Impassable</passability>
+        <fillPercent>1</fillPercent>
+        <tickerType>Normal</tickerType>
+        <drawerType>RealtimeOnly</drawerType>
+        <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+        <uiIconPath>Things/Aviation/TestAATurret_Isometric</uiIconPath>
+        <graphicData>
+            <texPath>Things/Aviation/TestAATurret_Blueprint</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(4.949384,4.949384)</drawSize>
+            <drawOffset>(0,0,0.985794067)</drawOffset>
+            <drawOffsetNorth>(0,0,0.985794067)</drawOffsetNorth>
+            <drawOffsetEast>(0.985794067,0,0)</drawOffsetEast>
+            <drawOffsetSouth>(0,0,-0.985794067)</drawOffsetSouth>
+            <drawOffsetWest>(-0.985794067,0,0)</drawOffsetWest>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>480</MaxHitPoints>
+            <WorkToBuild>3600</WorkToBuild>
+            <Flammability>0</Flammability>
+        </statBases>
+        <costList>
+            <Steel>180</Steel>
+            <ComponentIndustrial>6</ComponentIndustrial>
+        </costList>
+        <building>
+            <isEdifice>true</isEdifice>
+            <blueprintGraphicData>
+                <shaderType>EdgeDetect</shaderType>
+                <texPath>Things/Aviation/TestAATurret_Blueprint</texPath>
+                <graphicClass>Graphic_Single</graphicClass>
+                <drawSize>(4.949384,4.949384)</drawSize>
+                <drawOffset>(0,0,0.985794067)</drawOffset>
+                <drawOffsetNorth>(0,0,0.985794067)</drawOffsetNorth>
+                <drawOffsetEast>(0.985794067,0,0)</drawOffsetEast>
+                <drawOffsetSouth>(0,0,-0.985794067)</drawOffsetSouth>
+                <drawOffsetWest>(-0.985794067,0,0)</drawOffsetWest>
+            </blueprintGraphicData>
+        </building>
+        <comps>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>400</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Flickable">
+                <compClass>CompFlickable</compClass>
+            </li>
+            <li Class="SSR.Combat.Aviation.CompProperties_AviationModel">
+                <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+                <prefabPath>Assets/SSR/Aviation/Prefabs/TestAATurret.prefab</prefabPath>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="SSR.Combat.Aviation.AntiAirSettings">
+                <projectileDef>SSR_Proj_AntiAir_Shell</projectileDef>
+                <range>38</range>
+                <maxHeight>24</maxHeight>
+                <detectionRadius>15</detectionRadius>
+                <scanIntervalTicks>240</scanIntervalTicks>
+                <stealthDetection>1</stealthDetection>
+                <cooldownTicks>42</cooldownTicks>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>SSR_RegionalAirDefense</defName>
+        <label>区域防空导弹站</label>
+        <description>向被己方雷达发现的敌机发射实弹，或优先拦截在途导弹。只参与世界层防空，断电后停止工作。</description>
+        <thingClass>SSR.Combat.Aviation.Building_RegionalAirDefense</thingClass>
+        <designationCategory>SSR_Aviation</designationCategory>
+        <size>(3,3)</size>
+        <altitudeLayer>Building</altitudeLayer>
+        <passability>Impassable</passability>
+        <fillPercent>0.8</fillPercent>
+        <disableImpassableShotOverConfigError>true</disableImpassableShotOverConfigError>
+        <tickerType>Normal</tickerType>
+        <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+        <graphicData>
+            <texPath>Things/Building/Misc/LongRangeMineralScanner</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(4,4)</drawSize>
+            <color>(0.69,0.77,0.72)</color>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>320</MaxHitPoints>
+            <WorkToBuild>3800</WorkToBuild>
+            <Flammability>0.4</Flammability>
+        </statBases>
+        <costList>
+            <Steel>200</Steel>
+            <ComponentIndustrial>6</ComponentIndustrial>
+        </costList>
+        <building>
+            <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+        </building>
+        <comps>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>400</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="CompProperties_Breakdownable"/>
+            <li Class="CompProperties_Refuelable">
+                <fuelFilter>
+                    <thingDefs>
+                        <li>SSR_Ammo_AIM120D</li>
+                    </thingDefs>
+                </fuelFilter>
+                <fuelCapacity>6</fuelCapacity>
+                <fuelConsumptionRate>0</fuelConsumptionRate>
+                <autoRefuelPercent>1</autoRefuelPercent>
+                <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+                <initialFuelPercent>0</initialFuelPercent>
+                <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+                <fuelLabel>对空导弹</fuelLabel>
+                <fuelGizmoLabel>导弹库存</fuelGizmoLabel>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="SSR.Combat.Aviation.RegionalDefenseSettings">
+                <weapon>SSR_AircraftModule_LAU129</weapon>
+                <reserve>2</reserve>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+</Defs>

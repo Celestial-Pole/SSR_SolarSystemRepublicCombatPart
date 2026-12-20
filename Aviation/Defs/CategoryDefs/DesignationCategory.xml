@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <DesignationCategoryDef>
+        <defName>SSR_Aviation</defName>
+        <label>航空设施</label>
+        <order>620</order>
+    </DesignationCategoryDef>
+
+</Defs>

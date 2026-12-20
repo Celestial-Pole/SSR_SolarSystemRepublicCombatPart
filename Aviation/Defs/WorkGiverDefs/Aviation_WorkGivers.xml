@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <WorkGiverDef>
+        <defName>SSR_WorkGiver_TowAircraft</defName>
+        <label>拖移停放的飞机</label>
+        <giverClass>SSR.Combat.Aviation.WorkGiver_TowAircraft</giverClass>
+        <workType>Hauling</workType>
+        <priorityInType>95</priorityInType>
+        <verb>拖移飞机</verb>
+        <gerund>拖移飞机</gerund>
+        <scanThings>true</scanThings>
+        <directOrderable>true</directOrderable>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+    </WorkGiverDef>
+
+    <WorkGiverDef>
+        <defName>SSR_WorkGiver_RearmAircraft</defName>
+        <label>为飞机装卸弹药与货物</label>
+        <giverClass>SSR.Combat.Aviation.WorkGiver_RearmAircraft</giverClass>
+        <workType>Hauling</workType>
+        <priorityInType>88</priorityInType>
+        <verb>为飞机装卸</verb>
+        <gerund>为飞机装卸</gerund>
+        <scanThings>true</scanThings>
+        <directOrderable>true</directOrderable>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+    </WorkGiverDef>
+
+    <WorkGiverDef>
+        <defName>SSR_WorkGiver_RepairAircraft</defName>
+        <label>维修机体与受损模块</label>
+        <giverClass>SSR.Combat.Aviation.WorkGiver_RepairAircraft</giverClass>
+        <workType>Construction</workType>
+        <priorityInType>39</priorityInType>
+        <verb>维修飞机</verb>
+        <gerund>维修飞机</gerund>
+        <scanThings>true</scanThings>
+        <directOrderable>true</directOrderable>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+    </WorkGiverDef>
+
+    <WorkGiverDef>
+        <defName>SSR_WorkGiver_RefuelAircraft</defName>
+        <label>为停放的飞机加油</label>
+        <giverClass>SSR.Combat.Aviation.WorkGiver_RefuelAircraft</giverClass>
+        <workType>Hauling</workType>
+        <priorityInType>90</priorityInType>
+        <verb>为飞机加油</verb>
+        <gerund>为飞机加油</gerund>
+        <scanThings>true</scanThings>
+        <directOrderable>true</directOrderable>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+    </WorkGiverDef>
+
+    <WorkGiverDef>
+        <defName>SSR_WorkGiver_DeliverHangarSupplies</defName>
+        <label>向地下格纳库运送物资</label>
+        <giverClass>SSR.Combat.Aviation.WorkGiver_DeliverHangarSupplies</giverClass>
+        <workType>Hauling</workType>
+        <priorityInType>89</priorityInType>
+        <directOrderable>true</directOrderable>
+        <verb>运送整备物资</verb>
+        <gerund>运送整备物资</gerund>
+        <scanThings>true</scanThings>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+    </WorkGiverDef>
+
+</Defs>
