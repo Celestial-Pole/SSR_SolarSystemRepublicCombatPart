@@ -2448,7 +2448,16 @@
 		<recipeMaker>
 			<researchPrerequisite>SSR_Research_BasicSpecialGarments</researchPrerequisite>
 			<displayPriority>205</displayPriority>
+			<defaultIngredientFilter>
+				<disallowedThingDefs>
+					<li>Silver</li>
+					<li>Gold</li>
+				</disallowedThingDefs>
+			</defaultIngredientFilter>
 		</recipeMaker>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
 		<costList>
 			<SSR_Item_Graphene>3</SSR_Item_Graphene>
 		</costList>
