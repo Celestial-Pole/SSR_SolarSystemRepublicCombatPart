@@ -2435,7 +2435,7 @@
 			<bodyPartGroups>
 				<li>UpperHead</li>
 			</bodyPartGroups>
-			<wornGraphicPath>Things/Apparel/EF_MiningCothing_helmet/EF_MiningCothing_helmet</wornGraphicPath>
+			<wornGraphicPath>Things/Apparel/EF_MilitaryHelmet/EF_MilitaryHelmet</wornGraphicPath>
 			<useWornGraphicMask>true</useWornGraphicMask>
 			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
 			<layers>
