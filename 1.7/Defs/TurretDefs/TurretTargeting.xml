@@ -40,4 +40,15 @@
 		<targetSkyfallers>true</targetSkyfallers>
 		<targetSpatialTargets>true</targetSpatialTargets>
 	</SSR.Combat.Offscreen.TurretTargetingDef>
+	<SSR.Combat.Offscreen.TurretTargetingDef ParentName="SSR_TurretTargeting_Base">
+		<defName>SSR_TurretTargeting_ActiveProtection</defName>
+		<label>主动防御拦截策略</label>
+		<targetFinder Class="SSR.Combat.Offscreen.ActiveDefenseTargetFinder" />
+		<targetGround>false</targetGround>
+		<targetOverheadProjectiles>true</targetOverheadProjectiles>
+		<targetSpatialTargets>true</targetSpatialTargets>
+		<requireAirLineOfSight>true</requireAirLineOfSight>
+		<useThreeDimensionalRange>true</useThreeDimensionalRange>
+		<airScanIntervalTicks>1</airScanIntervalTicks>
+	</SSR.Combat.Offscreen.TurretTargetingDef>
 </Defs>

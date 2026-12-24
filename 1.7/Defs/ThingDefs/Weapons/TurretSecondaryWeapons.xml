@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!--副武器和主炮使用相同的枪械定义。弹匣及装填时间在各建筑的 secondaryWeapons 中配置。-->
+	<ThingDef ParentName="BaseWeaponTurret" Name="SSR_SecondaryTurretGun" Abstract="True">
+		<graphicData>
+			<texPath>Things/Building/Security/TurretMini_Top</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<AccuracyTouch>1</AccuracyTouch>
+			<AccuracyShort>1</AccuracyShort>
+			<AccuracyMedium>1</AccuracyMedium>
+			<AccuracyLong>1</AccuracyLong>
+			<Mass>5</Mass>
+			<Flammability>0</Flammability>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef ParentName="SSR_SecondaryTurretGun">
+		<defName>SSR_TurretGun_RemoteStation</defName>
+		<label>遥控武器站</label>
+		<description>独立瞄准地面敌人的近程机枪。</description>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>SSR_Projectile_SentryGun</defaultProjectile>
+				<range>38.9</range>
+				<warmupTime>0</warmupTime>
+				<burstShotCount>12</burstShotCount>
+				<ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+				<soundCastTail>GunTail_Light</soundCastTail>
+				<muzzleFlashScale>0</muzzleFlashScale>
+			</li>
+		</verbs>
+	</ThingDef>
+
+	<ThingDef ParentName="SSR_SecondaryTurretGun">
+		<defName>SSR_TurretGun_ActiveProtection</defName>
+		<label>主动防御系统</label>
+		<description>仅拦截敌方爆炸投射物。同一枚来弹只会引发一次主动防御射击。</description>
+		<verbs>
+			<li>
+				<verbClass>SSR.Combat.Offscreen.Verb_ActiveProtection</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>SSR_Projectile_ActiveInterceptor</defaultProjectile>
+				<range>24</range>
+				<warmupTime>0</warmupTime>
+				<burstShotCount>1</burstShotCount>
+				<muzzleFlashScale>0</muzzleFlashScale>
+			</li>
+		</verbs>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBullet">
+		<defName>SSR_Projectile_ActiveInterceptor</defName>
+		<label>主动防御拦截弹</label>
+		<thingClass>SSR.Combat.Offscreen.Projectile_ActiveInterceptor</thingClass>
+		<graphicData>
+			<texPath>Things/Projectile/Missile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<!--横向保留弹翼宽度，纵向按最短发射筒的净深缩放。-->
+			<drawSize>(0.45,0.27)</drawSize>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>0</damageAmountBase>
+			<arcHeightFactor>0</arcHeightFactor>
+			<speed>350</speed>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="SSR_SecondaryTurretGun">
+		<defName>SSR_TurretGun_DefenseMissile</defName>
+		<label>防空拦截弹</label>
+		<description>弹炮结合防空系统的筒射制导导弹，各发射筒独立装填。</description>
+		<verbs>
+			<li>
+				<verbClass>SSR.Combat.Offscreen.Verb_DefenseMissile</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>SSR_Projectile_GuidedDefenseMissile</defaultProjectile>
+				<!--原版要求爆炸弹丸配置正数偏移半径，制导发射器不使用随机散布。-->
+				<forcedMissRadius>0.1</forcedMissRadius>
+				<range>65</range>
+				<warmupTime>0</warmupTime>
+				<burstShotCount>1</burstShotCount>
+				<requireLineOfSight>false</requireLineOfSight>
+				<stopBurstWithoutLos>false</stopBurstWithoutLos>
+				<muzzleFlashScale>0</muzzleFlashScale>
+			</li>
+		</verbs>
+	</ThingDef>
+</Defs>

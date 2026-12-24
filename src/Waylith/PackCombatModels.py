@@ -8,7 +8,8 @@ import UnityPy
 from UnityPy.enums import TextureFormat
 from UnityPy.streams import EndianBinaryReader
 
-from CombatModelMeshes import bind_sentry_rotor, replace_autocannon_recoil, replace_box_payload
+from ActiveDefenseMeshes import bind_defenses
+from CombatModelMeshes import bind_sentry_rotor, replace_box_payload
 
 
 def encode_atlas(texture, source):
@@ -37,7 +38,7 @@ def pack(source, target):
     """更新模型分件，按原对象的资源地址重排共享数据流。"""
     env = UnityPy.load(str(source))
     replace_box_payload(env)
-    replace_autocannon_recoil(env)
+    bind_defenses(env)
     bind_sentry_rotor(env, "emsentry", "turrett1_estg_1x")
     bind_sentry_rotor(env, "portableemsentry", "turrett1_estgp_1x")
     bundle = env.file

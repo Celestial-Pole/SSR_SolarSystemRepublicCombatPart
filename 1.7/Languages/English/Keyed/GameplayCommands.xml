@@ -7,6 +7,19 @@
   <SSRCP_TurretAimEstimate>Aiming: ~{0}</SSRCP_TurretAimEstimate>
   <SSRCP_TurretCooldown>Cooldown: {0}</SSRCP_TurretCooldown>
   <SSRCP_MissileCooldown>Missile cooldown: {0}</SSRCP_MissileCooldown>
+  <SSRCP_WeaponReload>Reloading: {0}</SSRCP_WeaponReload>
+  <SSRCP_HoldAutocannon>Hold cannon</SSRCP_HoldAutocannon>
+  <SSRCP_HoldAutocannonDesc>Stop firing the autocannon. Active protection can still intercept incoming rounds.</SSRCP_HoldAutocannonDesc>
+  <SSRCP_HoldCIWS>Hold CIWS</SSRCP_HoldCIWS>
+  <SSRCP_HoldCIWSDesc>Stop firing the close-in gun. Interceptor missiles can still acquire targets and launch.</SSRCP_HoldCIWSDesc>
+  <SSRCP_HoldRailgun>Hold main gun</SSRCP_HoldRailgun>
+  <SSRCP_HoldRailgunDesc>Stop firing the railgun. The remote weapon station and active protection can still operate.</SSRCP_HoldRailgunDesc>
+  <SSRCP_HoldStation>Hold station fire</SSRCP_HoldStation>
+  <SSRCP_HoldStationDesc>Stop the remote weapon station from engaging ground targets. The main gun and active protection remain available.</SSRCP_HoldStationDesc>
+  <SSRCP_HoldProtection>Hold protection</SSRCP_HoldProtection>
+  <SSRCP_HoldProtectionDesc>Stop intercepting incoming explosive projectiles. Other weapons are unaffected.</SSRCP_HoldProtectionDesc>
+  <SSRCP_HoldMissile>Hold missiles</SSRCP_HoldMissile>
+  <SSRCP_HoldMissileDesc>Stop launching guided interceptors. The launch tubes continue reloading and the close-in gun can still fire.</SSRCP_HoldMissileDesc>
 
   <SSRCP_Libs.FireAtPods>fire at pods</SSRCP_Libs.FireAtPods>
   <SSRCP_Libs.FireAtPodsDesc>fire at pods</SSRCP_Libs.FireAtPodsDesc>

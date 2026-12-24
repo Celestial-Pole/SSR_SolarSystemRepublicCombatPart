@@ -7,6 +7,19 @@
   <SSRCP_TurretAimEstimate>瞄准：约 {0}</SSRCP_TurretAimEstimate>
   <SSRCP_TurretCooldown>冷却：{0}</SSRCP_TurretCooldown>
   <SSRCP_MissileCooldown>导弹冷却：{0}</SSRCP_MissileCooldown>
+  <SSRCP_WeaponReload>装填：{0}</SSRCP_WeaponReload>
+  <SSRCP_HoldAutocannon>机关炮停火</SSRCP_HoldAutocannon>
+  <SSRCP_HoldAutocannonDesc>停止电磁机关炮射击，主动防御系统仍可拦截来弹。</SSRCP_HoldAutocannonDesc>
+  <SSRCP_HoldCIWS>近防炮停火</SSRCP_HoldCIWS>
+  <SSRCP_HoldCIWSDesc>停止近防炮射击，拦截弹仍可独立索敌和发射。</SSRCP_HoldCIWSDesc>
+  <SSRCP_HoldRailgun>主炮停火</SSRCP_HoldRailgun>
+  <SSRCP_HoldRailgunDesc>停止电磁炮射击，遥控武器站与主动防御系统仍可工作。</SSRCP_HoldRailgunDesc>
+  <SSRCP_HoldStation>武器站停火</SSRCP_HoldStation>
+  <SSRCP_HoldStationDesc>停止遥控武器站的对地射击，不影响主炮和主动防御系统。</SSRCP_HoldStationDesc>
+  <SSRCP_HoldProtection>主动防御停火</SSRCP_HoldProtection>
+  <SSRCP_HoldProtectionDesc>停止拦截敌方爆炸投射物，不影响其他武器。</SSRCP_HoldProtectionDesc>
+  <SSRCP_HoldMissile>拦截弹停火</SSRCP_HoldMissile>
+  <SSRCP_HoldMissileDesc>暂停发射制导拦截弹。各发射筒继续装填，近防炮仍可射击。</SSRCP_HoldMissileDesc>
 
   <SSRCP_Libs.FireAtPods>攻击空投仓</SSRCP_Libs.FireAtPods>
   <SSRCP_Libs.FireAtPodsDesc>攻击空投仓</SSRCP_Libs.FireAtPodsDesc>

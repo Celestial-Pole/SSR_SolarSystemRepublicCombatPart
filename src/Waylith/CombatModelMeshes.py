@@ -49,13 +49,16 @@ def mesh_bounds(positions):
     return AABB(center, extent), MinMaxAABB(m_Min=Vector3f(*lo), m_Max=Vector3f(*hi))
 
 
-def write_mesh(mesh, positions, normals, uvs, indices, bones=None):
+def write_mesh(mesh, positions, normals, uvs, indices, bones=None, colors=None):
     """按原网格的顶点流布局写回单材质三角面与可见范围。"""
     skinned = bones is not None
     layout = [(c.stream, c.offset, c.format, c.dimension)
               for c in mesh.m_VertexData.m_Channels if c.dimension]
     expected = [(0, 0, 0, 3), (0, 12, 0, 3)]
-    expected += [(1, 0, 0, 2), (2, 0, 10, 1)] if skinned else [(0, 24, 0, 2)]
+    if colors is not None:
+        expected += [(1, 0, 2, 4), (1, 4, 0, 2), (2, 0, 10, 1)]
+    else:
+        expected += [(1, 0, 0, 2), (2, 0, 10, 1)] if skinned else [(0, 24, 0, 2)]
     submesh, = mesh.m_SubMeshes
     if layout != expected or mesh.m_IndexFormat != 0 or submesh.topology != 0:
         raise ValueError(f"{mesh.m_Name} 的顶点流或索引格式与模型写入布局不符")
@@ -65,7 +68,9 @@ def write_mesh(mesh, positions, normals, uvs, indices, bones=None):
         for p, n in zip(positions, normals, strict=True):
             raw.extend(struct.pack("<6f", *p, *n))
         raw.extend(bytes(-len(raw) % 16))
-        for uv in uvs:
+        for i, uv in enumerate(uvs):
+            if colors is not None:
+                raw.extend(colors[i])
             raw.extend(struct.pack("<2f", *uv))
         raw.extend(bytes(-len(raw) % 16))
         for bone in bones:
@@ -159,7 +164,9 @@ def replace_autocannon_recoil(env):
     skin = model_skin(prefab, rig.path_id)
     bones = [ref.read().m_GameObject.read().m_Name for ref in skin.m_Bones]
     meshes = read_model_meshes("EMAutocannonBarrel.gltf")
-    replace_rigid_parts(rig.read(), {bones.index(name): meshes[name] for name in ("Pitch", "Recoil")})
+    mesh = rig.read()
+    replace_rigid_parts(mesh, {bones.index(name): meshes[name] for name in ("Pitch", "Recoil")})
+    return mesh, skin
 
 
 def bind_sentry_rotor(env, model, prefab_name):

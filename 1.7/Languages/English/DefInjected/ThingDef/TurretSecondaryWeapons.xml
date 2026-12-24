@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_TurretGun_RemoteStation.label>remote weapon station</SSR_TurretGun_RemoteStation.label>
+  <SSR_TurretGun_RemoteStation.description>A short-range machine gun that tracks ground targets independently.</SSR_TurretGun_RemoteStation.description>
+  <SSR_TurretGun_ActiveProtection.label>active protection system</SSR_TurretGun_ActiveProtection.label>
+  <SSR_TurretGun_ActiveProtection.description>Intercepts hostile explosive projectiles. Only one active protection round is fired at each incoming projectile.</SSR_TurretGun_ActiveProtection.description>
+  <SSR_Projectile_ActiveInterceptor.label>active protection round</SSR_Projectile_ActiveInterceptor.label>
+  <SSR_TurretGun_DefenseMissile.label>interceptor missiles</SSR_TurretGun_DefenseMissile.label>
+  <SSR_TurretGun_DefenseMissile.description>Tube-launched guided missiles for the combined air defense system. Each tube reloads independently.</SSR_TurretGun_DefenseMissile.description>
+</LanguageData>
