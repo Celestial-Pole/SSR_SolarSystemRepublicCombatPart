@@ -52,11 +52,16 @@ float getSeparation(vec3 normal)
     vec2 dy = dFdy(viewPosition.xy);
     float pixel = max(length(dx), length(dy));
     float offset = clamp(.022 / max(pixel, .00001), 1., 3.);
+    if (gFlags.z >= 2.) return 0.;
+    if (gFlags.z >= 1.) offset = 1.;
+    offset = 1.5 * offset - .5;
+    const vec2 taps[8] = vec2[8](
+        vec2(1., 0.), vec2(-1., 0.), vec2(0., 1.), vec2(0., -1.),
+        vec2(.707, .707), vec2(-.707, .707), vec2(.707, -.707), vec2(-.707, -.707));
     float line = 0.;
     for (int i = 0; i < 8; i++)
     {
-        float angle = .7853981634 * float(i);
-        ivec2 pick = ivec2(round(offset * vec2(cos(angle), sin(angle))));
+        ivec2 pick = ivec2(roundEven(offset * taps[i]));
         uvec4 hit = maskAt(_GrabSSRCombatGeometry, ivec2(gl_FragCoord.xy) + pick);
         if (groupOf(hit) != uint(gGroup.x)) continue;
 
@@ -64,24 +69,26 @@ float getSeparation(vec3 normal)
         vec3 delta = vec3(dx * float(pick.x) + dy * float(pick.y), z - viewPosition.z);
         //只给真正被遮挡的后景压线，斜面自身的深度梯度不算遮挡。
         float height = min(delta.z, dot(normal, delta) / max(.32, normal.z));
-        line = max(line, smoothstep(.147, .233, height));
+        line = max(line, height);
     }
-    return line * (1. - smoothstep(.052, .17, pixel));
+    return GetBreakInk(line, pixel);
 }
 void main()
 {
-    if (gFlags.y > .5 && dot(viewPosition.yz, vec2(.5, .8660254)) < 0.) discard;
+    if (gFlags.y > .5 && dot(viewPosition.yz, vec2(.64278761, .76604444)) < 0.) discard;
     bool mapView = gGroup.x > .5;
     vec3 view = mapView ? vec3(0., 0., 1.) : normalize(-viewPosition);
-    vec3 sun = normalize(vec3(-.85,.11029,1.091025));
-    vec3 up = vec3(0., .5, .8660254);
+    vec3 sun = normalize(vec3(-.85, .2980676, 1.0552989));
+    vec3 up = vec3(0., .64278761, .76604444);
     if (!mapView && gRotor.w > .5)
     {
         sun = gRotor.xyz;
         up = gPivot.xyz;
     }
     float coating = texture(_FinishTex, surfaceUv).a;
-    vec3 base = texture(_MainTex, surfaceUv).rgb * m._Color.rgb;
+    vec3 fine = texture(_MainTex, surfaceUv).rgb;
+    vec3 coarse = texture(_MainTex, surfaceUv, 1.52).rgb;
+    vec3 base = CleanPaint(fine, coarse) * m._Color.rgb;
     vec3 normal = normalize(viewNormal);
     if (dot(normal, view) < 0.) normal = -normal;
 #ifdef INSTANCED
@@ -92,8 +99,15 @@ void main()
     vec3 lit = ShadeEagle(base, coating, normal, view, sun, up, axis);
     if (mapView)
     {
+        float stroke = getSeparation(normal);
+        lit = mix(lit, vec3(.047,.053,.062), stroke);
         lit *= contactLight(normal);
-        lit = mix(lit, vec3(.047,.053,.062), .87 * getSeparation(normal));
+    }
+    if (!mapView)
+    {
+        float viewDist = length(viewPosition);
+        float farDark = smoothstep(130., 360., viewDist);
+        lit = mix(lit, vec3(.075, .085, .105), farDark * .82);
     }
     if (gGroup.x < 0.)
     {

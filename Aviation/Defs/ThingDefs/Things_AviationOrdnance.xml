@@ -18,6 +18,17 @@
             <MaxHitPoints>100</MaxHitPoints>
             <MarketValue>120</MarketValue>
         </statBases>
+        <modExtensions>
+            <li Class="SSR.Combat.Aviation.Ext_Ordnance">
+                <missileDef>SSR_Missile_AIM120D</missileDef>
+                <projectileDef>SSR_Proj_AIM120D</projectileDef>
+                <damageFactorPerShot>4.4</damageFactorPerShot>
+                <missileInterceptChance>0.6</missileInterceptChance>
+                <maxRange>25</maxRange>
+                <worldRange>8</worldRange>
+                <compactLabel>SSRA_ShortMissile</compactLabel>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <ThingDef ParentName="ResourceBase">
@@ -37,10 +48,21 @@
             <MaxHitPoints>100</MaxHitPoints>
             <MarketValue>60</MarketValue>
         </statBases>
+        <modExtensions>
+            <li Class="SSR.Combat.Aviation.Ext_Ordnance">
+                <missileDef>SSR_Missile_AIM9M</missileDef>
+                <projectileDef>SSR_Proj_AIM9M</projectileDef>
+                <damageFactorPerShot>4.2</damageFactorPerShot>
+                <missileInterceptChance>0.35</missileInterceptChance>
+                <maxRange>18</maxRange>
+                <worldRange>1.2</worldRange>
+                <compactLabel>SSRA_ShortInfrared</compactLabel>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <ThingDef ParentName="BaseBullet">
-        <defName>SSR_Projectile_AIM120D</defName>
+        <defName>SSR_Proj_AIM120D</defName>
         <label>AIM-120D 空空导弹</label>
         <graphicData>
             <texPath>Things/Aviation/AIM120D_North</texPath>
@@ -58,7 +80,7 @@
     </ThingDef>
 
     <ThingDef ParentName="BaseBullet">
-        <defName>SSR_Projectile_AIM9M</defName>
+        <defName>SSR_Proj_AIM9M</defName>
         <label>AIM-9M 红外格斗导弹</label>
         <graphicData>
             <texPath>Things/Aviation/AIM9M_North</texPath>
@@ -76,7 +98,7 @@
     </ThingDef>
 
     <ThingDef ParentName="ResourceBase">
-        <defName>SSR_Ammo_AerialBomb_HE</defName>
+        <defName>SSR_Ammo_AerialBombHE</defName>
         <label>高爆航空炸弹</label>
         <description>挂载于 BRU-61 航弹挂架，飞掠时向指定地格投放。</description>
         <graphicData>
@@ -92,10 +114,19 @@
             <MaxHitPoints>100</MaxHitPoints>
             <MarketValue>95</MarketValue>
         </statBases>
+        <modExtensions>
+            <li Class="SSR.Combat.Aviation.Ext_Ordnance">
+                <projectileDef>SSR_Proj_AerialBombHE</projectileDef>
+                <storePrefabPath>Assets/SSR/Aviation/Prefabs/AerialBomb_HE.prefab</storePrefabPath>
+                <damageFactorPerShot>1</damageFactorPerShot>
+                <maxRange>26</maxRange>
+                <compactLabel>SSRA_ShortBomb</compactLabel>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <ThingDef ParentName="BaseBullet">
-        <defName>SSR_Proj_AerialBomb_HE</defName>
+        <defName>SSR_Proj_AerialBombHE</defName>
         <label>高爆航弹</label>
         <graphicData>
             <texPath>Things/Aviation/F15E_Bomb_North</texPath>
@@ -114,7 +145,7 @@
     </ThingDef>
 
     <ThingDef ParentName="BaseBullet">
-        <defName>SSR_Proj_AntiAir_Shell</defName>
+        <defName>SSR_Proj_AntiAirShell</defName>
         <label>防空炮弹</label>
         <graphicData>
             <texPath>Things/Aviation/F15E_Missile_North</texPath>
@@ -148,10 +179,20 @@
             <MaxHitPoints>100</MaxHitPoints>
             <MarketValue>120</MarketValue>
         </statBases>
+        <modExtensions>
+            <li Class="SSR.Combat.Aviation.Ext_Ordnance">
+                <missileDef>SSR_Missile_Standoff</missileDef>
+                <projectileDef>SSR_Proj_Standoff</projectileDef>
+                <damageFactorPerShot>1</damageFactorPerShot>
+                <maxRange>30</maxRange>
+                <worldRange>10</worldRange>
+                <compactLabel>SSRA_ShortStandoff</compactLabel>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <ThingDef ParentName="BaseBullet">
-        <defName>SSR_Projectile_Standoff</defName>
+        <defName>SSR_Proj_Standoff</defName>
         <label>防区外对地导弹</label>
         <graphicData>
             <texPath>Things/Aviation/F15E_Missile_North</texPath>
@@ -163,6 +204,100 @@
             <damageAmountBase>95</damageAmountBase>
             <speed>65</speed>
             <explosionRadius>3.8</explosionRadius>
+        </projectile>
+        <thingClass>SSR.Combat.Aviation.Projectile_Aviation</thingClass>
+        <drawerType>RealtimeOnly</drawerType>
+    </ThingDef>
+
+    <ThingDef ParentName="ResourceBase">
+        <defName>SSR_Ammo_Cannon20mm</defName>
+        <label>20 毫米航炮弹组</label>
+        <description>供 M61A2 机炮使用，每组 10 发。</description>
+        <graphicData>
+            <texPath>Things/Aviation/F15E_Bomb_Isometric</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(0.65,0.65)</drawSize>
+            <color>(0.72,0.89,1)</color>
+        </graphicData>
+        <thingCategories>
+            <li>Manufactured</li>
+        </thingCategories>
+        <stackLimit>50</stackLimit>
+        <statBases>
+            <Mass>2.6</Mass>
+            <MaxHitPoints>100</MaxHitPoints>
+            <MarketValue>14</MarketValue>
+        </statBases>
+        <modExtensions>
+            <li Class="SSR.Combat.Aviation.Ext_Ordnance">
+                <projectileDef>SSR_Proj_Cannon20mm</projectileDef>
+                <damageFactorPerShot>2.5</damageFactorPerShot>
+                <maxRange>12</maxRange>
+                <worldRange>0.24</worldRange>
+                <compactLabel>SSRA_CompactGun</compactLabel>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>SSR_Proj_Cannon20mm</defName>
+        <label>20 毫米航炮弹</label>
+        <graphicData>
+            <texPath>Things/Projectile/Electromagnetic_MG_rt</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile>
+            <damageDef>Bullet</damageDef>
+            <damageAmountBase>48</damageAmountBase>
+            <armorPenetrationBase>0.38</armorPenetrationBase>
+            <speed>110</speed>
+        </projectile>
+        <thingClass>SSR.Combat.Aviation.Projectile_Aviation</thingClass>
+        <drawerType>RealtimeOnly</drawerType>
+    </ThingDef>
+
+    <ThingDef ParentName="ResourceBase">
+        <defName>SSR_Ammo_Cannon25mm</defName>
+        <label>25 毫米航炮弹组</label>
+        <description>供 GAU-22/A 机炮使用，每组 6 发。</description>
+        <graphicData>
+            <texPath>Things/Aviation/F15E_Bomb_Isometric</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(0.75,0.75)</drawSize>
+            <color>(1,0.79,0.52)</color>
+        </graphicData>
+        <thingCategories>
+            <li>Manufactured</li>
+        </thingCategories>
+        <stackLimit>30</stackLimit>
+        <statBases>
+            <Mass>3.2</Mass>
+            <MaxHitPoints>100</MaxHitPoints>
+            <MarketValue>18</MarketValue>
+        </statBases>
+        <modExtensions>
+            <li Class="SSR.Combat.Aviation.Ext_Ordnance">
+                <projectileDef>SSR_Proj_Cannon25mm</projectileDef>
+                <damageFactorPerShot>2.2</damageFactorPerShot>
+                <maxRange>12</maxRange>
+                <worldRange>0.24</worldRange>
+                <compactLabel>SSRA_CompactGun</compactLabel>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>SSR_Proj_Cannon25mm</defName>
+        <label>25 毫米航炮弹</label>
+        <graphicData>
+            <texPath>Things/Projectile/Electromagnetic_SG_rt</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile>
+            <damageDef>Bullet</damageDef>
+            <damageAmountBase>66</damageAmountBase>
+            <armorPenetrationBase>0.48</armorPenetrationBase>
+            <speed>115</speed>
         </projectile>
         <thingClass>SSR.Combat.Aviation.Projectile_Aviation</thingClass>
         <drawerType>RealtimeOnly</drawerType>

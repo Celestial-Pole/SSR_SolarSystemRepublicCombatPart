@@ -2,168 +2,488 @@
 <Defs>
 
     <SSR.Combat.Aviation.AirMissileDef>
-        <defName>SSR_AirMissile_AIM120D</defName>
-        <burnTicks>62</burnTicks>
-        <acceleration>55</acceleration>
-        <lifetimeTicks>360</lifetimeTicks>
-        <loftAngle>22</loftAngle>
-        <guidance>Active</guidance>
-        <turnFactor>1.0</turnFactor>
-        <warningLeadTicks>45</warningLeadTicks>
-        <activeRange>2.14</activeRange>
-        <evasionRiskFactor>1</evasionRiskFactor>
+        <defName>SSR_Missile_AIM120D</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/AIM120D.prefab</prefabPath>
+        <lodDiameter>1.2889</lodDiameter>
+        <launchSound>SSR_Sound_Aviation_AIM120_Launch</launchSound>
+        <lifetimeSeconds>75</lifetimeSeconds>
+        <warningLeadSeconds>8</warningLeadSeconds>
+        <dragCoeff>0.00983</dragCoeff>
+        <inducedDragCoeff>0.55</inducedDragCoeff>
+        <finAuthority>0.085</finAuthority>
+        <maxG>35</maxG>
+        <armingSeconds>0.4</armingSeconds>
+        <motor>
+            <launchMassKg>162.386</launchMassKg>
+            <stages>
+                <li>
+                    <burnSeconds>7.75</burnSeconds>
+                    <thrustNewtons>15542</thrustNewtons>
+                    <propellantMassKg>51.256</propellantMassKg>
+                </li>
+            </stages>
+        </motor>
+        <guidance Class="SSR.Combat.Aviation.GuidanceProperties_Radar">
+            <hasInertialNavigation>true</hasInertialNavigation>
+            <hasDatalink>true</hasDatalink>
+            <allowDatalinkReconnect>true</allowDatalinkReconnect>
+            <inertialDriftMetersPerSec>18</inertialDriftMetersPerSec>
+            <memorySeconds>1.883</memorySeconds>
+            <warmUpSeconds>0.3</warmUpSeconds>
+            <seekerHalfAngle>42</seekerHalfAngle>
+            <activeRangeKm>16.05</activeRangeKm>
+            <notchSpeedMps>17.71</notchSpeedMps>
+            <radarStealthFactor>0.35</radarStealthFactor>
+            <evasionRiskFactor>1</evasionRiskFactor>
+        </guidance>
+        <autopilot>
+            <propNavGain>3.5</propNavGain>
+            <loftAngle>22</loftAngle>
+            <loftTerminalRangeKm>27</loftTerminalRangeKm>
+        </autopilot>
     </SSR.Combat.Aviation.AirMissileDef>
 
     <SSR.Combat.Aviation.AirMissileDef>
-        <defName>SSR_AirMissile_AIM9M</defName>
-        <burnTicks>43</burnTicks>
-        <acceleration>33</acceleration>
-        <lifetimeTicks>90</lifetimeTicks>
-        <loftAngle>0</loftAngle>
-        <guidance>Infrared</guidance>
-        <turnFactor>1.25</turnFactor>
-        <warningLeadTicks>24</warningLeadTicks>
-        <activeRange>0</activeRange>
-        <evasionRiskFactor>0.85</evasionRiskFactor>
+        <defName>SSR_Missile_AIM9M</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/AIM9M.prefab</prefabPath>
+        <lodDiameter>1.0115</lodDiameter>
+        <launchSound>SSR_Sound_Aviation_AIM9_Launch</launchSound>
+        <lifetimeSeconds>22.5</lifetimeSeconds>
+        <warningLeadSeconds>3</warningLeadSeconds>
+        <dragCoeff>0.0228</dragCoeff>
+        <inducedDragCoeff>0.55</inducedDragCoeff>
+        <finAuthority>0.10625</finAuthority>
+        <maxG>35</maxG>
+        <armingSeconds>0.4</armingSeconds>
+        <motor>
+            <launchMassKg>84.46</launchMassKg>
+            <stages>
+                <li>
+                    <burnSeconds>5.3</burnSeconds>
+                    <thrustNewtons>10800</thrustNewtons>
+                    <propellantMassKg>27.4</propellantMassKg>
+                </li>
+            </stages>
+        </motor>
+        <guidance Class="SSR.Combat.Aviation.GuidanceProperties_IR">
+            <memorySeconds>3</memorySeconds>
+            <warmUpSeconds>1.0</warmUpSeconds>
+            <seekerHalfAngle>40</seekerHalfAngle>
+            <rearLockRangeKm>11.025</rearLockRangeKm>
+            <frontLockRangeKm>4.5</frontLockRangeKm>
+            <opticalStealthFactor>0.5</opticalStealthFactor>
+            <trackingFov>3.6</trackingFov>
+            <flareShutoffSeconds>0.8</flareShutoffSeconds>
+            <evasionRiskFactor>0.85</evasionRiskFactor>
+        </guidance>
+        <autopilot>
+            <propNavGain>3.5</propNavGain>
+            <loftAngle>0</loftAngle>
+        </autopilot>
     </SSR.Combat.Aviation.AirMissileDef>
 
     <SSR.Combat.Aviation.AircraftModuleDef>
-        <defName>SSR_AircraftModule_LAU129</defName>
+        <defName>SSR_LAU129</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/LAU129.prefab</prefabPath>
         <label>LAU-129 导弹发射架（AIM-120D）</label>
         <description>用于超视距空战和拦截空中来弹，不能攻击地面。</description>
-        <category>Weapon</category>
         <costList>
             <Steel>45</Steel>
             <ComponentIndustrial>2</ComponentIndustrial>
         </costList>
-        <workAmount>900</workAmount>
-        <mass>50</mass>
-        <maxHitPoints>100</maxHitPoints>
-        <allowedAmmoDefs>
-            <li>SSR_Ammo_AIM120D</li>
-        </allowedAmmoDefs>
-        <maxAmmoCount>6</maxAmmoCount>
-        <ammoPerShot>1</ammoPerShot>
-        <minRange>0</minRange>
-        <maxRange>25</maxRange>
-        <worldRange>8</worldRange>
-        <damageFactorPerShot>4.4</damageFactorPerShot>
-        <missileInterceptChance>0.6</missileInterceptChance>
-        <missileDef>SSR_AirMissile_AIM120D</missileDef>
-        <minTargetAltitude>Low</minTargetAltitude>
-        <maxTargetAltitude>High</maxTargetAltitude>
-        <projectileDef>SSR_Projectile_AIM120D</projectileDef>
-        <minFireAltitude>Low</minFireAltitude>
-        <maxFireAltitude>High</maxFireAltitude>
-        <rangePerAltitude>3</rangePerAltitude>
-        <cooldownTicks>150</cooldownTicks>
-        <salvoCount>1</salvoCount>
-        <targetAir>true</targetAir>
-        <targetGround>false</targetGround>
+        <statBases>
+            <WorkToBuild>900</WorkToBuild>
+            <Mass>50</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Launcher">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_AIM120D</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>6</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <minRange>0</minRange>
+            <minTargetAltitude>Low</minTargetAltitude>
+            <maxTargetAltitude>High</maxTargetAltitude>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>High</maxFireAltitude>
+            <rangePerAltitude>3</rangePerAltitude>
+            <cooldownTicks>150</cooldownTicks>
+            <salvoCount>1</salvoCount>
+            <targetAir>true</targetAir>
+            <targetGround>false</targetGround>
+        </module>
     </SSR.Combat.Aviation.AircraftModuleDef>
 
     <SSR.Combat.Aviation.AircraftModuleDef>
-        <defName>SSR_AircraftModule_LAU7</defName>
+        <defName>SSR_LAU106</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/LAU106.prefab</prefabPath>
+        <label>LAU-106 机腹半埋导弹发射架（AIM-120D）</label>
+        <description>贴合机腹进气道转角的半埋式弹射发射架，挂载 AIM-120D 用于超视距空战和拦截空中来弹，不能攻击地面。</description>
+        <costList>
+            <Steel>25</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <WorkToBuild>600</WorkToBuild>
+            <Mass>30</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Launcher">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_AIM120D</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>4</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <minRange>0</minRange>
+            <minTargetAltitude>Low</minTargetAltitude>
+            <maxTargetAltitude>High</maxTargetAltitude>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>High</maxFireAltitude>
+            <rangePerAltitude>3</rangePerAltitude>
+            <cooldownTicks>150</cooldownTicks>
+            <salvoCount>1</salvoCount>
+            <ejectLaunch>true</ejectLaunch>
+            <ejectDropSpeed>4.5</ejectDropSpeed>
+            <ignitionDelaySeconds>0.25</ignitionDelaySeconds>
+            <guidanceDelaySeconds>0.55</guidanceDelaySeconds>
+            <targetAir>true</targetAir>
+            <targetGround>false</targetGround>
+        </module>
+    </SSR.Combat.Aviation.AircraftModuleDef>
+
+    <SSR.Combat.Aviation.AircraftModuleDef>
+        <defName>SSR_LAU129_F15Outer</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/F15EX_Outer_LAU129.prefab</prefabPath>
+        <label>F-15EX 外翼 LAU-129 双联发射架</label>
+        <description>外翼双轨挂架，可挂载 2 枚 AIM-120D 中距空空导弹。</description>
+        <costList>
+            <Steel>35</Steel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <WorkToBuild>750</WorkToBuild>
+            <Mass>38</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Launcher">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_AIM120D</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>2</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <minRange>0</minRange>
+            <minTargetAltitude>Low</minTargetAltitude>
+            <maxTargetAltitude>High</maxTargetAltitude>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>High</maxFireAltitude>
+            <rangePerAltitude>3</rangePerAltitude>
+            <cooldownTicks>150</cooldownTicks>
+            <salvoCount>1</salvoCount>
+            <targetAir>true</targetAir>
+            <targetGround>false</targetGround>
+        </module>
+    </SSR.Combat.Aviation.AircraftModuleDef>
+
+    <SSR.Combat.Aviation.AircraftModuleDef>
+        <defName>SSR_LAU129_F15Inner</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/F15EX_Inner_LAU129.prefab</prefabPath>
+        <label>F-15EX 内翼 LAU-129 四联发射架</label>
+        <description>内翼重型挂架，双侧导轨和下层双联转接架共可挂载 4 枚 AIM-120D 中距空空导弹。</description>
+        <costList>
+            <Steel>55</Steel>
+            <ComponentIndustrial>3</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <WorkToBuild>1050</WorkToBuild>
+            <Mass>60</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Launcher">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_AIM120D</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>4</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <minRange>0</minRange>
+            <minTargetAltitude>Low</minTargetAltitude>
+            <maxTargetAltitude>High</maxTargetAltitude>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>High</maxFireAltitude>
+            <rangePerAltitude>3</rangePerAltitude>
+            <cooldownTicks>150</cooldownTicks>
+            <salvoCount>1</salvoCount>
+            <targetAir>true</targetAir>
+            <targetGround>false</targetGround>
+        </module>
+    </SSR.Combat.Aviation.AircraftModuleDef>
+
+    <SSR.Combat.Aviation.AircraftModuleDef>
+        <defName>SSR_LAU7_F15Outer</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/F15EX_Outer_LAU7.prefab</prefabPath>
+        <label>F-15EX 外翼双联发射架（AIM-9M）</label>
+        <description>F-15EX 外翼双轨近距红外导弹挂架，发射后自主追踪目标，不需要持续雷达引导。</description>
+        <costList>
+            <Steel>25</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <WorkToBuild>600</WorkToBuild>
+            <Mass>22</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Launcher">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_AIM9M</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>2</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <minRange>0</minRange>
+            <minTargetAltitude>Low</minTargetAltitude>
+            <maxTargetAltitude>High</maxTargetAltitude>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>High</maxFireAltitude>
+            <rangePerAltitude>0</rangePerAltitude>
+            <cooldownTicks>90</cooldownTicks>
+            <salvoCount>1</salvoCount>
+            <targetAir>true</targetAir>
+            <targetGround>false</targetGround>
+        </module>
+    </SSR.Combat.Aviation.AircraftModuleDef>
+
+    <SSR.Combat.Aviation.AircraftModuleDef>
+        <defName>SSR_LAU7_F15Inner</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/F15EX_Inner_LAU7.prefab</prefabPath>
+        <label>F-15EX 内翼双联发射架（AIM-9M）</label>
+        <description>F-15EX 内翼双侧轨近距红外导弹挂架，发射后自主追踪目标，不需要持续雷达引导。</description>
+        <costList>
+            <Steel>25</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <WorkToBuild>600</WorkToBuild>
+            <Mass>22</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Launcher">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_AIM9M</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>2</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <minRange>0</minRange>
+            <minTargetAltitude>Low</minTargetAltitude>
+            <maxTargetAltitude>High</maxTargetAltitude>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>High</maxFireAltitude>
+            <rangePerAltitude>0</rangePerAltitude>
+            <cooldownTicks>90</cooldownTicks>
+            <salvoCount>1</salvoCount>
+            <targetAir>true</targetAir>
+            <targetGround>false</targetGround>
+        </module>
+    </SSR.Combat.Aviation.AircraftModuleDef>
+
+    <SSR.Combat.Aviation.AircraftModuleDef>
+        <defName>SSR_LAU7</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/LAU7.prefab</prefabPath>
         <label>LAU-7 导弹发射架（AIM-9M）</label>
         <description>近距红外制导导弹，发射后自主追踪目标，不需要持续雷达引导。</description>
-        <category>Weapon</category>
         <costList>
             <Steel>30</Steel>
             <ComponentIndustrial>1</ComponentIndustrial>
         </costList>
-        <workAmount>650</workAmount>
-        <mass>25</mass>
-        <maxHitPoints>100</maxHitPoints>
-        <allowedAmmoDefs>
-            <li>SSR_Ammo_AIM9M</li>
-        </allowedAmmoDefs>
-        <maxAmmoCount>6</maxAmmoCount>
-        <ammoPerShot>1</ammoPerShot>
-        <minRange>0</minRange>
-        <maxRange>18</maxRange>
-        <worldRange>1.2</worldRange>
-        <damageFactorPerShot>4.2</damageFactorPerShot>
-        <missileInterceptChance>0</missileInterceptChance>
-        <missileDef>SSR_AirMissile_AIM9M</missileDef>
-        <minTargetAltitude>Low</minTargetAltitude>
-        <maxTargetAltitude>High</maxTargetAltitude>
-        <projectileDef>SSR_Projectile_AIM9M</projectileDef>
-        <minFireAltitude>Low</minFireAltitude>
-        <maxFireAltitude>High</maxFireAltitude>
-        <rangePerAltitude>0</rangePerAltitude>
-        <cooldownTicks>90</cooldownTicks>
-        <salvoCount>1</salvoCount>
-        <targetAir>true</targetAir>
-        <targetGround>false</targetGround>
+        <statBases>
+            <WorkToBuild>650</WorkToBuild>
+            <Mass>25</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Launcher">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_AIM9M</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>6</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <minRange>0</minRange>
+            <minTargetAltitude>Low</minTargetAltitude>
+            <maxTargetAltitude>High</maxTargetAltitude>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>High</maxFireAltitude>
+            <rangePerAltitude>0</rangePerAltitude>
+            <cooldownTicks>90</cooldownTicks>
+            <salvoCount>1</salvoCount>
+            <targetAir>true</targetAir>
+            <targetGround>false</targetGround>
+        </module>
     </SSR.Combat.Aviation.AircraftModuleDef>
 
     <SSR.Combat.Aviation.AircraftModuleDef>
-        <defName>SSR_AircraftModule_BRU61</defName>
+        <defName>SSR_BRU61</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/BRU61.prefab</prefabPath>
         <label>BRU-61 航弹挂架（高爆）</label>
         <description>固定翼飞掠时向地面目标投放高爆航弹。</description>
-        <category>Weapon</category>
         <costList>
             <Steel>45</Steel>
             <ComponentIndustrial>2</ComponentIndustrial>
         </costList>
-        <workAmount>900</workAmount>
-        <mass>50</mass>
-        <maxHitPoints>100</maxHitPoints>
-        <allowedAmmoDefs>
-            <li>SSR_Ammo_AerialBomb_HE</li>
-        </allowedAmmoDefs>
-        <maxAmmoCount>4</maxAmmoCount>
-        <ammoPerShot>1</ammoPerShot>
-        <minRange>0</minRange>
-        <maxRange>26</maxRange>
-        <minTargetAltitude>Low</minTargetAltitude>
-        <maxTargetAltitude>High</maxTargetAltitude>
-        <projectileDef>SSR_Proj_AerialBomb_HE</projectileDef>
-        <minFireAltitude>Low</minFireAltitude>
-        <maxFireAltitude>Medium</maxFireAltitude>
-        <rangePerAltitude>3</rangePerAltitude>
-        <cooldownTicks>180</cooldownTicks>
-        <salvoCount>2</salvoCount>
-        <targetAir>false</targetAir>
-        <targetGround>true</targetGround>
+        <statBases>
+            <WorkToBuild>900</WorkToBuild>
+            <Mass>50</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Launcher">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_AerialBombHE</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>4</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <minRange>0</minRange>
+            <minTargetAltitude>Low</minTargetAltitude>
+            <maxTargetAltitude>High</maxTargetAltitude>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>Medium</maxFireAltitude>
+            <rangePerAltitude>3</rangePerAltitude>
+            <cooldownTicks>180</cooldownTicks>
+            <salvoCount>2</salvoCount>
+            <targetAir>false</targetAir>
+            <targetGround>true</targetGround>
+        </module>
     </SSR.Combat.Aviation.AircraftModuleDef>
 
     <SSR.Combat.Aviation.AirMissileDef>
-        <defName>SSR_AirMissile_Standoff</defName>
-        <burnTicks>100</burnTicks>
-        <acceleration>54</acceleration>
-        <lifetimeTicks>660</lifetimeTicks>
-        <loftAngle>10</loftAngle>
+        <defName>SSR_Missile_Standoff</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/AirMissile.prefab</prefabPath>
+        <lodDiameter>1.4</lodDiameter>
+        <launchSound>SSR_Sound_Aviation_AIM120_Launch</launchSound>
+        <lifetimeSeconds>130</lifetimeSeconds>
+        <dragCoeff>0.0102</dragCoeff>
+        <inducedDragCoeff>0.55</inducedDragCoeff>
+        <finAuthority>0.085</finAuthority>
+        <maxG>32.28</maxG>
+        <armingSeconds>0.4</armingSeconds>
+        <motor>
+            <launchMassKg>450</launchMassKg>
+            <stages>
+                <li>
+                    <burnSeconds>40</burnSeconds>
+                    <thrustNewtons>41500</thrustNewtons>
+                    <propellantMassKg>110</propellantMassKg>
+                </li>
+            </stages>
+        </motor>
+        <guidance>
+            <hasInertialNavigation>true</hasInertialNavigation>
+        </guidance>
+        <autopilot>
+            <propNavGain>3.5</propNavGain>
+            <loftAngle>14</loftAngle>
+            <loftTerminalRangeKm>27</loftTerminalRangeKm>
+        </autopilot>
     </SSR.Combat.Aviation.AirMissileDef>
 
     <SSR.Combat.Aviation.AircraftModuleDef>
-        <defName>SSR_AircraftModule_ADU578</defName>
+        <defName>SSR_ADU578</defName>
+        <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
+        <prefabPath>Assets/SSR/Aviation/Prefabs/ADU578.prefab</prefabPath>
         <label>ADU-578 导弹挂架（防区外对地）</label>
         <description>为已指定的地面坐标提供远程精确打击，不能攻击飞机。</description>
-        <category>Weapon</category>
-        <mass>50</mass>
-        <maxHitPoints>100</maxHitPoints>
-        <workAmount>900</workAmount>
         <costList>
             <Steel>45</Steel>
             <ComponentIndustrial>2</ComponentIndustrial>
         </costList>
-        <allowedAmmoDefs>
-            <li>SSR_Ammo_Standoff</li>
-        </allowedAmmoDefs>
-        <maxAmmoCount>2</maxAmmoCount>
-        <ammoPerShot>1</ammoPerShot>
-        <minRange>0</minRange>
-        <maxRange>30</maxRange>
-        <worldRange>10</worldRange>
-        <worldGroundStrike>true</worldGroundStrike>
-        <missileDef>SSR_AirMissile_Standoff</missileDef>
-        <projectileDef>SSR_Projectile_Standoff</projectileDef>
-        <minFireAltitude>Low</minFireAltitude>
-        <maxFireAltitude>High</maxFireAltitude>
-        <cooldownTicks>100</cooldownTicks>
-        <targetAir>false</targetAir>
-        <targetGround>true</targetGround>
+        <statBases>
+            <WorkToBuild>900</WorkToBuild>
+            <Mass>50</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Launcher">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_Standoff</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>2</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <minRange>0</minRange>
+            <worldGroundStrike>true</worldGroundStrike>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>High</maxFireAltitude>
+            <cooldownTicks>100</cooldownTicks>
+            <targetAir>false</targetAir>
+            <targetGround>true</targetGround>
+        </module>
+    </SSR.Combat.Aviation.AircraftModuleDef>
+
+    <SSR.Combat.Aviation.AircraftModuleDef>
+        <defName>SSR_M61A2</defName>
+        <compactLabel>SSRA_CompactGun</compactLabel>
+        <label>M61A2 20 毫米机炮</label>
+        <description>F-15EX 的内置航炮，仅用于近距空战。每组 10 发，满载 50 组，共 500 发。</description>
+        <costList>
+            <Steel>40</Steel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <WorkToBuild>650</WorkToBuild>
+            <Mass>115</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Gun">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_Cannon20mm</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>50</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <roundsPerAmmo>10</roundsPerAmmo>
+            <burstTicks>8</burstTicks>
+            <cooldownTicks>24</cooldownTicks>
+            <worldMuzzleSpeed>51</worldMuzzleSpeed>
+            <minRange>0</minRange>
+            <maxRange>12</maxRange>
+            <worldRange>0.24</worldRange>
+            <launchSound>SSR_Sound_Aviation_Cannon20mm_Burst</launchSound>
+            <minTargetAltitude>Low</minTargetAltitude>
+            <maxTargetAltitude>High</maxTargetAltitude>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>High</maxFireAltitude>
+            <targetAir>true</targetAir>
+            <targetGround>false</targetGround>
+        </module>
+    </SSR.Combat.Aviation.AircraftModuleDef>
+
+    <SSR.Combat.Aviation.AircraftModuleDef>
+        <defName>SSR_GAU22A</defName>
+        <compactLabel>SSRA_CompactGun</compactLabel>
+        <label>GAU-22/A 25 毫米机炮</label>
+        <description>F-35A 的内置航炮，仅用于近距空战。每组 6 发，满载 30 组，共 180 发。</description>
+        <costList>
+            <Steel>38</Steel>
+            <ComponentIndustrial>3</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <WorkToBuild>750</WorkToBuild>
+            <Mass>105</Mass>
+        </statBases>
+        <module Class="SSR.Combat.Aviation.WeaponProperties_Gun">
+            <allowedAmmoDefs>
+                <li>SSR_Ammo_Cannon25mm</li>
+            </allowedAmmoDefs>
+            <maxAmmoCount>30</maxAmmoCount>
+            <ammoPerShot>1</ammoPerShot>
+            <roundsPerAmmo>6</roundsPerAmmo>
+            <burstTicks>6</burstTicks>
+            <cooldownTicks>28</cooldownTicks>
+            <worldMuzzleSpeed>50</worldMuzzleSpeed>
+            <minRange>0</minRange>
+            <maxRange>12</maxRange>
+            <worldRange>0.24</worldRange>
+            <launchSound>SSR_Sound_Aviation_Cannon25mm_Burst</launchSound>
+            <minTargetAltitude>Low</minTargetAltitude>
+            <maxTargetAltitude>High</maxTargetAltitude>
+            <minFireAltitude>Low</minFireAltitude>
+            <maxFireAltitude>High</maxFireAltitude>
+            <targetAir>true</targetAir>
+            <targetGround>false</targetGround>
+        </module>
     </SSR.Combat.Aviation.AircraftModuleDef>
 
 </Defs>

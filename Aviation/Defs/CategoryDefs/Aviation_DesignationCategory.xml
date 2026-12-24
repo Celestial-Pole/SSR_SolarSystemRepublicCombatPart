@@ -5,6 +5,10 @@
         <defName>SSR_Aviation</defName>
         <label>航空设施</label>
         <order>620</order>
+        <specialDesignatorClasses>
+            <li>SSR.Combat.Aviation.Designator_BuildHangarDoor</li>
+            <li>SSR.Combat.Aviation.Designator_BuildRunwayArrestor</li>
+        </specialDesignatorClasses>
     </DesignationCategoryDef>
 
 </Defs>

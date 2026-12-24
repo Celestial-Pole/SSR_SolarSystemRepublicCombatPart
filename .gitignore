@@ -25,8 +25,8 @@
 #1.7 战斗包随核心包延迟加载，发布目录不要同时保留同名 DLL。
 !/1.7/Assemblies/FS_SSR_Combat.rimunity
 !/1.7/Assemblies/FS_SSR_Combat.rimunity.json
-!/1.7/Assemblies/FS_SSR.Combat.Aviation.rimunity
-!/1.7/Assemblies/FS_SSR.Combat.Aviation.rimunity.json
+!/1.7/Assemblies/FS_SSR_Combat.Aviation.rimunity
+!/1.7/Assemblies/FS_SSR_Combat.Aviation.rimunity.json
 !/1.4/Assemblies/*.dll
 !/1.4/CombatExtended/Assemblies/*.dll
 !/1.5/Assemblies/*.dll

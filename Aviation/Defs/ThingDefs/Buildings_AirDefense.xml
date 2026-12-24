@@ -101,14 +101,14 @@
             <li Class="CompProperties_Flickable">
                 <compClass>CompFlickable</compClass>
             </li>
-            <li Class="SSR.Combat.Aviation.CompProperties_AviationModel">
+            <li Class="SSR.Combat.Aviation.TCP_AviationModel">
                 <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
                 <prefabPath>Assets/SSR/Aviation/Prefabs/TestAATurret.prefab</prefabPath>
             </li>
         </comps>
         <modExtensions>
-            <li Class="SSR.Combat.Aviation.AntiAirSettings">
-                <projectileDef>SSR_Proj_AntiAir_Shell</projectileDef>
+            <li Class="SSR.Combat.Aviation.Ext_AntiAir">
+                <projectileDef>SSR_Proj_AntiAirShell</projectileDef>
                 <range>38</range>
                 <maxHeight>24</maxHeight>
                 <detectionRadius>15</detectionRadius>
@@ -174,8 +174,8 @@
             </li>
         </comps>
         <modExtensions>
-            <li Class="SSR.Combat.Aviation.RegionalDefenseSettings">
-                <weapon>SSR_AircraftModule_LAU129</weapon>
+            <li Class="SSR.Combat.Aviation.Ext_RegionalDefense">
+                <weapon>SSR_LAU129</weapon>
                 <reserve>2</reserve>
             </li>
         </modExtensions>

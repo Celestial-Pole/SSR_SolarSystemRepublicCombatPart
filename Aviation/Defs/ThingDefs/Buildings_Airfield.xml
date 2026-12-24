@@ -32,17 +32,61 @@
         </building>
         <comps>
             <li>
-                <compClass>SSR.Combat.Aviation.CompAircraftTaxiRoute</compClass>
+                <compClass>SSR.Combat.Aviation.TC_AircraftTaxiRoute</compClass>
             </li>
         </comps>
     </ThingDef>
 
     <ThingDef ParentName="DoorBase">
+        <defName>SSR_HangarDoor_5Cells</defName>
+        <label>机库门（5格）</label>
+        <description>净宽5格，需两端墙体支撑。飞机接近时自动开启，机身通过后再关闭。</description>
+        <thingClass>SSR.Combat.Aviation.Building_HangarDoor</thingClass>
+        <designationCategory>SSR_Aviation</designationCategory>
+        <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+        <size>(5,1)</size>
+        <rotatable>true</rotatable>
+        <selectable>true</selectable>
+        <tickerType>Normal</tickerType>
+        <drawerType>RealtimeOnly</drawerType>
+        <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+        <uiIconPath>Things/Aviation/HangarDoor_Isometric</uiIconPath>
+        <graphicData>
+            <texPath>Things/Aviation/HangarDoor_Isometric</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(5,1)</drawSize>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>500</MaxHitPoints>
+            <WorkToBuild>1900</WorkToBuild>
+            <Flammability>0</Flammability>
+        </statBases>
+        <costStuffCount>100</costStuffCount>
+        <costList>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </costList>
+        <placeWorkers>
+            <li>SSR.Combat.Aviation.PlaceWorker_HangarDoor</li>
+        </placeWorkers>
+        <building>
+            <isSupportDoor>true</isSupportDoor>
+            <blueprintClass>Blueprint_Build</blueprintClass>
+            <blueprintGraphicData>
+                <shaderType>EdgeDetect</shaderType>
+                <texPath>Things/Aviation/HangarDoor_Isometric</texPath>
+                <graphicClass>Graphic_Single</graphicClass>
+                <drawSize>(5,1)</drawSize>
+            </blueprintGraphicData>
+        </building>
+    </ThingDef>
+
+    <ThingDef ParentName="DoorBase">
         <defName>SSR_HangarDoor_Small</defName>
-        <label>小型机库门</label>
+        <label>机库门（7格）</label>
         <description>净宽7格，需两端墙体支撑。飞机接近时自动开启，机身通过后再关闭。</description>
         <thingClass>SSR.Combat.Aviation.Building_HangarDoor</thingClass>
         <designationCategory>SSR_Aviation</designationCategory>
+        <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
         <size>(7,1)</size>
         <rotatable>true</rotatable>
         <selectable>true</selectable>
@@ -81,10 +125,11 @@
 
     <ThingDef ParentName="DoorBase">
         <defName>SSR_HangarDoor_Medium</defName>
-        <label>中型机库门</label>
+        <label>机库门（9格）</label>
         <description>净宽9格，需两端墙体支撑。飞机接近时自动开启，机身通过后再关闭。</description>
         <thingClass>SSR.Combat.Aviation.Building_HangarDoor</thingClass>
         <designationCategory>SSR_Aviation</designationCategory>
+        <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
         <size>(9,1)</size>
         <rotatable>true</rotatable>
         <selectable>true</selectable>
@@ -122,11 +167,55 @@
     </ThingDef>
 
     <ThingDef ParentName="DoorBase">
+        <defName>SSR_HangarDoor_11Cells</defName>
+        <label>机库门（11格）</label>
+        <description>净宽11格，需两端墙体支撑。飞机接近时自动开启，机身通过后再关闭。</description>
+        <thingClass>SSR.Combat.Aviation.Building_HangarDoor</thingClass>
+        <designationCategory>SSR_Aviation</designationCategory>
+        <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+        <size>(11,1)</size>
+        <rotatable>true</rotatable>
+        <selectable>true</selectable>
+        <tickerType>Normal</tickerType>
+        <drawerType>RealtimeOnly</drawerType>
+        <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+        <uiIconPath>Things/Aviation/HangarDoor_Isometric</uiIconPath>
+        <graphicData>
+            <texPath>Things/Aviation/HangarDoor_Isometric</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(11,1)</drawSize>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>1100</MaxHitPoints>
+            <WorkToBuild>4000</WorkToBuild>
+            <Flammability>0</Flammability>
+        </statBases>
+        <costStuffCount>220</costStuffCount>
+        <costList>
+            <ComponentIndustrial>3</ComponentIndustrial>
+        </costList>
+        <placeWorkers>
+            <li>SSR.Combat.Aviation.PlaceWorker_HangarDoor</li>
+        </placeWorkers>
+        <building>
+            <isSupportDoor>true</isSupportDoor>
+            <blueprintClass>Blueprint_Build</blueprintClass>
+            <blueprintGraphicData>
+                <shaderType>EdgeDetect</shaderType>
+                <texPath>Things/Aviation/HangarDoor_Isometric</texPath>
+                <graphicClass>Graphic_Single</graphicClass>
+                <drawSize>(11,1)</drawSize>
+            </blueprintGraphicData>
+        </building>
+    </ThingDef>
+
+    <ThingDef ParentName="DoorBase">
         <defName>SSR_HangarDoor_Large</defName>
-        <label>大型机库门</label>
+        <label>机库门（13格）</label>
         <description>净宽13格，需两端墙体支撑。飞机接近时自动开启，机身通过后再关闭。</description>
         <thingClass>SSR.Combat.Aviation.Building_HangarDoor</thingClass>
         <designationCategory>SSR_Aviation</designationCategory>
+        <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
         <size>(13,1)</size>
         <rotatable>true</rotatable>
         <selectable>true</selectable>
@@ -159,6 +248,49 @@
                 <texPath>Things/Aviation/HangarDoor_Isometric</texPath>
                 <graphicClass>Graphic_Single</graphicClass>
                 <drawSize>(13,1)</drawSize>
+            </blueprintGraphicData>
+        </building>
+    </ThingDef>
+
+    <ThingDef ParentName="DoorBase">
+        <defName>SSR_HangarDoor_15Cells</defName>
+        <label>机库门（15格）</label>
+        <description>净宽15格，需两端墙体支撑。飞机接近时自动开启，机身通过后再关闭。</description>
+        <thingClass>SSR.Combat.Aviation.Building_HangarDoor</thingClass>
+        <designationCategory>SSR_Aviation</designationCategory>
+        <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+        <size>(15,1)</size>
+        <rotatable>true</rotatable>
+        <selectable>true</selectable>
+        <tickerType>Normal</tickerType>
+        <drawerType>RealtimeOnly</drawerType>
+        <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+        <uiIconPath>Things/Aviation/HangarDoor_Isometric</uiIconPath>
+        <graphicData>
+            <texPath>Things/Aviation/HangarDoor_Isometric</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(15,1)</drawSize>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>1500</MaxHitPoints>
+            <WorkToBuild>5400</WorkToBuild>
+            <Flammability>0</Flammability>
+        </statBases>
+        <costStuffCount>300</costStuffCount>
+        <costList>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+        <placeWorkers>
+            <li>SSR.Combat.Aviation.PlaceWorker_HangarDoor</li>
+        </placeWorkers>
+        <building>
+            <isSupportDoor>true</isSupportDoor>
+            <blueprintClass>Blueprint_Build</blueprintClass>
+            <blueprintGraphicData>
+                <shaderType>EdgeDetect</shaderType>
+                <texPath>Things/Aviation/HangarDoor_Isometric</texPath>
+                <graphicClass>Graphic_Single</graphicClass>
+                <drawSize>(15,1)</drawSize>
             </blueprintGraphicData>
         </building>
     </ThingDef>
@@ -212,72 +344,97 @@
         </building>
         <comps>
             <li Class="FS_SSR.Generic.TCP_ICMR" />
-            <li Class="SSR.Combat.Aviation.CompProperties_AviationModel">
+            <li Class="SSR.Combat.Aviation.TCP_AviationModel">
                 <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
                 <prefabPath>Assets/SSR/Aviation/Prefabs/AircraftGantry.prefab</prefabPath>
             </li>
             <li>
-                <compClass>SSR.Combat.Aviation.CompAircraftTaxiRoute</compClass>
+                <compClass>SSR.Combat.Aviation.TC_AircraftTaxiRoute</compClass>
             </li>
         </comps>
     </ThingDef>
 
     <ThingDef ParentName="BuildingBase">
-        <defName>SSR_RunwayArrestor</defName>
-        <label>跑道端头与阻拦索</label>
-        <description>沿朝向划定露天跑道，调节长度和宽度并管理排队起降。完好且启用的阻拦索可缩短降落滑跑距离。</description>
-        <thingClass>SSR.Combat.Aviation.Building_RunwayArrestor</thingClass>
+        <defName>SSR_Runway</defName>
+        <label>跑道起点</label>
+        <description>沿指定方向划定露天跑道，设置终点、长度和宽度，管理飞机起降队列及滑行路线。可在接地区另行安装拦阻索。</description>
+        <thingClass>SSR.Combat.Aviation.Building_Runway</thingClass>
         <altitudeLayer>FloorEmplacement</altitudeLayer>
         <designationCategory>SSR_Aviation</designationCategory>
-        <size>(7,2)</size>
+        <size>(1,1)</size>
         <rotatable>true</rotatable>
         <selectable>true</selectable>
         <passability>Standable</passability>
         <fillPercent>0</fillPercent>
         <tickerType>Normal</tickerType>
-        <drawerType>RealtimeOnly</drawerType>
-        <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
         <drawGUIOverlay>true</drawGUIOverlay>
-        <uiIconPath>Things/Aviation/RunwayArrestor_Isometric</uiIconPath>
+        <uiIconPath>Things/Aviation/ParkingSpot</uiIconPath>
         <graphicData>
-            <texPath>Things/Aviation/RunwayArrestor_Blueprint</texPath>
+            <texPath>Things/Aviation/ParkingSpot</texPath>
             <graphicClass>Graphic_Single</graphicClass>
-            <drawSize>(7.964499,7.964499)</drawSize>
-            <drawOffset>(0,0,0.0616788827)</drawOffset>
-            <drawOffsetNorth>(0,0,0.0616788827)</drawOffsetNorth>
-            <drawOffsetEast>(0.0616788827,0,0)</drawOffsetEast>
-            <drawOffsetSouth>(0,0,-0.0616788827)</drawOffsetSouth>
-            <drawOffsetWest>(-0.0616788827,0,0)</drawOffsetWest>
+            <drawSize>(1,1)</drawSize>
         </graphicData>
         <statBases>
-            <MaxHitPoints>450</MaxHitPoints>
-            <WorkToBuild>2600</WorkToBuild>
+            <MaxHitPoints>120</MaxHitPoints>
+            <WorkToBuild>240</WorkToBuild>
             <Flammability>0</Flammability>
         </statBases>
         <costList>
-            <Steel>110</Steel>
-            <ComponentIndustrial>4</ComponentIndustrial>
+            <Steel>15</Steel>
         </costList>
         <building>
             <isEdifice>false</isEdifice>
+        </building>
+    </ThingDef>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>SSR_RunwayArrestor</defName>
+        <label>拦阻索绞盘</label>
+        <description>拦阻索系统的单侧绞盘，可随时拆卸搬迁。成对安装在己方跑道接地区外缘且均完好启用时，可在两台绞盘间拉起阻拦索，大幅缩短支持尾钩飞机的降落滑跑距离。</description>
+        <thingClass>SSR.Combat.Aviation.Building_RunwayArrestor</thingClass>
+        <altitudeLayer>Building</altitudeLayer>
+        <designationCategory>SSR_Aviation</designationCategory>
+        <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+        <size>(1,2)</size>
+        <rotatable>true</rotatable>
+        <selectable>true</selectable>
+        <passability>PassThroughOnly</passability>
+        <pathCost>42</pathCost>
+        <fillPercent>0.4</fillPercent>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <tickerType>Normal</tickerType>
+        <drawerType>RealtimeOnly</drawerType>
+        <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+        <uiIconPath>Things/Aviation/RunwayArrestor_Isometric</uiIconPath>
+        <graphicData>
+            <texPath>Things/Aviation/RunwayArrestor_Winch</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1,2)</drawSize>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>250</MaxHitPoints>
+            <WorkToBuild>1300</WorkToBuild>
+            <Mass>35</Mass>
+            <Flammability>0</Flammability>
+        </statBases>
+        <costList>
+            <Steel>55</Steel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </costList>
+        <placeWorkers>
+            <li>SSR.Combat.Aviation.PlaceWorker_RunwayArrestor</li>
+        </placeWorkers>
+        <building>
             <blueprintGraphicData>
                 <shaderType>EdgeDetect</shaderType>
-                <texPath>Things/Aviation/RunwayArrestor_Blueprint</texPath>
+                <texPath>Things/Aviation/RunwayArrestor_Winch</texPath>
                 <graphicClass>Graphic_Single</graphicClass>
-                <drawSize>(7.964499,7.964499)</drawSize>
-                <drawOffset>(0,0,0.0616788827)</drawOffset>
-                <drawOffsetNorth>(0,0,0.0616788827)</drawOffsetNorth>
-                <drawOffsetEast>(0.0616788827,0,0)</drawOffsetEast>
-                <drawOffsetSouth>(0,0,-0.0616788827)</drawOffsetSouth>
-                <drawOffsetWest>(-0.0616788827,0,0)</drawOffsetWest>
+                <drawSize>(1,2)</drawSize>
             </blueprintGraphicData>
         </building>
-        <comps>
-            <li Class="SSR.Combat.Aviation.CompProperties_AviationModel">
-                <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
-                <prefabPath>Assets/SSR/Aviation/Prefabs/RunwayArrestor.prefab</prefabPath>
-            </li>
-        </comps>
     </ThingDef>
 
     <ThingDef ParentName="BuildingBase">
@@ -330,12 +487,12 @@
             </blueprintGraphicData>
         </building>
         <comps>
-            <li Class="SSR.Combat.Aviation.CompProperties_AviationModel">
+            <li Class="SSR.Combat.Aviation.TCP_AviationModel">
                 <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
                 <prefabPath>Assets/SSR/Aviation/Prefabs/HangarLift.prefab</prefabPath>
             </li>
             <li>
-                <compClass>SSR.Combat.Aviation.CompAircraftTaxiRoute</compClass>
+                <compClass>SSR.Combat.Aviation.TC_AircraftTaxiRoute</compClass>
             </li>
         </comps>
         <hasInteractionCell>true</hasInteractionCell>
@@ -391,7 +548,7 @@
             </blueprintGraphicData>
         </building>
         <comps>
-            <li Class="SSR.Combat.Aviation.CompProperties_AviationModel">
+            <li Class="SSR.Combat.Aviation.TCP_AviationModel">
                 <assetDef>SSR_Asset_Windows_Aviation_Common</assetDef>
                 <prefabPath>Assets/SSR/Aviation/Prefabs/HangarCatapult.prefab</prefabPath>
             </li>

@@ -13,7 +13,7 @@ layout(location=0) out vec4 result;
 
 void main()
 {
-    vec3 sun = gRotor.w > .5 ? gRotor.xyz : normalize(vec3(-.85,.11029,1.091025));
+    vec3 sun = gRotor.w > .5 ? gRotor.xyz : normalize(vec3(-.85, .2980676, 1.0552989));
     vec3 n = normalize(viewNormal);
     vec3 view = normalize(-viewPosition);
     if (dot(n, view) < 0.) n = -n;

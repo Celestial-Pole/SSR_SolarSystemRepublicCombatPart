@@ -1,35 +1,51 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <SSR_AircraftModule_FuelTank.label>aircraft fuel tank</SSR_AircraftModule_FuelTank.label>
-  <SSR_AircraftModule_FuelTank.description>Stores energy as chemfuel. Uses whole units of spare chemfuel carried in the hold.</SSR_AircraftModule_FuelTank.description>
-  <SSR_AircraftModule_WirelessBattery.label>wireless high-density battery</SSR_AircraftModule_WirelessBattery.label>
-  <SSR_AircraftModule_WirelessBattery.description>Receives power from a wireless transmitter while parked, in flight or hovering over a covered map.</SSR_AircraftModule_WirelessBattery.description>
-  <SSR_AircraftModule_FusionReactor.label>miniature fusion reactor</SSR_AircraftModule_FusionReactor.label>
-  <SSR_AircraftModule_FusionReactor.description>Recharges the aircraft without a ground transmitter.</SSR_AircraftModule_FusionReactor.description>
-  <SSR_AircraftModule_F110.label>twin F110-GE-129 afterburning turbofans</SSR_AircraftModule_F110.label>
-  <SSR_AircraftModule_F110.description>Fixed-wing propulsion. The aircraft maintains forward speed and circles after reaching its destination.</SSR_AircraftModule_F110.description>
-  <SSR_AircraftModule_F135.label>F135-PW-100 afterburning turbofan</SSR_AircraftModule_F135.label>
-  <SSR_AircraftModule_F135.description>A single engine for the conventional Lightning II. The nozzle contracts at military power and opens under afterburner.</SSR_AircraftModule_F135.description>
-  <SSR_AircraftModule_VectorThrust.label>vectored lift conversion</SSR_AircraftModule_VectorThrust.label>
-  <SSR_AircraftModule_VectorThrust.description>Enables vertical takeoff and hovering. Hovering consumes energy.</SSR_AircraftModule_VectorThrust.description>
-  <SSR_AircraftModule_TacticalAvionics.label>crewed tactical avionics</SSR_AircraftModule_TacticalAvionics.label>
-  <SSR_AircraftModule_TacticalAvionics.description>Requires at least one able pilot on board. Seating capacity depends on the airframe.</SSR_AircraftModule_TacticalAvionics.description>
-  <SSR_AircraftModule_UnmannedAvionics.label>autonomous flight computer</SSR_AircraftModule_UnmannedAvionics.label>
-  <SSR_AircraftModule_UnmannedAvionics.description>Allows takeoff without a pilot on board.</SSR_AircraftModule_UnmannedAvionics.description>
-  <SSR_AircraftModule_NoseRadar.label>nose-mounted fire-control radar</SSR_AircraftModule_NoseRadar.label>
-  <SSR_AircraftModule_NoseRadar.description>A forward-mounted sensor for standard detection duties.</SSR_AircraftModule_NoseRadar.description>
-  <SSR_AircraftModule_DorsalRadar.label>dorsal early-warning radar</SSR_AircraftModule_DorsalRadar.label>
-  <SSR_AircraftModule_DorsalRadar.description>Extends detection range. The dorsal disc disappears if the radar is removed or destroyed.</SSR_AircraftModule_DorsalRadar.description>
-  <SSR_AircraftModule_LAU129.label>LAU-129 missile launcher (AIM-120D)</SSR_AircraftModule_LAU129.label>
-  <SSR_AircraftModule_LAU129.description>Engages aircraft and incoming missiles, not ground targets.</SSR_AircraftModule_LAU129.description>
-  <SSR_AircraftModule_TitaniumArmor.label>composite titanium armor</SSR_AircraftModule_TitaniumArmor.label>
-  <SSR_AircraftModule_TitaniumArmor.description>Reduces incoming damage while intact.</SSR_AircraftModule_TitaniumArmor.description>
-  <SSR_AircraftModule_BRU61.label>BRU-61 bomb rack (HE)</SSR_AircraftModule_BRU61.label>
-  <SSR_AircraftModule_BRU61.description>Releases bombs on a fixed-wing attack pass.</SSR_AircraftModule_BRU61.description>
-  <SSR_AircraftModule_OpticalStealthPod.label>optical stealth and electronic warfare pod</SSR_AircraftModule_OpticalStealthPod.label>
-  <SSR_AircraftModule_OpticalStealthPod.description>Makes the aircraft harder to lock on to. Advanced sensors may still detect it at close range.</SSR_AircraftModule_OpticalStealthPod.description>
-    <SSR_AircraftModule_ADU578.label>ADU-578 standoff missile rack</SSR_AircraftModule_ADU578.label>
-    <SSR_AircraftModule_ADU578.description>Delivers a strike to designated ground coordinates. Cannot engage aircraft.</SSR_AircraftModule_ADU578.description>
-  <SSR_AircraftModule_LAU7.label>LAU-7 missile launcher (AIM-9M)</SSR_AircraftModule_LAU7.label>
-  <SSR_AircraftModule_LAU7.description>Short-range infrared missiles track independently after launch.</SSR_AircraftModule_LAU7.description>
+  <SSR_FuelTank.label>aircraft fuel tank</SSR_FuelTank.label>
+  <SSR_FuelTank.description>Stores energy as chemfuel. Uses whole units of spare chemfuel carried in the hold.</SSR_FuelTank.description>
+  <SSR_WirelessBattery.label>wireless high-density battery</SSR_WirelessBattery.label>
+  <SSR_WirelessBattery.description>Receives power from a wireless transmitter while parked, in flight or hovering over a covered map.</SSR_WirelessBattery.description>
+  <SSR_FusionReactor.label>miniature fusion reactor</SSR_FusionReactor.label>
+  <SSR_FusionReactor.description>Recharges the aircraft without a ground transmitter.</SSR_FusionReactor.description>
+  <SSR_F110.label>twin F110-GE-129 afterburning turbofans</SSR_F110.label>
+  <SSR_F110.description>Fixed-wing propulsion. The aircraft maintains forward speed and circles after reaching its destination.</SSR_F110.description>
+  <SSR_F135.label>F135-PW-100 afterburning turbofan</SSR_F135.label>
+  <SSR_F135.description>A single engine for the conventional Lightning II. The nozzle contracts at military power and opens under afterburner.</SSR_F135.description>
+  <SSR_VectorThrust.label>vectored lift conversion</SSR_VectorThrust.label>
+  <SSR_VectorThrust.description>Enables vertical takeoff and hovering. Hovering consumes energy.</SSR_VectorThrust.description>
+  <SSR_TacticalAvionics.label>crewed tactical avionics</SSR_TacticalAvionics.label>
+  <SSR_TacticalAvionics.description>Requires at least one able pilot on board. Seating capacity depends on the airframe.</SSR_TacticalAvionics.description>
+  <SSR_UnmannedAvionics.label>autonomous flight computer</SSR_UnmannedAvionics.label>
+  <SSR_UnmannedAvionics.description>Allows takeoff without a pilot on board.</SSR_UnmannedAvionics.description>
+  <SSR_NoseRadar.label>nose-mounted AESA fire-control radar</SSR_NoseRadar.label>
+  <SSR_NoseRadar.description>Identifies aircraft types and provides simultaneous midcourse guidance for missiles engaging up to 6 different targets. Radar stealth reduces detection range.</SSR_NoseRadar.description>
+  <SSR_DorsalRadar.label>dorsal early-warning radar dish</SSR_DorsalRadar.label>
+  <SSR_DorsalRadar.description>Provides wide-area early warning and identifies aircraft types, but cannot direct the aircraft’s own weapons. When a friendly fighter points its nose toward the target sector, this radar can relay midcourse updates to the fighter’s active radar-guided missiles via data link. The dorsal dish disappears if removed or destroyed.</SSR_DorsalRadar.description>
+  <SSR_MeterWaveRadar.label>dorsal meter-wave anti-stealth radar</SSR_MeterWaveRadar.label>
+  <SSR_MeterWaveRadar.description>Detects stealth aircraft at long range and can trigger an intercept, but cannot identify exact aircraft types or provide independent fire control. When a friendly fighter points its nose toward the target sector, this radar can relay midcourse updates to the fighter’s active radar-guided missiles via data link.</SSR_MeterWaveRadar.description>
+  <SSR_LAU129.label>LAU-129 missile launcher (AIM-120D)</SSR_LAU129.label>
+  <SSR_LAU129.description>Engages aircraft and incoming missiles, not ground targets.</SSR_LAU129.description>
+  <SSR_LAU106.label>LAU-106 fuselage recessed missile launcher (AIM-120D)</SSR_LAU106.label>
+  <SSR_LAU106.description>Semi-recessed fuselage ejector launcher carrying AIM-120D missiles against aircraft and incoming missiles, not ground targets.</SSR_LAU106.description>
+  <SSR_LAU129_F15Outer.label>F-15EX outer wing LAU-129 dual launcher</SSR_LAU129_F15Outer.label>
+  <SSR_LAU129_F15Outer.description>Twin rails on the outer wing carry up to two AIM-120D medium-range air-to-air missiles.</SSR_LAU129_F15Outer.description>
+  <SSR_LAU129_F15Inner.label>F-15EX inner wing LAU-129 quad launcher</SSR_LAU129_F15Inner.label>
+  <SSR_LAU129_F15Inner.description>A heavy inner wing pylon with side rails and a lower dual adapter. Carries up to four AIM-120D medium-range air-to-air missiles.</SSR_LAU129_F15Inner.description>
+  <SSR_LAU7_F15Outer.label>F-15EX outer dual launcher (AIM-9M)</SSR_LAU7_F15Outer.label>
+  <SSR_LAU7_F15Outer.description>Dual-rail outer wing launcher for short-range infrared missiles that track independently after launch.</SSR_LAU7_F15Outer.description>
+  <SSR_LAU7_F15Inner.label>F-15EX inner dual launcher (AIM-9M)</SSR_LAU7_F15Inner.label>
+  <SSR_LAU7_F15Inner.description>Dual side-rail inner wing launcher for short-range infrared missiles that track independently after launch.</SSR_LAU7_F15Inner.description>
+  <SSR_TitaniumArmor.label>composite titanium armor</SSR_TitaniumArmor.label>
+  <SSR_TitaniumArmor.description>Reduces incoming damage while intact.</SSR_TitaniumArmor.description>
+  <SSR_BRU61.label>BRU-61 bomb rack (HE)</SSR_BRU61.label>
+  <SSR_BRU61.description>Releases bombs on a fixed-wing attack pass.</SSR_BRU61.description>
+  <SSR_StealthPod.label>stealth and electronic warfare pod</SSR_StealthPod.label>
+  <SSR_StealthPod.description>Reduces this aircraft’s radar and visual signatures. Jamming reduces enemy radar detection range against the entire formation. Before launch, ghost echoes can disrupt enemy missile locks.</SSR_StealthPod.description>
+  <SSR_ADU578.label>ADU-578 standoff missile rack</SSR_ADU578.label>
+  <SSR_ADU578.description>Delivers a strike to designated ground coordinates. Cannot engage aircraft.</SSR_ADU578.description>
+  <SSR_LAU7.label>LAU-7 missile launcher (AIM-9M)</SSR_LAU7.label>
+  <SSR_LAU7.description>Short-range infrared missiles track independently after launch.</SSR_LAU7.description>
+  <SSR_M61A2.label>M61A2 20 mm cannon</SSR_M61A2.label>
+  <SSR_M61A2.description>Internal cannon for the F-15EX. Used only in close-range air combat. Holds 50 packs of 10 rounds each (500 rounds total).</SSR_M61A2.description>
+  <SSR_GAU22A.label>GAU-22/A 25 mm cannon</SSR_GAU22A.label>
+  <SSR_GAU22A.description>Internal cannon for the F-35A. Used only in close-range air combat. Holds 30 packs of 6 rounds each (180 rounds total).</SSR_GAU22A.description>
 </LanguageData>

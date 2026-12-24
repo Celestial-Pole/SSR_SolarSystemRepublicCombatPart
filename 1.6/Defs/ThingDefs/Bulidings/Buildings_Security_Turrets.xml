@@ -30,6 +30,8 @@
 		<targetSpatialTargets>true</targetSpatialTargets>
 		<maxTargetHeight>240</maxTargetHeight>
 		<groundAimHeight>1</groundAimHeight>
+		<detectionRadius>65</detectionRadius>
+		<stealthDetection>1.2</stealthDetection>
 	</SSR.Combat.Offscreen.TurretTargetingDef>
 
 	<!--=============== 哨戒机枪 ===============-->
@@ -875,6 +877,13 @@
 				<modelRootPath>Transform_Y/Root</modelRootPath>
 				<barrelSpinTransformPath>Transform_Y/Root/Transform_X/Transform_Z/TurretTop/MainGun/立方体.011</barrelSpinTransformPath>
 			</li>
+			<li Class="SSR.Combat.Aviation.CompProperties_RegionalAirDefense">
+				<pointDefenseRangeTiles>2</pointDefenseRangeTiles>
+				<pointDefenseAmmoPerShot>20</pointDefenseAmmoPerShot>
+				<pointDefenseCooldownTicks>60</pointDefenseCooldownTicks>
+				<pointDefenseInterceptChance>0.45</pointDefenseInterceptChance>
+				<pointDefenseAircraftDamage>48</pointDefenseAircraftDamage>
+			</li>
 		</comps>
 		<modExtensions>
 			<li Class="SSR.Combat.Offscreen.TurretAimSettings">
@@ -952,7 +961,7 @@
 			<texPath>Things/Projectile/Electromagnetic_AR_rt</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
-		<thingClass>HJ_SSR.Weapons.PenetratingBullet</thingClass>
+		<thingClass>SSR.Combat.Offscreen.Projectile_TurretPenetrating</thingClass>
 		<projectile>
 			<damageDef>Bullet</damageDef>
 			<speed>500</speed>
@@ -1134,7 +1143,7 @@
 				<idleDelayTicks>180</idleDelayTicks>
 				<idleYaw>0</idleYaw>
 				<idlePitch>0</idlePitch>
-				<targeting>SSR_TurretTargeting_Ground</targeting>
+				<targeting>SSR_TurretTargeting_Autocannon</targeting>
 				<radarPaths>
 					<li>Root/Yaw/RadarPitch</li>
 				</radarPaths>
@@ -1369,6 +1378,16 @@
 				<barrelFirePhaseDegrees>0</barrelFirePhaseDegrees>
 				<barrelSpinUpTicks>18</barrelSpinUpTicks>
 				<barrelSpinDownTicks>30</barrelSpinDownTicks>
+			</li>
+			<li Class="SSR.Combat.Aviation.CompProperties_RegionalAirDefense">
+				<weapon>SSR_LAU129</weapon>
+				<ammo>SSR_Ammo_AIM120D</ammo>
+				<rangeFactor>0.45</rangeFactor>
+				<pointDefenseRangeTiles>2</pointDefenseRangeTiles>
+				<pointDefenseAmmoPerShot>20</pointDefenseAmmoPerShot>
+				<pointDefenseCooldownTicks>60</pointDefenseCooldownTicks>
+				<pointDefenseInterceptChance>0.45</pointDefenseInterceptChance>
+				<pointDefenseAircraftDamage>48</pointDefenseAircraftDamage>
 			</li>
 		</comps>
 		<modExtensions Inherit="False">
@@ -1695,7 +1714,7 @@
                 <idleDelayTicks>180</idleDelayTicks>
                 <idleYaw>0</idleYaw>
                 <idlePitch>0</idlePitch>
-                <targeting>SSR_TurretTargeting_Ground</targeting>
+                <targeting>SSR_TurretTargeting_Railgun</targeting>
 				<radarPaths>
 					<li>Root/Yaw/RadarPitch</li>
 				</radarPaths>
@@ -1920,7 +1939,7 @@
                 <idleDelayTicks>180</idleDelayTicks>
                 <idleYaw>0</idleYaw>
                 <idlePitch>0</idlePitch>
-                <targeting>SSR_TurretTargeting_IndirectGround</targeting>
+                <targeting>SSR_TurretTargeting_HeavyRailgun</targeting>
 				<radarPaths>
 					<li>Root/Yaw/RadarPitch</li>
 				</radarPaths>
@@ -2153,7 +2172,7 @@
                 <idleDelayTicks>180</idleDelayTicks>
                 <idleYaw>0</idleYaw>
                 <idlePitch>0</idlePitch>
-                <targeting>SSR_TurretTargeting_IndirectGround</targeting>
+                <targeting>SSR_TurretTargeting_HeavyRailgun</targeting>
 				<radarPaths>
 					<li>Transform_Y/Root/Yaw/RadarPitch</li>
 				</radarPaths>
@@ -2653,6 +2672,11 @@
 				</leveledPrefabPaths>
 				<modelRootPath>Root</modelRootPath>
 			</li>
+			<li Class="SSR.Combat.Aviation.CompProperties_RegionalAirDefense">
+				<weapon>SSR_LAU129</weapon>
+				<ammo>SSR_Ammo_AIM120D</ammo>
+				<rangeFactor>0.65</rangeFactor>
+			</li>
 		</comps>
 		<modExtensions Inherit="False">
 			<li Class="FS_SSR.UI.Ext_DesignationCategoryInner">
@@ -2671,7 +2695,7 @@
 				<idleDelayTicks>180</idleDelayTicks>
 				<idleYaw>0</idleYaw>
 				<idlePitch>0</idlePitch>
-				<targeting>SSR_TurretTargeting_CombinedAirDefense</targeting>
+				<targeting>SSR_TurretTargeting_BoxMissile</targeting>
 				<yawRotationSpeed>120</yawRotationSpeed>
 				<pitchRotationSpeed>45</pitchRotationSpeed>
 				<shootingOrigine>Root/Yaw/Pitch/FirePoint</shootingOrigine>
@@ -2873,6 +2897,11 @@
 		</placeWorkers>
 		<comps>
 			<li Class="CompProperties_Flickable" />
+			<li Class="SSR.Combat.Aviation.CompProperties_RegionalAirDefense">
+				<weapon>SSR_LAU129</weapon>
+				<ammo>SSR_Ammo_AIM120D</ammo>
+				<rangeFactor>1</rangeFactor>
+			</li>
 		</comps>
 		<modExtensions Inherit="False">
 			<li Class="FS_SSR.UI.Ext_DesignationCategoryInner">
@@ -2888,6 +2917,8 @@
 				<smokePath>Assets/SSR/Missiles/Game/MissileSmoke.prefab</smokePath>
 				<!--按舱盖编号的文字方向校正模型正面，建筑仍使用原版四向旋转。-->
 				<modelYawOffset>90</modelYawOffset>
+				<targeting>SSR_TurretTargeting_VerticalMissile</targeting>
+				<airSalvoCount>1</airSalvoCount>
 				<launchInterval>0.5</launchInterval>
 				<cooldownSeconds>6</cooldownSeconds>
 				<!--导向行程内加速至弹射速度，弹尾完全离井后按重力滑行；点火前不喷尾焰。-->

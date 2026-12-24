@@ -1,51 +1,51 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <SSR_Airframe_F15EX.label>F-15EX 鹰 II 战斗机</SSR_Airframe_F15EX.label>
-  <SSR_Airframe_F15EX.description>双座双发固定翼战斗机，不带保形油箱。翼下可挂载空空导弹与航弹，可从跑道或地下弹射口出击。</SSR_Airframe_F15EX.description>
-  <SSR_Airframe_F15EX.slots.0.label>主能源舱</SSR_Airframe_F15EX.slots.0.label>
-  <SSR_Airframe_F15EX.slots.1.label>主推进器</SSR_Airframe_F15EX.slots.1.label>
-  <SSR_Airframe_F15EX.slots.2.label>航电系统</SSR_Airframe_F15EX.slots.2.label>
-  <SSR_Airframe_F15EX.slots.3.label>机鼻火控雷达</SSR_Airframe_F15EX.slots.3.label>
-  <SSR_Airframe_F15EX.slots.4.label>机背预警雷达</SSR_Airframe_F15EX.slots.4.label>
-  <SSR_Airframe_F15EX.slots.5.label>翼下主挂架</SSR_Airframe_F15EX.slots.5.label>
-  <SSR_Airframe_F15EX.slots.6.label>机身防护</SSR_Airframe_F15EX.slots.6.label>
-  <SSR_Airframe_F15EX.slots.7.label>内侧重型挂架</SSR_Airframe_F15EX.slots.7.label>
-  <SSR_Airframe_F15EX.liveries.0.label>鹰 II · 双色幽灵灰（42FS）</SSR_Airframe_F15EX.liveries.0.label>
-  <SSR_Airframe_F15EX.liveries.1.label>鹰 II · 深铁灰战术涂装</SSR_Airframe_F15EX.liveries.1.label>
-  <SSR_Airframe_E15_AWACS.label>E-15 鹰眼背负雷达预警机</SSR_Airframe_E15_AWACS.label>
-  <SSR_Airframe_E15_AWACS.description>搭载机背预警雷达的固定翼飞机，可侦察大范围空域并识别隐身飞机。</SSR_Airframe_E15_AWACS.description>
-  <SSR_Airframe_E15_AWACS.slots.0.label>主能源舱</SSR_Airframe_E15_AWACS.slots.0.label>
-  <SSR_Airframe_E15_AWACS.slots.1.label>主推进器</SSR_Airframe_E15_AWACS.slots.1.label>
-  <SSR_Airframe_E15_AWACS.slots.2.label>航电系统</SSR_Airframe_E15_AWACS.slots.2.label>
-  <SSR_Airframe_E15_AWACS.slots.3.label>机鼻火控雷达</SSR_Airframe_E15_AWACS.slots.3.label>
-  <SSR_Airframe_E15_AWACS.slots.4.label>机背预警雷达</SSR_Airframe_E15_AWACS.slots.4.label>
-  <SSR_Airframe_E15_AWACS.slots.5.label>翼下自卫挂架</SSR_Airframe_E15_AWACS.slots.5.label>
-  <SSR_Airframe_E15_AWACS.slots.6.label>机身防护</SSR_Airframe_E15_AWACS.slots.6.label>
-  <SSR_Airframe_E15_AWACS.liveries.0.label>鹰 II · 深铁灰战术涂装</SSR_Airframe_E15_AWACS.liveries.0.label>
-  <SSR_Airframe_E15_AWACS.liveries.1.label>鹰 II · 双色幽灵灰（42FS）</SSR_Airframe_E15_AWACS.liveries.1.label>
-  <SSR_Airframe_F35A.label>F-35A 闪电 II 隐身多用途战机</SSR_Airframe_F35A.label>
-  <SSR_Airframe_F35A.description>常规起降的单座隐身战机。内置弹舱可携带空空导弹和高爆航弹，支持跑道起降和地下弹射。</SSR_Airframe_F35A.description>
-  <SSR_Airframe_F35A.slots.0.label>主能源舱</SSR_Airframe_F35A.slots.0.label>
-  <SSR_Airframe_F35A.slots.1.label>主推进器</SSR_Airframe_F35A.slots.1.label>
-  <SSR_Airframe_F35A.slots.2.label>航电系统</SSR_Airframe_F35A.slots.2.label>
-  <SSR_Airframe_F35A.slots.3.label>机鼻火控雷达</SSR_Airframe_F35A.slots.3.label>
-  <SSR_Airframe_F35A.slots.4.label>机背预警雷达</SSR_Airframe_F35A.slots.4.label>
-  <SSR_Airframe_F35A.slots.5.label>主内置弹舱</SSR_Airframe_F35A.slots.5.label>
-  <SSR_Airframe_F35A.slots.6.label>机身防护</SSR_Airframe_F35A.slots.6.label>
-  <SSR_Airframe_F35A.slots.7.label>重型内置弹舱</SSR_Airframe_F35A.slots.7.label>
-  <SSR_Airframe_F35A.liveries.0.label>闪电 II · 深蓝隐身灰</SSR_Airframe_F35A.liveries.0.label>
-  <SSR_Airframe_F35A.liveries.1.label>闪电 II · 浅灰空优涂装</SSR_Airframe_F35A.liveries.1.label>
-  <SSR_Airframe_F35B.label>F-35B 闪电 II 垂直起降战机</SSR_Airframe_F35B.label>
-  <SSR_Airframe_F35B.description>短距/垂直起降改型。升力风扇和三轴承喷管协同工作，可悬停、从升降井直接起降或更换无线电池组。</SSR_Airframe_F35B.description>
-  <SSR_Airframe_F35B.slots.0.label>主能源舱</SSR_Airframe_F35B.slots.0.label>
-  <SSR_Airframe_F35B.slots.1.label>主推进器</SSR_Airframe_F35B.slots.1.label>
-  <SSR_Airframe_F35B.slots.2.label>航电系统</SSR_Airframe_F35B.slots.2.label>
-  <SSR_Airframe_F35B.slots.3.label>机鼻火控雷达</SSR_Airframe_F35B.slots.3.label>
-  <SSR_Airframe_F35B.slots.4.label>机背预警雷达</SSR_Airframe_F35B.slots.4.label>
-  <SSR_Airframe_F35B.slots.5.label>主内置弹舱</SSR_Airframe_F35B.slots.5.label>
-  <SSR_Airframe_F35B.slots.6.label>机身防护</SSR_Airframe_F35B.slots.6.label>
-  <SSR_Airframe_F35B.liveries.0.label>闪电 II · 深蓝隐身灰</SSR_Airframe_F35B.liveries.0.label>
-  <SSR_Airframe_F35B.liveries.1.label>闪电 II · 浅灰空优涂装</SSR_Airframe_F35B.liveries.1.label>
+  <SSR_F15EX.label>F-15EX 鹰 II 战斗机</SSR_F15EX.label>
+  <SSR_F15EX.description>双座双发固定翼战斗机，不带保形油箱。翼下可挂载空空导弹与航弹，可从跑道或地下弹射口出击。</SSR_F15EX.description>
+  <SSR_F15EX.slots.0.label>主能源舱</SSR_F15EX.slots.0.label>
+  <SSR_F15EX.slots.1.label>主推进器</SSR_F15EX.slots.1.label>
+  <SSR_F15EX.slots.2.label>航电系统</SSR_F15EX.slots.2.label>
+  <SSR_F15EX.slots.3.label>机鼻火控雷达</SSR_F15EX.slots.3.label>
+  <SSR_F15EX.slots.4.label>翼下主挂架</SSR_F15EX.slots.4.label>
+  <SSR_F15EX.slots.5.label>机身防护</SSR_F15EX.slots.5.label>
+  <SSR_F15EX.slots.6.label>内侧重型挂架</SSR_F15EX.slots.6.label>
+  <SSR_F15EX.slots.7.label>机腹半埋挂点</SSR_F15EX.slots.7.label>
+  <SSR_F15EX.slots.8.label>内置航炮</SSR_F15EX.slots.8.label>
+  <SSR_F15EX.liveries.0.label>鹰 II · 双色幽灵灰（42FS）</SSR_F15EX.liveries.0.label>
+  <SSR_F15EX.liveries.1.label>鹰 II · 深铁灰战术涂装</SSR_F15EX.liveries.1.label>
+  <SSR_E15.label>E-15 鹰眼背负雷达预警机</SSR_E15.label>
+  <SSR_E15.description>搭载机背预警雷达的固定翼飞机，可侦察大范围空域并识别隐身飞机。</SSR_E15.description>
+  <SSR_E15.slots.0.label>主能源舱</SSR_E15.slots.0.label>
+  <SSR_E15.slots.1.label>主推进器</SSR_E15.slots.1.label>
+  <SSR_E15.slots.2.label>航电系统</SSR_E15.slots.2.label>
+  <SSR_E15.slots.3.label>机鼻火控雷达</SSR_E15.slots.3.label>
+  <SSR_E15.slots.4.label>机背预警雷达</SSR_E15.slots.4.label>
+  <SSR_E15.slots.5.label>翼下自卫挂架</SSR_E15.slots.5.label>
+  <SSR_E15.slots.6.label>机身防护</SSR_E15.slots.6.label>
+  <SSR_E15.liveries.0.label>鹰 II · 深铁灰战术涂装</SSR_E15.liveries.0.label>
+  <SSR_E15.liveries.1.label>鹰 II · 双色幽灵灰（42FS）</SSR_E15.liveries.1.label>
+  <SSR_F35A.label>F-35A 闪电 II 隐身多用途战机</SSR_F35A.label>
+  <SSR_F35A.description>常规起降的单座隐身战机。内置弹舱可携带空空导弹和高爆航弹，支持跑道起降和地下弹射。</SSR_F35A.description>
+  <SSR_F35A.slots.0.label>主能源舱</SSR_F35A.slots.0.label>
+  <SSR_F35A.slots.1.label>主推进器</SSR_F35A.slots.1.label>
+  <SSR_F35A.slots.2.label>航电系统</SSR_F35A.slots.2.label>
+  <SSR_F35A.slots.3.label>机鼻火控雷达</SSR_F35A.slots.3.label>
+  <SSR_F35A.slots.4.label>主内置弹舱</SSR_F35A.slots.4.label>
+  <SSR_F35A.slots.5.label>机身防护</SSR_F35A.slots.5.label>
+  <SSR_F35A.slots.6.label>重型内置弹舱</SSR_F35A.slots.6.label>
+  <SSR_F35A.slots.7.label>内置航炮</SSR_F35A.slots.7.label>
+  <SSR_F35A.liveries.0.label>闪电 II · 深蓝隐身灰</SSR_F35A.liveries.0.label>
+  <SSR_F35A.liveries.1.label>闪电 II · 浅灰空优涂装</SSR_F35A.liveries.1.label>
+  <SSR_F35B.label>F-35B 闪电 II 垂直起降战机</SSR_F35B.label>
+  <SSR_F35B.description>短距/垂直起降改型。升力风扇和三轴承喷管协同工作，可悬停、从升降井直接起降或更换无线电池组。</SSR_F35B.description>
+  <SSR_F35B.slots.0.label>主能源舱</SSR_F35B.slots.0.label>
+  <SSR_F35B.slots.1.label>主推进器</SSR_F35B.slots.1.label>
+  <SSR_F35B.slots.2.label>航电系统</SSR_F35B.slots.2.label>
+  <SSR_F35B.slots.3.label>机鼻火控雷达</SSR_F35B.slots.3.label>
+  <SSR_F35B.slots.4.label>主内置弹舱</SSR_F35B.slots.4.label>
+  <SSR_F35B.slots.5.label>机身防护</SSR_F35B.slots.5.label>
+  <SSR_F35B.liveries.0.label>闪电 II · 深蓝隐身灰</SSR_F35B.liveries.0.label>
+  <SSR_F35B.liveries.1.label>闪电 II · 浅灰空优涂装</SSR_F35B.liveries.1.label>
 
 </LanguageData>

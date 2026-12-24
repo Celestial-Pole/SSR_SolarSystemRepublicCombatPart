@@ -3,7 +3,7 @@
   <ShaderDef>
     <defName>SSRA_AirframeFinish</defName>
     <shaderProgram>
-      <vertexShaderFileName>SSRCombatModel.vert.glsl</vertexShaderFileName>
+      <vertexShaderFileName>SSRA_Model.vert.glsl</vertexShaderFileName>
       <fragmentShaderFileName>SSRA_AirframeFinish.frag.glsl</fragmentShaderFileName>
       <cullMode>None</cullMode>
       <depthTest>true</depthTest>
@@ -18,7 +18,7 @@
   <ShaderDef>
     <defName>SSRA_EagleGlass</defName>
     <shaderProgram>
-      <vertexShaderFileName>SSRCombatModel.vert.glsl</vertexShaderFileName>
+      <vertexShaderFileName>SSRA_Model.vert.glsl</vertexShaderFileName>
       <fragmentShaderFileName>SSRA_EagleGlass.frag.glsl</fragmentShaderFileName>
       <cullMode>None</cullMode>
       <depthTest>true</depthTest>
@@ -31,7 +31,7 @@
   <ShaderDef>
     <defName>SSRA_FlightDepth</defName>
     <shaderProgram>
-      <vertexShaderFileName>SSRCombatModel.vert.glsl</vertexShaderFileName>
+      <vertexShaderFileName>SSRA_Model.vert.glsl</vertexShaderFileName>
       <fragmentShaderFileName>SSRA_FlightDepth.frag.glsl</fragmentShaderFileName>
       <cullMode>None</cullMode>
       <depthTest>true</depthTest>
@@ -50,6 +50,49 @@
       <renderQueue>2892</renderQueue>
       <transparent>true</transparent>
       <blendMode>Alpha</blendMode>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderDef>
+    <defName>SSRA_Geometry</defName>
+    <shaderProgram>
+      <vertexShaderFileName>SSRA_Model.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>SSRCombatGeometry.frag.glsl</fragmentShaderFileName>
+      <cullMode>None</cullMode>
+      <depthTest>true</depthTest>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2885</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderDef>
+    <defName>SSRA_Surface</defName>
+    <shaderProgram>
+      <vertexShaderFileName>SSRA_Model.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>SSRCombatSurface.frag.glsl</fragmentShaderFileName>
+      <cullMode>None</cullMode>
+      <depthTest>true</depthTest>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2887</renderQueue>
+      <sceneGrab>
+        <name>SSRCombatGeometry</name>
+        <queue>2886</queue>
+      </sceneGrab>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderDef>
+    <defName>SSRA_Outline</defName>
+    <shaderProgram>
+      <vertexShaderFileName>SSRA_Outline.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>SSRA_Outline.frag.glsl</fragmentShaderFileName>
+      <cullMode>None</cullMode>
+      <depthTest>true</depthTest>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2888</renderQueue>
+      <transparent>true</transparent>
+      <blendMode>Alpha</blendMode>
+      <sceneGrab>
+        <name>SSRCombatGeometry</name>
+        <queue>2886</queue>
+      </sceneGrab>
     </shaderProgram>
   </ShaderDef>
 </Defs>

@@ -36,6 +36,7 @@
 		<label>近程防空目标策略</label>
 		<!--近防炮可索敌的真实离地高度上限，单位为格。-->
 		<maxTargetHeight>240</maxTargetHeight>
+		<detectionRadius>65</detectionRadius>
 		<targetOverheadProjectiles>true</targetOverheadProjectiles>
 		<targetSkyfallers>true</targetSkyfallers>
 		<targetSpatialTargets>true</targetSpatialTargets>
@@ -50,5 +51,67 @@
 		<requireAirLineOfSight>true</requireAirLineOfSight>
 		<useThreeDimensionalRange>true</useThreeDimensionalRange>
 		<airScanIntervalTicks>1</airScanIntervalTicks>
+	</SSR.Combat.Offscreen.TurretTargetingDef>
+	<SSR.Combat.Offscreen.TurretTargetingDef ParentName="SSR_TurretTargeting_Base">
+		<defName>SSR_TurretTargeting_Autocannon</defName>
+		<label>电磁机关炮对空目标策略</label>
+		<airRange>100</airRange>
+		<maxTargetHeight>180</maxTargetHeight>
+		<detectionRadius>50</detectionRadius>
+		<targetOverheadProjectiles>false</targetOverheadProjectiles>
+		<targetSkyfallers>false</targetSkyfallers>
+		<targetSpatialTargets>true</targetSpatialTargets>
+		<targetSpatialProjectiles>false</targetSpatialProjectiles>
+	</SSR.Combat.Offscreen.TurretTargetingDef>
+	<SSR.Combat.Offscreen.TurretTargetingDef ParentName="SSR_TurretTargeting_Base">
+		<defName>SSR_TurretTargeting_Railgun</defName>
+		<label>轻型电磁炮防空目标策略</label>
+		<airRange>140</airRange>
+		<maxTargetHeight>240</maxTargetHeight>
+		<detectionRadius>60</detectionRadius>
+		<stealthDetection>1</stealthDetection>
+		<targetOverheadProjectiles>true</targetOverheadProjectiles>
+		<targetSkyfallers>true</targetSkyfallers>
+		<targetSpatialTargets>true</targetSpatialTargets>
+		<targetSpatialProjectiles>true</targetSpatialProjectiles>
+	</SSR.Combat.Offscreen.TurretTargetingDef>
+	<SSR.Combat.Offscreen.TurretTargetingDef ParentName="SSR_TurretTargeting_Base">
+		<defName>SSR_TurretTargeting_HeavyRailgun</defName>
+		<label>重型电磁炮防空目标策略</label>
+		<requireGroundLineOfSight>false</requireGroundLineOfSight>
+		<airRange>180</airRange>
+		<maxTargetHeight>240</maxTargetHeight>
+		<detectionRadius>80</detectionRadius>
+		<stealthDetection>1</stealthDetection>
+		<targetOverheadProjectiles>false</targetOverheadProjectiles>
+		<targetSkyfallers>true</targetSkyfallers>
+		<targetSpatialTargets>true</targetSpatialTargets>
+		<targetSpatialProjectiles>false</targetSpatialProjectiles>
+	</SSR.Combat.Offscreen.TurretTargetingDef>
+	<SSR.Combat.Offscreen.TurretTargetingDef ParentName="SSR_TurretTargeting_Base">
+		<defName>SSR_TurretTargeting_BoxMissile</defName>
+		<label>箱式导弹防空目标策略</label>
+		<airRange>160</airRange>
+		<maxTargetHeight>240</maxTargetHeight>
+		<groundAimHeight>1</groundAimHeight>
+		<detectionRadius>80</detectionRadius>
+		<stealthDetection>1.2</stealthDetection>
+		<targetOverheadProjectiles>true</targetOverheadProjectiles>
+		<targetSkyfallers>true</targetSkyfallers>
+		<targetSpatialTargets>true</targetSpatialTargets>
+		<targetSpatialProjectiles>true</targetSpatialProjectiles>
+	</SSR.Combat.Offscreen.TurretTargetingDef>
+	<SSR.Combat.Offscreen.TurretTargetingDef ParentName="SSR_TurretTargeting_Base">
+		<defName>SSR_TurretTargeting_VerticalMissile</defName>
+		<label>垂发导弹防空目标策略</label>
+		<requireGroundLineOfSight>false</requireGroundLineOfSight>
+		<airRange>220</airRange>
+		<maxTargetHeight>240</maxTargetHeight>
+		<detectionRadius>120</detectionRadius>
+		<stealthDetection>1.5</stealthDetection>
+		<targetOverheadProjectiles>true</targetOverheadProjectiles>
+		<targetSkyfallers>true</targetSkyfallers>
+		<targetSpatialTargets>true</targetSpatialTargets>
+		<targetSpatialProjectiles>true</targetSpatialProjectiles>
 	</SSR.Combat.Offscreen.TurretTargetingDef>
 </Defs>

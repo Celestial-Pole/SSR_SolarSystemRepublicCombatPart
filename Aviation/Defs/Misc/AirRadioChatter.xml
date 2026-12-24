@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <SSR.Combat.Aviation.AirRadioChatterDef>
+    <defName>SSR_AirRadio_Default</defName>
+    <squelchSound>SSR_Sound_Aviation_Radio_Squelch</squelchSound>
+    <entries>
+      <!-- ==================== AWACS / GCI：干脆、专业、冷静 ==================== -->
+      <li>
+        <eventKind>Contact</eventKind>
+        <speaker>Awacs</speaker>
+        <lines>
+          <li>前方发现敌机，武器解禁，自由交战。</li>
+          <li>复数敌机突入空域，各机按编队接敌。</li>
+          <li>目标航迹已下发，准许超视距开火。</li>
+          <li>空情更新，敌机编队正面接近，注意占位。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Evading</eventKind>
+        <speaker>Awacs</speaker>
+        <lines>
+          <li>敌机已发射！相关编队立刻规避！</li>
+          <li>来弹告警，各机切侧向、抛干扰弹！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Kill</eventKind>
+        <speaker>Awacs</speaker>
+        <lines>
+          <li>回波消失，确认击落一架。</li>
+          <li>漂亮，目标已坠毁，盯紧剩下的。</li>
+          <li>确认击落，空情已刷新。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>FriendlyDown</eventKind>
+        <speaker>Awacs</speaker>
+        <lines>
+          <li>友机信号断了……各机立刻补位！</li>
+          <li>损失一架友机，稳住阵线。</li>
+          <li>友机被击落，别乱了阵脚，清光对面！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Victory</eventKind>
+        <speaker>Awacs</speaker>
+        <lines>
+          <li>天空干净了，干得漂亮，各机返航。</li>
+          <li>敌机全部清零，收队回家。</li>
+          <li>空域安全，检查油量准备返场。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 发射主动弹 (Fox 3) ==================== -->
+      <li>
+        <eventKind>LaunchFox3</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>Fox 3！放出去了……千万别脱锁啊！</li>
+          <li>主动弹发射！我、我现在还得一直对着他吗？</li>
+          <li>Fox 3！去咬住他啊，拜托了！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>LaunchFox3</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>Fox 3！主动弹离架，稳住雷达。</li>
+          <li>进射程了，Fox 3 发射！</li>
+          <li>Fox 3，导弹自己会睁眼的。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>LaunchFox3</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>Fox 3 送出，看对面怎么接招。</li>
+          <li>先送他一发 Fox 3 压压惊。</li>
+          <li>Fox 3，逼他们转防御。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>LaunchFox3</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>Fox 3。</li>
+          <li>Fox 3，倒计时。</li>
+          <li>离架了，躲不掉的。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 发射红外弹 (Fox 2) ==================== -->
+      <li>
+        <eventKind>LaunchFox2</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>导引头叫了！Fox 2！快追上去！</li>
+          <li>锁住了！Fox 2！别被热诱弹拐跑啊！</li>
+          <li>Fox 2 发射！咬死他尾巴！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>LaunchFox2</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>长鸣锁定，Fox 2！</li>
+          <li>Fox 2，响尾蛇离架！</li>
+          <li>抓到热源了，Fox 2！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>LaunchFox2</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>屁股露出来了，Fox 2，请笑纳。</li>
+          <li>响尾蛇叫得真好听，Fox 2 抬走！</li>
+          <li>热源干净，Fox 2！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>LaunchFox2</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>Fox 2，结束了。</li>
+          <li>Fox 2。</li>
+          <li>锁死了，走你。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 发射半主动弹 (Fox 1) ==================== -->
+      <li>
+        <eventKind>LaunchFox1</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>Fox 1！我不能转弯对吧？稳住稳住……</li>
+          <li>半主动弹放出去了，别先被对面打中啊！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>LaunchFox1</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>Fox 1，持续照射中！</li>
+          <li>雷达硬锁，Fox 1 发射！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>LaunchFox1</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>Fox 1，给我照死他。</li>
+          <li>硬锁打满，Fox 1 送出。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>LaunchFox1</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>Fox 1，照着呢。</li>
+          <li>Fox 1，别想甩掉。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 防区外巡航弹 ==================== -->
+      <li>
+        <eventKind>LaunchStandoff</eventKind>
+        <speaker>Pilot</speaker>
+        <lines>
+          <li>巡航弹离架，已经钻进低空了。</li>
+          <li>导弹放出，直奔目标坐标。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 主动弹开眼 (Pitbull) ==================== -->
+      <li>
+        <eventKind>Pitbull</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>Pitbull！它自己锁住了，我总算能拉杆了！</li>
+          <li>开眼了开眼了！快撤出去！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Pitbull</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>Pitbull！导弹自主追踪，转冷脱离。</li>
+          <li>Pitbull，我可以自由机动了。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Pitbull</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>Pitbull，剩下的它自己搞定。</li>
+          <li>开眼了，我先撤出照射角。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Pitbull</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>Pitbull，转冷。</li>
+          <li>开眼了。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 来弹告警与规避 ==================== -->
+      <li>
+        <eventKind>Evading</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>告警响疯了！导弹贴脸了，谁来拉我一把！</li>
+          <li>糟了糟了，干扰弹全撒出去！急转！</li>
+          <li>抓紧！导弹冲我过来了！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Evading</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>来弹！撒热诱、切 3-9 线！</li>
+          <li>被锁了，大过载规避！</li>
+          <li>导弹逼近，拉杆甩开！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Evading</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>就这角度也想留我？干扰弹，切侧向！</li>
+          <li>看见来弹了，压低高度把它拖死。</li>
+          <li>先甩掉这发，马上回头收拾你。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Evading</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>来弹。切向。</li>
+          <li>角度太差，打不中的。</li>
+          <li>白费一发。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 甩脱来弹 ==================== -->
+      <li>
+        <eventKind>Evaded</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>呼……擦着边过去了！我还活着！</li>
+          <li>甩掉了！刚才手心全是汗！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Evaded</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>导弹脱锁，拉回进攻航向！</li>
+          <li>甩干净了，继续咬上去。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Evaded</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>雕虫小技，现在轮到我反击了。</li>
+          <li>那发耗光能量了，回头干他！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Evaded</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>甩掉了。继续。</li>
+          <li>没打中，该我了。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 反导拦截成功 ==================== -->
+      <li>
+        <eventKind>Intercepted</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>哇！那枚来弹在半空炸了！好险！</li>
+          <li>拦下来了！吓死我了！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Intercepted</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>来弹拦截成功，航线清空。</li>
+          <li>半路打爆了，继续推进！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Intercepted</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>半路截胡，对面这发白打。</li>
+          <li>干脆利落，继续压上去。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Intercepted</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>来弹清除。</li>
+          <li>拦下了，继续。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 切入机炮格斗 ==================== -->
+      <li>
+        <eventKind>GunEngage</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>太近了太近了！机炮开火！打中他啊！</li>
+          <li>Guns！Guns！稳住准星！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>GunEngage</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>Guns, Guns, Guns！进机炮射程了！</li>
+          <li>套住提前量了！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>GunEngage</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>咬住六点了！</li>
+          <li>Guns, Guns！进了这个距离你别想跑。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>GunEngage</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>进窗口了。开火。</li>
+          <li>咬死了，机炮收尾。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 命中敌机 ==================== -->
+      <li>
+        <eventKind>HitEnemy</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>打中了！他开始冒烟了！</li>
+          <li>再补几发就能干掉他！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>HitEnemy</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>命中！敌机起火冒烟了！</li>
+          <li>别放他跑，补枪！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>HitEnemy</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>正中要害，他撑不了几秒。</li>
+          <li>再来一轮送他下去。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>HitEnemy</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>命中。</li>
+          <li>中了，压死他。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 击落敌机 (Splash) ==================== -->
+      <li>
+        <eventKind>Kill</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>真的击落了！太棒了！</li>
+          <li>Splash！我做到了！</li>
+          <li>手还在抖……但我干掉了一架！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Kill</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>Splash One！敌机凌空解体！</li>
+          <li>击落确认，找下一个目标！</li>
+          <li>打下来了，回编队！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Kill</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>Splash One，漂亮！还有谁想上来试试？</li>
+          <li>又少一个碍事的。</li>
+          <li>报销一个，这片天归我们了。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Kill</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>Splash One，下一个。</li>
+          <li>解决。</li>
+          <li>击落。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 己方受创 ==================== -->
+      <li>
+        <eventKind>Damaged</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>啊！中弹了！告警灯全红了，我还能飞吗？！</li>
+          <li>机身抖得好厉害！我挨打了！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Damaged</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>中弹了！机身受损，还能稳住！</li>
+          <li>挨了一下，飞控没坏，我继续打！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Damaged</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>啧，挨了一下，没伤着要害。</li>
+          <li>刮掉一层漆而已，接着打！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Damaged</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>擦伤，不影响。</li>
+          <li>挨了一发，继续。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 导弹耗尽 (Winchester) ==================== -->
+      <li>
+        <eventKind>Winchester</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>Winchester！导弹全打光了！？</li>
+          <li>挂架全空了！我连一发导弹都没了！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Winchester</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>Winchester！切换到机炮！</li>
+          <li>改用机炮接战！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Winchester</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>Winchester，导弹清仓，正好贴脸拿机炮切他！</li>
+          <li>导弹空了，剩下的用机炮收拾。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>Winchester</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>Winchester。机炮够了。</li>
+          <li>挂架空了，换机炮。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 低油返航 (Bingo Fuel) ==================== -->
+      <li>
+        <eventKind>BingoFuel</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>油表见底了！再不回去要迫降了！</li>
+          <li>没油了，请求立刻返航！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>BingoFuel</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>油量触底，准备撤出返航。</li>
+          <li>余油只够回家了，申请返场。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>BingoFuel</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>油量告急，得速战速决赶紧回家了。</li>
+          <li>油不多了，撤出战区。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>BingoFuel</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>油见底了，撤了。</li>
+          <li>没油了，收队。</li>
+        </lines>
+      </li>
+
+      <!-- ==================== 响应玩家指令 ==================== -->
+      <li>
+        <eventKind>OrderAttack</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>收、收到！马上转向去打他！</li>
+          <li>明白！全力咬住那架敌机！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>OrderAttack</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>收到，转向集火！</li>
+          <li>了解，正在切进攻击线！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>OrderAttack</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>收到，那家伙包在我身上。</li>
+          <li>了解，看我把他从天上拽下来。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>OrderAttack</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>收到，交给我。</li>
+          <li>明白，锁定了。</li>
+        </lines>
+      </li>
+
+      <li>
+        <eventKind>OrderEvade</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>明白！立刻拉杆躲开！</li>
+          <li>收到收到，马上规避！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>OrderEvade</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>收到，立刻规避！</li>
+          <li>了解，拉杆甩开！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>OrderEvade</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>收到，先拉个大过载晃开对面。</li>
+          <li>了解，先躲一波。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>OrderEvade</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>收到，规避。</li>
+          <li>明白。</li>
+        </lines>
+      </li>
+
+      <li>
+        <eventKind>OrderReturn</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Novice</tier>
+        <lines>
+          <li>太好了！收到，马上掉头回家！</li>
+          <li>明白，撤出战区返航！</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>OrderReturn</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Trained</tier>
+        <lines>
+          <li>收到，脱离战斗返航！</li>
+          <li>了解，编队返场。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>OrderReturn</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>Elite</tier>
+        <lines>
+          <li>收到，收工回家，剩下的下次再算。</li>
+          <li>了解，打道回府。</li>
+        </lines>
+      </li>
+      <li>
+        <eventKind>OrderReturn</eventKind>
+        <speaker>Pilot</speaker>
+        <tier>ACE</tier>
+        <lines>
+          <li>收到，返航。</li>
+          <li>了解，收队。</li>
+        </lines>
+      </li>
+
+    </entries>
+  </SSR.Combat.Aviation.AirRadioChatterDef>
+
+</Defs>

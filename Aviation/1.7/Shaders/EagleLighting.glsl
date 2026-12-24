@@ -1,15 +1,37 @@
-﻿//同一幅灰阶涂装分别保留漆面、机尾金属、烟熏玻璃的反射。法线不参与描线。
+//同一幅灰阶涂装分别保留漆面、机尾金属、烟熏玻璃的反射。法线不参与描线。
+vec3 CleanPaint(vec3 fine, vec3 coarse)
+{
+    const vec3 weights = vec3(.2126, .7152, .0722);
+    float detail = abs(dot(fine - coarse, weights));
+    float keep = .22 + .78 * smoothstep(.020, .081, detail);
+    vec3 paint = mix(coarse, fine, keep);
+
+    float value = dot(paint, weights);
+    float warmth = min(paint.r, paint.g) - paint.b;
+    float spread = max(paint.r, paint.g) - paint.b;
+    float dust = smoothstep(.005, .048, warmth) * (1. - smoothstep(.12, .26, spread));
+    vec3 neutral = vec3(value, value, value);
+    paint = mix(paint, neutral, .85 * dust);
+
+    float mid = smoothstep(.065, .375, value) * (1. - smoothstep(.55, .96, value));
+    vec3 lift = vec3(.140, .151, .165);
+    float blue = smoothstep(.018, .095, paint.b - paint.r);
+    float target = .516 - .065 * blue;
+    float quiet = 1. - smoothstep(.019, .079, detail);
+    float clean = (target - value) * .46 * quiet;
+    return paint + mid * (lift + clean);
+}
+
 vec3 ShadeArmor(vec3 paint, vec3 normal, vec3 light, vec3 up)
 {
-    float h = dot(normal, light) * .5 + .5;
-    h *= h;
-    float middle = smoothstep(.04, .42, h);
-    float sunlight = smoothstep(.54, .96, h);
-    vec3 ramp = mix(vec3(.55, .60, .68), vec3(1., 1., 1.), middle);
-    ramp += sunlight * vec3(.125, .107, .084);
-    float sky = .5 + .5 * dot(normal, up);
-    vec3 ambient = mix(vec3(.49, .57, .69), vec3(1.04, 1.02, .99), sky);
-    return paint * mix(ramp, ambient, .26);
+    float key = dot(normal, light);
+    float day = smoothstep(.30, .35, key);
+    float sky = clamp(.5 + .5 * dot(normal, up), 0., 1.);
+    vec3 cool = vec3(.497, .561, .664) + .076 * sky;
+    vec3 warm = vec3(1.042, 1.035, 1.022);
+    vec3 ramp = mix(cool, warm, day);
+    float crest = smoothstep(.814, .858, key);
+    return paint * (ramp + crest * vec3(.111, .103, .096));
 }
 
 float GetAxialLight(vec3 normal, vec3 light, vec3 axis)
@@ -23,26 +45,34 @@ float GetAxialLight(vec3 normal, vec3 light, vec3 axis)
 vec3 ShadeCanopy(vec3 normal, vec3 view, vec3 light, vec3 axis)
 {
     float cosine = clamp(dot(normal, view), 0., 1.);
-    float grazing = 1. - cosine;
-    float fresnel = grazing * grazing * grazing;
     vec3 halfVector = normalize(light * .74 + view);
     float axial = GetAxialLight(normal, halfVector, axis);
-    float strip = smoothstep(.943, .984, axial) * .33 + smoothstep(.992, .9998, axial) * .67;
-    float facing = smoothstep(.22, .75, cosine);
-    vec3 smoked = vec3(.064, .087, .122);
-    smoked += vec3(.087, .108, .123) * smoothstep(.43, .98, axial);
-    return smoked + vec3(.205, .295, .358) * fresnel + vec3(.30, .35, .42) * strip * facing;
+    float sky = smoothstep(.66, .72, axial);
+    float edge = 1. - smoothstep(.14, .32, cosine);
+    float strip = .27 * smoothstep(.951, .962, axial) + .73 * smoothstep(.989, .995, axial);
+    float facing = smoothstep(.1, .36, cosine);
+    vec3 smoked = mix(vec3(.05, .08, .125), vec3(.139, .225, .309), sky);
+    return smoked + edge * vec3(.16, .22, .26) + strip * facing * vec3(.59, .655, .691);
 }
 
 vec3 ShadeTitanium(vec3 base, vec3 normal, vec3 view, vec3 light, vec3 axis)
 {
     vec3 halfVector = normalize(light * .65 + view);
     float axial = GetAxialLight(normal, halfVector, axis);
-    float gloss = pow(axial, 4.) * (1. - .65 * abs(dot(normal, axis)));
-    float sheen = .58 * smoothstep(.10, .70, gloss) + .42 * smoothstep(.76, .99, gloss);
-    float edge = smoothstep(.55, .83, 1. - clamp(dot(normal, view), 0., 1.));
-    vec3 steel = base * vec3(.85, .89, .95) + vec3(.065, .087, .105) * edge;
-    return steel + (base * .28 + vec3(.105, .124, .147)) * sheen;
+    float band = .42 * smoothstep(.77, .81, axial) + .58 * smoothstep(.967, .984, axial);
+    float sheen = band * (1. - .78 * abs(dot(normal, axis)));
+    float edge = 1. - smoothstep(.12, .24, dot(normal, view));
+    vec3 steel = base * vec3(.76, .79, .85) + vec3(.059, .076, .09) * edge;
+    return steel + (base * .19 + vec3(.106, .133, .16)) * sheen;
+}
+
+float GetBreakInk(float gap, float pixel)
+{
+    float close = 1. - smoothstep(.017, .053, pixel);
+    float deep = smoothstep(.064, .135, gap);
+    float fold = smoothstep(.011, .036, gap);
+    float fade = 1. - smoothstep(.052, .12, pixel);
+    return max(.90 * deep, .71 * close * fold) * fade;
 }
 
 vec3 ShadeEagle(vec3 pigment, float coating, vec3 normal, vec3 view, vec3 light, vec3 up, vec3 axis)

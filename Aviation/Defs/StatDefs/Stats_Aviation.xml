@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <StatCategoryDef>
+    <defName>SSR_Aviation</defName>
+    <label>航空性能</label>
+    <displayOrder>120</displayOrder>
+  </StatCategoryDef>
+
+  <StatDef>
+    <defName>SSR_MaxPayloadMass</defName>
+    <label>最大有效载荷</label>
+    <description>飞机可携带的乘员、货物与弹药总质量上限。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxOne</toStringStyle>
+    <formatString>{0} kg</formatString>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>5100</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_CargoCapacity</defName>
+    <label>货舱容量</label>
+    <description>机舱可装载的货物与备用补给质量上限。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxOne</toStringStyle>
+    <formatString>{0} kg</formatString>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>5090</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_EnergyPerWorldTile</defName>
+    <label>世界单格能耗</label>
+    <description>空载巡航跨越一格世界地图的基础储能消耗。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>0.6</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxTwo</toStringStyle>
+    <formatString>{0} W·d</formatString>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>5080</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_EnergyPerMapTick</defName>
+    <label>图内每刻能耗</label>
+    <description>在局部地图内飞行或悬停时每游戏刻的基础储能消耗。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>0.00075</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxThree</toStringStyle>
+    <formatString>{0} W·d</formatString>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>5070</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_FullPayloadEnergyFactor</defName>
+    <label>满载能耗倍率</label>
+    <description>达到最大有效载荷时的飞行能耗相对空载的倍率。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>1.5</defaultBaseValue>
+    <minValue>1</minValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>5060</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_EnergyConsumptionFactor</defName>
+    <label>推进能耗系数</label>
+    <description>推进与附加模块对整机世界和图内能耗的综合倍率。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>1</defaultBaseValue>
+    <minValue>0.05</minValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>5055</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_RefitRefundRate</defName>
+    <label>改装拆解返还率</label>
+    <description>在航空装配天车拆换完好模块时可回收的材料比例。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>0.75</defaultBaseValue>
+    <minValue>0</minValue>
+    <maxValue>1</maxValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>5050</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_MaxStructuralG</defName>
+    <label>最大结构过载</label>
+    <description>机体结构允许承受的最大法向过载。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>9</defaultBaseValue>
+    <minValue>1</minValue>
+    <toStringStyle>FloatMaxTwo</toStringStyle>
+    <formatString>{0} G</formatString>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4995</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_MaxMach</defName>
+    <label>最大马赫数</label>
+    <description>机体气动与进气结构允许达到的最大飞行马赫数。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxTwo</toStringStyle>
+    <formatString>Mach {0}</formatString>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4992</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_MaxRollRate</defName>
+    <label>最大滚转率</label>
+    <description>飞机绕纵轴滚转建立坡度的最大角速度。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>155</defaultBaseValue>
+    <minValue>10</minValue>
+    <toStringStyle>FloatMaxOne</toStringStyle>
+    <formatString>{0}°/s</formatString>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4985</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_MinTurnRadius</defName>
+    <label>最小转弯半径</label>
+    <description>图内低空机动与航线规划的基础最小转弯半径。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>18</defaultBaseValue>
+    <minValue>1</minValue>
+    <toStringStyle>FloatMaxOne</toStringStyle>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4980</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_Maneuverability</defName>
+    <label>飞控机动系数</label>
+    <description>推进与飞控模块对空战可用过载与滚转响应的倍率。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>1</defaultBaseValue>
+    <minValue>0.1</minValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4975</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_AircraftArmor</defName>
+    <label>机身装甲阈值</label>
+    <description>按受击护甲穿透折算后可直接抵消的固定伤害值。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxTwo</toStringStyle>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4880</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_RadarStealth</defName>
+    <label>雷达隐身</label>
+    <description>降低敌方雷达与主动雷达导引头对本机的有效探测和锁定距离。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxTwo</toStringStyle>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4870</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_OpticalStealth</defName>
+    <label>光学与红外隐身</label>
+    <description>降低敌方光电传感器与红外导引头对本机的有效截获距离。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxTwo</toStringStyle>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4865</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>SSR_ElectronicJamming</defName>
+    <label>电子干扰强度</label>
+    <description>压制敌方雷达对本编队的有效探测距离，并在敌方发射前干扰锁定。</description>
+    <category>SSR_Aviation</category>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxTwo</toStringStyle>
+    <alwaysHide>true</alwaysHide>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4860</displayPriorityInCategory>
+  </StatDef>
+
+</Defs>

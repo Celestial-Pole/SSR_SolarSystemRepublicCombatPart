@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_MaxPayloadMass.label>最大有效载荷</SSR_MaxPayloadMass.label>
+  <SSR_MaxPayloadMass.description>飞机可携带的乘员、货物与弹药总质量上限。</SSR_MaxPayloadMass.description>
+  <SSR_CargoCapacity.label>货舱容量</SSR_CargoCapacity.label>
+  <SSR_CargoCapacity.description>机舱可装载的货物与备用补给质量上限。</SSR_CargoCapacity.description>
+  <SSR_EnergyPerWorldTile.label>世界单格能耗</SSR_EnergyPerWorldTile.label>
+  <SSR_EnergyPerWorldTile.description>空载巡航跨越一格世界地图的基础储能消耗。</SSR_EnergyPerWorldTile.description>
+  <SSR_EnergyPerMapTick.label>图内每刻能耗</SSR_EnergyPerMapTick.label>
+  <SSR_EnergyPerMapTick.description>在局部地图内飞行或悬停时每游戏刻的基础储能消耗。</SSR_EnergyPerMapTick.description>
+  <SSR_FullPayloadEnergyFactor.label>满载能耗倍率</SSR_FullPayloadEnergyFactor.label>
+  <SSR_FullPayloadEnergyFactor.description>达到最大有效载荷时的飞行能耗相对空载的倍率。</SSR_FullPayloadEnergyFactor.description>
+  <SSR_EnergyConsumptionFactor.label>推进能耗系数</SSR_EnergyConsumptionFactor.label>
+  <SSR_EnergyConsumptionFactor.description>推进与附加模块对整机世界和图内能耗的综合倍率。</SSR_EnergyConsumptionFactor.description>
+  <SSR_RefitRefundRate.label>改装拆解返还率</SSR_RefitRefundRate.label>
+  <SSR_RefitRefundRate.description>在航空装配天车拆换完好模块时可回收的材料比例。</SSR_RefitRefundRate.description>
+  <SSR_MaxStructuralG.label>最大结构过载</SSR_MaxStructuralG.label>
+  <SSR_MaxStructuralG.description>机体结构允许承受的最大法向过载。</SSR_MaxStructuralG.description>
+  <SSR_MaxMach.label>最大马赫数</SSR_MaxMach.label>
+  <SSR_MaxMach.description>机体气动与进气结构允许达到的最大飞行马赫数。</SSR_MaxMach.description>
+  <SSR_MaxRollRate.label>最大滚转率</SSR_MaxRollRate.label>
+  <SSR_MaxRollRate.description>飞机绕纵轴滚转建立坡度的最大角速度。</SSR_MaxRollRate.description>
+  <SSR_MinTurnRadius.label>最小转弯半径</SSR_MinTurnRadius.label>
+  <SSR_MinTurnRadius.description>图内低空机动与航线规划的基础最小转弯半径。</SSR_MinTurnRadius.description>
+  <SSR_Maneuverability.label>飞控机动系数</SSR_Maneuverability.label>
+  <SSR_Maneuverability.description>推进与飞控模块对空战可用过载与滚转响应的倍率。</SSR_Maneuverability.description>
+  <SSR_AircraftArmor.label>机身装甲阈值</SSR_AircraftArmor.label>
+  <SSR_AircraftArmor.description>按受击护甲穿透折算后可直接抵消的固定伤害值。</SSR_AircraftArmor.description>
+  <SSR_RadarStealth.label>雷达隐身</SSR_RadarStealth.label>
+  <SSR_RadarStealth.description>降低敌方雷达与主动雷达导引头对本机的有效探测和锁定距离。</SSR_RadarStealth.description>
+  <SSR_OpticalStealth.label>光学与红外隐身</SSR_OpticalStealth.label>
+  <SSR_OpticalStealth.description>降低敌方光电传感器与红外导引头对本机的有效截获距离。</SSR_OpticalStealth.description>
+  <SSR_ElectronicJamming.label>电子干扰强度</SSR_ElectronicJamming.label>
+  <SSR_ElectronicJamming.description>压制敌方雷达对本编队的有效探测距离，并在敌方发射前干扰锁定。</SSR_ElectronicJamming.description>
+</LanguageData>

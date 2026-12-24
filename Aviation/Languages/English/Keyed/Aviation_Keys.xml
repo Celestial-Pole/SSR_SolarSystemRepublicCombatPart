@@ -51,7 +51,7 @@
     <SSRA_RunwayName>Runway {0}</SSRA_RunwayName>
     <SSRA_Available>Available</SSRA_Available>
     <SSRA_DisabledOrDamaged>Disabled or damaged</SSRA_DisabledOrDamaged>
-    <SSRA_RunwayStats>{0}: {1} × {2} cells (clear width {5})\nArresting gear: {3}    In queue: {4}</SSRA_RunwayStats>
+    <SSRA_RunwayStats>{0}: {1} × {2} cells\nArresting gear: {3}    In queue: {4}</SSRA_RunwayStats>
     <SSRA_RunwayLength>Runway length</SSRA_RunwayLength>
     <SSRA_RunwayWidth>Runway width</SSRA_RunwayWidth>
     <SSRA_UseArrestor>Enable arresting gear</SSRA_UseArrestor>
@@ -89,7 +89,7 @@
     <SSRA_HostileDenial>Enemy air superiority</SSRA_HostileDenial>
     <SSRA_Contested>Contested airspace</SSRA_Contested>
     <SSRA_OpenAirspace>Unclaimed airspace</SSRA_OpenAirspace>
-    <SSRA_Territory>{0} airspace    Claim: {1} / Radar: {2} tiles</SSRA_Territory>
+    <SSRA_Territory>{0} airspace  Claimed {1} / Radar {2} km</SSRA_Territory>
     <SSRA_Contacts>Enemy aircraft detected: {0}.</SSRA_Contacts>
     <SSRA_CannotEngage>Cannot lock on, or no loaded weapon can engage this target at the current altitude.</SSRA_CannotEngage>
     <SSRA_DropBlocked>Not enough space below. Undelivered cargo remains on board.</SSRA_DropBlocked>
@@ -147,7 +147,7 @@
     <SSRA_Payload>Payload: {0} / {1} kg</SSRA_Payload>
     <SSRA_Livery>Livery: {0}</SSRA_Livery>
     <SSRA_UnlimitedRange>Unlimited range</SSRA_UnlimitedRange>
-    <SSRA_TileCount>{0} world tiles</SSRA_TileCount>
+    <SSRA_TileCount>{0} km</SSRA_TileCount>
     <SSRA_TaxiForTakeoff>Taxi and take off</SSRA_TaxiForTakeoff>
     <SSRA_QueueTakeoff>Queue for takeoff via assigned route</SSRA_QueueTakeoff>
     <SSRA_VerticalDeparture>Take off vertically and fly to point</SSRA_VerticalDeparture>
@@ -183,8 +183,8 @@
     <SSRA_SquadronName>{0} squadron {1}</SSRA_SquadronName>
     <SSRA_EnemySighted>Enemy aircraft detected</SSRA_EnemySighted>
     <SSRA_NoContacts>No enemy aircraft detected</SSRA_NoContacts>
-    <SSRA_SquadronStats>{0}\n{1}: {2} aircraft    {3}    Speed: {4} tiles/day\n{5}    {6}\n</SSRA_SquadronStats>
-    <SSRA_SquadronRadii>Airborne radar: {0}    Weapon reach: {1} tiles</SSRA_SquadronRadii>
+    <SSRA_SquadronStats>{0}\n{1}: {2} aircraft  {3}  Speed {4} km/h\n{5}  {6}\n</SSRA_SquadronStats>
+    <SSRA_SquadronRadii>Airborne radar {0} km  Air range {1} km</SSRA_SquadronRadii>
     <SSRA_AirCommand>Air combat command</SSRA_AirCommand>
     <SSRA_TrackingView>Chase view</SSRA_TrackingView>
     <SSRA_SetCourse>Set course</SSRA_SetCourse>
@@ -264,9 +264,9 @@
     <SSRA_MissileEvaded>Lock lost: target evaded</SSRA_MissileEvaded>
     <SSRA_MissileContactLost>Lock lost: contact lost</SSRA_MissileContactLost>
     <SSRA_MissileOvershot>Missile overshot target</SSRA_MissileOvershot>
-    <SSRA_MissileHud>Missile cam    {0}  →  {1}     {2} tiles/s    {3} ticks left</SSRA_MissileHud>
+    <SSRA_MissileHud>Tracking missile    {0}  ->  {1}     Speed {2} km/h    {3} s left</SSRA_MissileHud>
     <SSRA_Heading>{0}  #{1}   {2}  Heading {3}°</SSRA_Heading>
-    <SSRA_Attitude>Pitch {0}°  Bank {1}°  {2} tiles/day</SSRA_Attitude>
+    <SSRA_Attitude>Pitch {0}°  Bank {1}°  {2} km/h</SSRA_Attitude>
     <SSRA_CombatStats>Hull {0}/{1}    Missiles {2}    Bombs {3}</SSRA_CombatStats>
     <SSRA_CombatEnergy>Energy {0}</SSRA_CombatEnergy>
     <SSRA_ExitTracking>World map</SSRA_ExitTracking>
@@ -285,7 +285,7 @@
     <SSRA_SameSquadron>Select aircraft from the same squadron to split off.</SSRA_SameSquadron>
     <SSRA_AssemblyWork>Assembly work: {0}</SSRA_AssemblyWork>
     <SSRA_RangePreview>Maximum range (empty): {0}\nRange (fully loaded): {1}\n</SSRA_RangePreview>
-    <SSRA_SpeedPreview>Cruise speed: {0} tiles/day\nMap speed: {1} cells/s\n</SSRA_SpeedPreview>
+    <SSRA_SpeedPreview>Cruise speed: {0} km/h\nLocal speed: {1} cells/s\n</SSRA_SpeedPreview>
     <SSRA_PayloadPreview>Maximum payload: {0} kg\nPilots required: {1}</SSRA_PayloadPreview>
     <SSRA_DefaultLivery>Default livery</SSRA_DefaultLivery>
     <SSRA_ChooseChanges>Choose a module or livery to change.</SSRA_ChooseChanges>
@@ -375,23 +375,23 @@
     <SSRA_LazyEight>Lazy eight crossover</SSRA_LazyEight>
     <SSRA_Chandelle>Low pass and chandelle</SSRA_Chandelle>
     <SSRA_BreakTurn>Break turn and rejoin</SSRA_BreakTurn>
-    <SSRA_RunwayDepartureHelp>With one usable runway, queue, taxi and take off on patrol. With several, choose a runway and destination.</SSRA_RunwayDepartureHelp>
+    <SSRA_RunwayDepartureHelp>With one usable runway, queue, taxi and take off directly to the world map on patrol. With several, choose a runway first.</SSRA_RunwayDepartureHelp>
     <SSRA_OverheadBlocked>A roof or gantry blocks vertical flight. Taxi to an open stand first.</SSRA_OverheadBlocked>
     <SSRA_RepositionHelp>Choose an open stand or the center of a gantry or lift. The aircraft taxis around obstacles and parks facing the stand’s direction.</SSRA_RepositionHelp>
     <SSRA_TaxiStandoff>No room to pass. Clear the taxiway or choose another stand. The aircraft will retry.</SSRA_TaxiStandoff>
     <SSRA_ClimbBlocked>A roof or building blocks the initial climb.</SSRA_ClimbBlocked>
     <SSRA_RunwayOrderExpired>Runway request cancelled after a prolonged obstruction. Check the route, power and runway before trying again.</SSRA_RunwayOrderExpired>
     <SSRA_TaxiBlocked>Taxi route blocked. The aircraft is holding. Clear room for a turn or choose another stand.</SSRA_TaxiBlocked>
-    <SSRA_NoOpenField>The test airfield requires a map at least 34 × 72 cells in size.</SSRA_NoOpenField>
+    <SSRA_NoOpenField>The test airfield requires a map at least 35 × 72 cells in size.</SSRA_NoOpenField>
     <SSRA_FieldReady>Flight line ready. All four aircraft can fly unmanned. Taxi to the runway or take off vertically in the F-35B on the lift.</SSRA_FieldReady>
     <SSRA_FlapPosition>Flaps: {0}</SSRA_FlapPosition>
     <SSRA_FlapsUp>Up</SSRA_FlapsUp>
     <SSRA_FlapsTakeoff>Takeoff</SSRA_FlapsTakeoff>
     <SSRA_FlapsLanding>Landing</SSRA_FlapsLanding>
-    <SSRA_InboundWarning>INBOUND  ×{0}    {1} tiles</SSRA_InboundWarning>
-    <SSRA_LockRange>LOCK  #{0}    {1} tiles</SSRA_LockRange>
-    <SSRA_InboundRange>OWN  #{0}    {1} tiles</SSRA_InboundRange>
-    <SSRA_CameraControls>Drag to orbit, scroll to zoom, or middle-click to reset the chase camera. Amber marks a hostile, cyan a friendly. Red points to an incoming missile.</SSRA_CameraControls>
+    <SSRA_InboundWarning>Inbound x{0}    {1} km</SSRA_InboundWarning>
+    <SSRA_LockRange>Locked  #{0}    {1} km</SSRA_LockRange>
+    <SSRA_InboundRange>Aircraft  #{0}    {1} km</SSRA_InboundRange>
+    <SSRA_CameraControls>Drag to orbit, scroll to zoom, or middle-click to reset the chase camera.\nAmber hollow diamonds mark enemy aircraft detected by radar, with corner lock brackets around the locked target. Cyan hollow circles mark friendly aircraft. Red diamonds with a center dot and MSL mark hostile missiles, and cyan diamonds with MSL mark friendly missiles. Edge arrows point to off-screen threats.\nThe tactical minimap stays in the lower right with a live combat feed above it. Scroll over it to zoom, or click to switch focus or open the full map.</SSRA_CameraControls>
     <SSRA_FollowAircraft>Back to #{0}</SSRA_FollowAircraft>
     <SSRA_IncomingShot>IN  {0} → {1}</SSRA_IncomingShot>
     <SSRA_TransportDenied>Enemy air control prevents transport support.</SSRA_TransportDenied>
@@ -441,8 +441,8 @@
     <SSRA_Diverting>The home airfield is unavailable. {0} is diverting to tile {1}.</SSRA_Diverting>
     <SSRA_StatNone>—</SSRA_StatNone>
     <SSRA_SecondsCount>{0} s</SSRA_SecondsCount>
-    <SSRA_StatCruiseSpeed>World cruise speed</SSRA_StatCruiseSpeed>
-    <SSRA_StatCruiseSpeedValue>{0} tiles/day</SSRA_StatCruiseSpeedValue>
+    <SSRA_StatCruiseSpeed>Cruise speed</SSRA_StatCruiseSpeed>
+    <SSRA_StatCruiseSpeedValue>{0} km/h</SSRA_StatCruiseSpeedValue>
     <SSRA_StatCruiseSpeedDesc>Travel speed while cruising across the world map.</SSRA_StatCruiseSpeedDesc>
     <SSRA_StatMapSpeed>Map max speed</SSRA_StatMapSpeed>
     <SSRA_StatMapSpeedValue>{0} cells/s</SSRA_StatMapSpeedValue>
@@ -457,7 +457,7 @@
     <SSRA_StatTakeoffRunwayDesc>Minimum runway length needed for a rolling takeoff, including airframe length. Optional when VTOL hover is available.</SSRA_StatTakeoffRunwayDesc>
     <SSRA_StatLandingRunway>Landing runway</SSRA_StatLandingRunway>
     <SSRA_StatLandingRunwayValue>{0} cells (arrested {1})</SSRA_StatLandingRunwayValue>
-    <SSRA_StatLandingRunwayDesc>Minimum runway length for a normal rolling landing; parentheses show the length with an active intact arrestor cable.</SSRA_StatLandingRunwayDesc>
+    <SSRA_StatLandingRunwayDesc>Minimum runway length for a normal landing roll. The value in brackets assumes intact, enabled arresting gear at the runway start. The actual requirement depends on its position.</SSRA_StatLandingRunwayDesc>
     <SSRA_StatLaunchModes>Launch modes</SSRA_StatLaunchModes>
     <SSRA_StatLaunchModesDesc>Takeoff and landing facilities supported by the current configuration.</SSRA_StatLaunchModesDesc>
     <SSRA_CapRunway>Runway</SSRA_CapRunway>
@@ -475,10 +475,10 @@
     <SSRA_GuidanceAngleValue>±{0}°</SSRA_GuidanceAngleValue>
     <SSRA_StatGuidanceAngleDesc>Maximum angle to either side of the nose at which this aircraft can guide a radar missile. Allies share contacts but cannot guide the missile for it.</SSRA_StatGuidanceAngleDesc>
     <SSRA_StatMissileGuidance>{0} · Guidance</SSRA_StatMissileGuidance>
-    <SSRA_ActiveMissileValue>Active radar · {0} tiles · loss ×{1}</SSRA_ActiveMissileValue>
+    <SSRA_ActiveMissileValue>Active radar · {0} km active · loss x{1}</SSRA_ActiveMissileValue>
     <SSRA_SemiActiveMissileValue>Semi-active radar · loss ×{0}</SSRA_SemiActiveMissileValue>
     <SSRA_InfraredMissileValue>Infrared · loss ×{0}</SSRA_InfraredMissileValue>
-    <SSRA_StatMissileGuidanceDesc>Active radar missiles track independently inside the indicated range in world tiles. Semi-active missiles need aircraft guidance throughout. Infrared missiles track independently from launch. A lower multiplier reduces the risk of losing lock when the target evades.</SSRA_StatMissileGuidanceDesc>
+    <SSRA_StatMissileGuidanceDesc>Active radar missiles track independently inside the indicated range in km. Semi-active missiles need aircraft guidance throughout. Infrared missiles track independently from launch. A lower multiplier reduces the risk of losing lock when the target evades.</SSRA_StatMissileGuidanceDesc>
     <SSRA_StatStealth>Stealth rating</SSRA_StatStealth>
     <SSRA_StatStealthValue>Optical {0} / Radar {1}</SSRA_StatStealthValue>
     <SSRA_StatStealthDesc>Optical and radar stealth raise the detection threshold and shorten detection range on the world map. Radar stealth alone cannot prevent visual tracking on a local map.</SSRA_StatStealthDesc>
@@ -487,7 +487,7 @@
     <SSRA_RunwaySummary>T/O {0} / Ldg {1} (arrested {2})</SSRA_RunwaySummary>
     <SSRA_FlightPreview>\nTurn radius: {0} (360° {1})\nMax altitude: {2} · World radar: {3}</SSRA_FlightPreview>
     <SSRA_LaunchModesPreview>\nLaunch modes: {0}</SSRA_LaunchModesPreview>
-    <SSRA_HangarFlight>Speed {0} tiles/day · {1} cells/s    Turn {2} ({3})</SSRA_HangarFlight>
+    <SSRA_HangarFlight>Speed {0} km/h · Local {1} c/s    Turn {2} ({3})</SSRA_HangarFlight>
     <SSRA_HangarRunway>Ceiling {0}    {1}    {2}</SSRA_HangarRunway>
     <SSRA_VisitCrashSite>Enter crash site</SSRA_VisitCrashSite>
     <SSRA_VisitingCrashSite>Approaching crash site.</SSRA_VisitingCrashSite>
@@ -505,7 +505,7 @@
     <SSRA_CompactPilots>Pilots  {0}</SSRA_CompactPilots>
     <SSRA_CompactLoad>Payload  {0} / {1} kg</SSRA_CompactLoad>
     <SSRA_CompactCrew>Crew  {0}  ·  Pilots needed {1}</SSRA_CompactCrew>
-    <SSRA_CompactSpeed>Speed  {0} tiles/d · {1} cells/s</SSRA_CompactSpeed>
+    <SSRA_CompactSpeed>Speed  {0} km/h · {1} c/s</SSRA_CompactSpeed>
     <SSRA_CompactTurn>Turn  {0} · {1}</SSRA_CompactTurn>
     <SSRA_CompactCeiling>{0} · {1}</SSRA_CompactCeiling>
     <SSRA_CompactRunway>{0}</SSRA_CompactRunway>
@@ -518,13 +518,17 @@
     <SSRA_AntiAirSearching>No lock</SSRA_AntiAirSearching>
     <SSRA_NoRunwayCapability>This airframe cannot take off or land on a runway.</SSRA_NoRunwayCapability>
     <SSRA_RunwayGround>Insufficient support at {0}. The runway needs terrain rated for medium or heavy structures.</SSRA_RunwayGround>
-    <SSRA_RunwayHeadWidth>The gap between the drums accommodates a wingspan of {0} cells at most. Widening the strip does not widen this gap.</SSRA_RunwayHeadWidth>
+    <SSRA_RunwayHeadWidth>Only {0} cells of clearance remain between the winches. Widen the runway or remove the arresting gear.</SSRA_RunwayHeadWidth>
     <SSRA_NoRunwayBuilt>There are no friendly runways on this map.</SSRA_NoRunwayBuilt>
     <SSRA_WheelLandingDesc>Total length required for a rolling landing, including the airframe footprint.</SSRA_WheelLandingDesc>
     <SSRA_UnassistedRunway>T/O {0} / Ldg {1}</SSRA_UnassistedRunway>
     <SSRA_InvalidMount>This load does not fit this station.</SSRA_InvalidMount>
     <SSRA_ServiceOverload>Payload capacity short by {0} kg.</SSRA_ServiceOverload>
     <SSRA_PilotAutonomous>Autonomous avionics</SSRA_PilotAutonomous>
+    <SSRA_PilotTier_Novice>Novice</SSRA_PilotTier_Novice>
+    <SSRA_PilotTier_Trained>Trained</SSRA_PilotTier_Trained>
+    <SSRA_PilotTier_Elite>Elite</SSRA_PilotTier_Elite>
+    <SSRA_PilotTier_Ace>ACE</SSRA_PilotTier_Ace>
     <SSRA_PilotUnfit>Pilot unable to operate the aircraft.</SSRA_PilotUnfit>
     <SSRA_PilotDown>Pilot {0} is downed.</SSRA_PilotDown>
     <SSRA_PilotAway>Pilot {0} is away.</SSRA_PilotAway>
@@ -555,8 +559,10 @@
     <SSRA_LoadoutReadOnly>In flight · view only</SSRA_LoadoutReadOnly>
     <SSRA_StationLeftOuter>Left outer</SSRA_StationLeftOuter>
     <SSRA_StationLeftInner>Left inner</SSRA_StationLeftInner>
+    <SSRA_StationLeftBelly>Left belly</SSRA_StationLeftBelly>
     <SSRA_StationRightOuter>Right outer</SSRA_StationRightOuter>
     <SSRA_StationRightInner>Right inner</SSRA_StationRightInner>
+    <SSRA_StationRightBelly>Right belly</SSRA_StationRightBelly>
     <SSRA_StationCenter>Center</SSRA_StationCenter>
     <SSRA_StationLeft>Left {0}</SSRA_StationLeft>
     <SSRA_StationRight>Right {0}</SSRA_StationRight>
@@ -569,7 +575,7 @@
     <SSRA_StationShort>Short by {0} here, {1} across the aircraft.</SSRA_StationShort>
     <SSRA_StationPayload>Fitted: {0} ×{1}    Planned: {2} ×{3}</SSRA_StationPayload>
     <SSRA_StationStats>{0} kg each    Range: {1} cells    Cooldown: {2} s</SSRA_StationStats>
-    <SSRA_StationWorld>World range: {0} tiles</SSRA_StationWorld>
+    <SSRA_StationWorld>Air range {0} km</SSRA_StationWorld>
     <SSRA_StationSource>Aboard {0}    Ground {1}    Mars {2}    In transit {3}</SSRA_StationSource>
     <SSRA_StationSupply>Allocated elsewhere: {0}    Available here: {1}</SSRA_StationSupply>
     <SSRA_LoadoutCurrent>Current load    {0} / {1} kg</SSRA_LoadoutCurrent>
@@ -597,6 +603,7 @@
     <SSRA_StopRearm>Pause rearming</SSRA_StopRearm>
     <SSRA_UnloadBeforeChanging>Unload this rack before selecting a different ammunition type.</SSRA_UnloadBeforeChanging>
     <SSRA_ShortMissile>AIM-120D</SSRA_ShortMissile>
+    <SSRA_CompactGun>GUN</SSRA_CompactGun>
     <SSRA_ShortBomb>HE bomb</SSRA_ShortBomb>
     <SSRA_RunwayPeople>People or animals are on the roll path.</SSRA_RunwayPeople>
     <SSRA_RunwayHazard>{0}\nRunway: {1} cells. Required: {2}. People or animals in the path: {3}.\nForcing the operation does not shorten the roll. Overruns and collisions can damage aircraft and buildings or kill bystanders.</SSRA_RunwayHazard>
@@ -633,12 +640,12 @@
     <SSRA_MissingEscort>Requires an armed escort</SSRA_MissingEscort>
     <SSRA_EntryThreat>Evading an incoming missile before entry</SSRA_EntryThreat>
     <SSRA_ViewAirspace>Airspace &amp; air defense</SSRA_ViewAirspace>
-    <SSRA_SetTerritory>Airspace: {0} tiles</SSRA_SetTerritory>
+    <SSRA_SetTerritory>Airspace radius: {0} km</SSRA_SetTerritory>
     <SSRA_ControlNoPower>Console unpowered or broken</SSRA_ControlNoPower>
     <SSRA_StandbyFighter>Assign interceptor</SSRA_StandbyFighter>
     <SSRA_Scramble>Auto-intercept</SSRA_Scramble>
     <SSRA_ClearStandby>Clear standby assignment</SSRA_ClearStandby>
-    <SSRA_ControlRadar>Base radar: 16 tiles · Detection: 1.5</SSRA_ControlRadar>
+    <SSRA_ControlRadar>Base radar: 120 km  Counter-stealth: 1.5</SSRA_ControlRadar>
     <SSRA_NoStandby>Not assigned</SSRA_NoStandby>
     <SSRA_AlertAircraft>On standby: {0}</SSRA_AlertAircraft>
     <SSRA_AirspaceLegend>Solid lines mark claims, amber marks disputes and dashed cyan shows radar coverage. Blue and red areas show known friendly and hostile control. Stripes indicate contested airspace.</SSRA_AirspaceLegend>
@@ -647,10 +654,10 @@
     <SSRA_LeaveAirspace>Leave airspace</SSRA_LeaveAirspace>
     <SSRA_RequestPass>Request transit</SSRA_RequestPass>
     <SSRA_RefuseExit>Refuse exit (−5)</SSRA_RefuseExit>
-    <SSRA_ExitDemand>{0}: {1} requests departure. Request transit or head out within {2} ticks.</SSRA_ExitDemand>
+    <SSRA_ExitDemand>{0}: {1} requests departure. Request transit or head out within {2} s.</SSRA_ExitDemand>
     <SSRA_PassageGranted>Transit through {0} granted for one day.</SSRA_PassageGranted>
     <SSRA_NeutralArrival>Aircraft of {0} entered {1} without permission. Grant transit or order them to leave.</SSRA_NeutralArrival>
-    <SSRA_FlightContact>{0} detects hostiles: Bearing {1}°, {2} aircraft, about {3} tiles away.</SSRA_FlightContact>
+    <SSRA_FlightContact>{0} spotted hostiles: bearing {1}°, {2} aircraft, ~{3} km.</SSRA_FlightContact>
     <SSRA_HostileEntry> Inside {0} airspace. {1} aircraft ready.</SSRA_HostileEntry>
     <SSRA_PassMenu>Airspace permits</SSRA_PassMenu>
     <SSRA_RevokePass>Revoke transit · {0}</SSRA_RevokePass>
@@ -662,7 +669,7 @@
     <SSRA_DefenseMissiles>Missiles first</SSRA_DefenseMissiles>
     <SSRA_DefenseHold>Hold fire</SSRA_DefenseHold>
     <SSRA_MissileReserve>Keep {0} in reserve</SSRA_MissileReserve>
-    <SSRA_DefenseReach>World range: {0} tiles · Intercept chance {1}\n{2}</SSRA_DefenseReach>
+    <SSRA_DefenseReach>Defense range: {0} km · Intercept {1}\n{2}</SSRA_DefenseReach>
     <SSRA_MissileIntercepted>Missile intercepted</SSRA_MissileIntercepted>
     <SSRA_GroundStation>Ground launcher</SSRA_GroundStation>
     <SSRA_GroundAim>Ground target</SSRA_GroundAim>
@@ -671,7 +678,7 @@
     <SSRA_StandoffStrike>Standoff strike…</SSRA_StandoffStrike>
     <SSRA_StationDefenseTarget>Air defense ammunition or grounded aircraft</SSRA_StationDefenseTarget>
     <SSRA_ConfirmStandoff>{0} · {1}\nFire {2} ×{3} and return to base.</SSRA_ConfirmStandoff>
-    <SSRA_StandoffDistance>Distance: {0} tiles · Launch range: {1} tiles\nLowest estimated energy margin in the flight after approach and return: {2}</SSRA_StandoffDistance>
+    <SSRA_StandoffDistance>Distance {0} km · Launch range {1} km\nLowest squadron energy after ingress and return: {2}</SSRA_StandoffDistance>
     <SSRA_ShortStandoff>Standoff</SSRA_ShortStandoff>
     <SSRA_InterceptOdds>Intercept chance: {0}</SSRA_InterceptOdds>
     <SSRA_GroundGuidance>Ground guidance</SSRA_GroundGuidance>
@@ -691,14 +698,14 @@
     <SSRA_CommandId>ID</SSRA_CommandId>
     <SSRA_CommandType>Type</SSRA_CommandType>
     <SSRA_CommandBand>Alt.</SSRA_CommandBand>
-    <SSRA_CommandDistance>Tiles</SSRA_CommandDistance>
+    <SSRA_CommandDistance>Distance</SSRA_CommandDistance>
     <SSRA_CommandCourse>Course</SSRA_CommandCourse>
     <SSRA_CommandFire>Response</SSRA_CommandFire>
     <SSRA_CommandClosing>Closing</SSRA_CommandClosing>
     <SSRA_CommandCrossing>Crossing</SSRA_CommandCrossing>
     <SSRA_CommandAway>Leaving</SSRA_CommandAway>
     <SSRA_CommandHover>Hover</SSRA_CommandHover>
-    <SSRA_CommandClosest>Closest pass in 1 min: {0} tiles</SSRA_CommandClosest>
+    <SSRA_CommandClosest>Closest to base in 1 min: ~{0} km</SSRA_CommandClosest>
     <SSRA_CommandFree>Unassigned</SSRA_CommandFree>
     <SSRA_CommandAwayFighter>Scrambled</SSRA_CommandAwayFighter>
     <SSRA_CommandShots>In flight ×{0}</SSRA_CommandShots>
@@ -727,15 +734,16 @@
     <SSRA_CommandDispatchFailed>Unable to launch. Check the contact, combat radius and available runway.</SSRA_CommandDispatchFailed>
     <SSRA_ContactWarning>AEW</SSRA_ContactWarning>
     <SSRA_ContactMissile>Missile {0}</SSRA_ContactMissile>
-    <SSRA_ContactRange>{0} tiles</SSRA_ContactRange>
-    <SSRA_ObservedMissile>Inbound {0}    Speed {1} tiles/s</SSRA_ObservedMissile>
-    <SSRA_SharedMissile>Allied missile {0}    Speed {1} tiles/s</SSRA_SharedMissile>
+    <SSRA_ContactRange>{0} km</SSRA_ContactRange>
+    <SSRA_ObservedMissile>Inbound {0}    {1} km/h</SSRA_ObservedMissile>
+    <SSRA_SharedMissile>Friendly missile {0}    {1} km/h</SSRA_SharedMissile>
     <SSRA_CommandMiddle>Mid</SSRA_CommandMiddle>
     <SSRA_RadarJet>JET</SSRA_RadarJet>
     <SSRA_RadarMultiJet>MULTIJET</SSRA_RadarMultiJet>
     <SSRA_RadarHeli>HELI</SSRA_RadarHeli>
     <SSRA_RadarRocket>ROCKET</SSRA_RadarRocket>
     <SSRA_RadarUnknown>?</SSRA_RadarUnknown>
+    <SSRA_JammingGhost>Ghost echo</SSRA_JammingGhost>
     <SSRA_ShortInfrared>AIM-9M</SSRA_ShortInfrared>
     <SSRA_DrillHome>Start this exercise on a player colony map on the surface.</SSRA_DrillHome>
     <SSRA_DrillResume>Continue watching</SSRA_DrillResume>
@@ -749,4 +757,53 @@
     <SSRA_DrillManual>Automatic switch canceled. Open the world map to start combat. Click here for the control tower.</SSRA_DrillManual>
     <SSRA_DrillMerge>Fighters are closing on the flank. Select the flight to open the tracking view.</SSRA_DrillMerge>
     <SSRA_DrillRange>Local range ready. Click to locate it. Keep it in view and clear of people and animals for live bombing.</SSRA_DrillRange>
+    <SSRA_DevFinishOrder>DEV: Finish immediately</SSRA_DevFinishOrder>
+    <SSRA_LocalRunwayTakeoff>Take off and patrol locally</SSRA_LocalRunwayTakeoff>
+    <SSRA_SetRunwayEnd>Set runway end</SSRA_SetRunwayEnd>
+    <SSRA_SetRunwayEndDesc>Select an endpoint directly north, south, east or west of the start. The runway will adjust its direction and length automatically.</SSRA_SetRunwayEndDesc>
+    <SSRA_RunwayEndAxis>The runway end must be in the same row or column as the start.</SSRA_RunwayEndAxis>
+    <SSRA_NoArrestor>Not installed</SSRA_NoArrestor>
+    <SSRA_MoveArrestorFirst>The arresting gear winches would no longer align with the touchdown zone edges. Uninstall, deconstruct or cancel them first.</SSRA_MoveArrestorFirst>
+    <SSRA_ArrestorLocation>Place arresting gear winches directly outside the touchdown zone edges of a completed friendly runway, within 14 cells of its start and with at least 10 runway cells remaining.</SSRA_ArrestorLocation>
+    <SSRA_ArrestorDirection>The arresting gear winch fairlead must face inward toward the runway.</SSRA_ArrestorDirection>
+    <SSRA_ArrestorExists>This runway already has arresting gear here. Check existing winches and build or install plans.</SSRA_ArrestorExists>
+    <SSRA_BuildArrestor>Arresting gear</SSRA_BuildArrestor>
+    <SSRA_BuildArrestorDesc>Hover over the touchdown zone of a friendly runway to place a paired set of uninstallable arresting gear winches directly outside both edges. If one side is already present, places the missing partner.</SSRA_BuildArrestorDesc>
+    <SSRA_ArrestorIncomplete>Missing opposite winch</SSRA_ArrestorIncomplete>
+    <SSRA_ArrestorAlign>Align this winch directly across from the existing winch on the opposite side of the runway.</SSRA_ArrestorAlign>
+    <SSRA_ArrestorUnavailable>Arresting gear is currently unavailable. Check research progress and construction restrictions.</SSRA_ArrestorUnavailable>
+    <SSRA_BuildHangarDoor>Hangar door</SSRA_BuildHangarDoor>
+    <SSRA_BuildHangarDoorDesc>Choose a material and point between two supporting walls. The door automatically centers itself in openings 5, 7, 9, 11, 13 or 15 cells wide. Use the rotation key to change direction.</SSRA_BuildHangarDoorDesc>
+    <SSRA_DoorUnavailable>This hangar door size is unavailable. Check research progress and construction restrictions.</SSRA_DoorUnavailable>
+    <SSRA_StatRadarStealthFactor>{0}: Only {1} of the target's radar stealth applies when detecting it.</SSRA_StatRadarStealthFactor>
+    <SSRA_HudCameraControls>Drag to orbit, scroll to zoom, or middle-click to return to the tail view. Light blue marks friendlies, coral red marks hostiles, and double chevrons indicate incoming missiles. Pale cyan corners indicate command selection; gold brackets indicate camera focus.</SSRA_HudCameraControls>
+    <SSRA_HudSpeed>Speed</SSRA_HudSpeed>
+    <SSRA_HudEnergy>Energy</SSRA_HudEnergy>
+    <SSRA_HudAirMissiles>AAM</SSRA_HudAirMissiles>
+    <SSRA_HudStandoffMissiles>Standoff</SSRA_HudStandoffMissiles>
+    <SSRA_HudGunAmmo>GUN {0}</SSRA_HudGunAmmo>
+    <SSRA_HudGunDamaged>GUN FAULT</SSRA_HudGunDamaged>
+    <SSRA_HudBombs>Bombs</SSRA_HudBombs>
+    <SSRA_HudIncoming>Incoming</SSRA_HudIncoming>
+    <SSRA_HudTilesPerSecond>km/h</SSRA_HudTilesPerSecond>
+    <SSRA_HudIntercept>Intercept in</SSRA_HudIntercept>
+    <SSRA_HudOutOfRange>Out of range</SSRA_HudOutOfRange>
+    <SSRA_HudAltitudeLimit>Outside weapon altitude limits</SSRA_HudAltitudeLimit>
+    <SSRA_HudTooClose>Inside minimum range</SSRA_HudTooClose>
+    <SSRA_HudBearingLimit>Target outside launch cone</SSRA_HudBearingLimit>
+    <SSRA_HudNoGuidance>Missile guidance unavailable</SSRA_HudNoGuidance>
+    <SSRA_HudHandoff>Waiting for missile autonomy</SSRA_HudHandoff>
+    <SSRA_HudUnreachable>Missile cannot reach target</SSRA_HudUnreachable>
+    <SSRA_HudShotLimit>Missile limit reached for target</SSRA_HudShotLimit>
+    <SSRA_HudEvading>Evading</SSRA_HudEvading>
+    <SSRA_HudCounterMissile>Intercepting missile</SSRA_HudCounterMissile>
+    <SSRA_HudBay>Opening internal weapons bay</SSRA_HudBay>
+    <SSRA_HudLoft>Preparing lofted launch</SSRA_HudLoft>
+    <SSRA_HudDlzScale>{0} km</SSRA_HudDlzScale>
+    <SSRA_HudDlzTarget>{0} km</SSRA_HudDlzTarget>
+    <SSRA_HudDlzClosure>Vc {0} m/s</SSRA_HudDlzClosure>
+    <SSRA_HudDlzNoEscape>NEZ</SSRA_HudDlzNoEscape>
+    <SSRA_HudDlzInZone>IN ZONE</SSRA_HudDlzInZone>
+    <SSRA_HudInertialGuidance>Inertial guidance</SSRA_HudInertialGuidance>
+    <SSRA_HudIlluminating>Illumination channel busy</SSRA_HudIlluminating>
 </LanguageData>

@@ -2,7 +2,10 @@
 <Defs>
 
   <SSR.Combat.Aviation.AirframeDef>
-    <defName>SSR_Airframe_F15EX</defName>
+    <defName>SSR_F15EX</defName>
+    <lodDiameter>6.96</lodDiameter>
+    <flightSound>SSR_Sound_F15E_FlightLoop</flightSound>
+    <gearSound>SSR_Sound_F15E_GearHydraulic</gearSound>
     <radarClass>MultiJet</radarClass>
     <nctrFamily>F-15</nctrFamily>
     <minTechLevel>Industrial</minTechLevel>
@@ -12,66 +15,62 @@
     <takeoffRunwayLength>35</takeoffRunwayLength>
     <landingRunwayLength>40</landingRunwayLength>
     <supportsArrestor>true</supportsArrestor>
-    <workAmount>1800</workAmount>
     <liftType>FixedWing</liftType>
     <costList>
       <Steel>180</Steel>
       <ComponentIndustrial>6</ComponentIndustrial>
     </costList>
-    <baseMass>1200</baseMass>
-    <maxPayloadMass>650</maxPayloadMass>
-    <baseHitPoints>1000</baseHitPoints>
     <crewCapacity>2</crewCapacity>
     <requiredPilotCount>1</requiredPilotCount>
     <allowUnmannedAvionics>true</allowUnmannedAvionics>
-    <cargoCapacity>300</cargoCapacity>
     <isCarrierClass>false</isCarrierClass>
-    <energyPerWorldTile>0.6</energyPerWorldTile>
-    <energyPerMapTick>0.00075</energyPerMapTick>
-    <fullPayloadEnergyFactor>1.5</fullPayloadEnergyFactor>
-    <minTurnRadius>18</minTurnRadius>
     <maxAltitude>High</maxAltitude>
-    <refitRefundRate>0.75</refitRefundRate>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Mass>1200</Mass>
+      <SSR_MaxPayloadMass>780</SSR_MaxPayloadMass>
+      <SSR_CargoCapacity>300</SSR_CargoCapacity>
+      <SSR_MaxMach>2.55</SSR_MaxMach>
+      <SSR_MinTurnRadius>18</SSR_MinTurnRadius>
+    </statBases>
+    <aerodynamics>
+      <referenceMass>2278</referenceMass>
+      <maxAlphaDegrees>15.5</maxAlphaDegrees>
+      <inducedDragFactor>0.85</inducedDragFactor>
+      <combatTurnRadiusFactor>0.40635</combatTurnRadiusFactor>
+    </aerodynamics>
     <slots>
       <li>
         <slotId>Energy</slotId>
         <label>主能源舱</label>
         <category>Energy</category>
         <required>true</required>
-        <defaultModule>SSR_AircraftModule_FuelTank</defaultModule>
+        <defaultModule>SSR_FuelTank</defaultModule>
       </li>
       <li>
         <slotId>Propulsion</slotId>
         <label>主推进器</label>
         <category>Propulsion</category>
         <required>true</required>
-        <defaultModule>SSR_AircraftModule_F110</defaultModule>
+        <defaultModule>SSR_F110</defaultModule>
       </li>
       <li>
         <slotId>Avionics</slotId>
         <label>航电系统</label>
         <category>Avionics</category>
         <required>true</required>
-        <defaultModule>SSR_AircraftModule_TacticalAvionics</defaultModule>
+        <defaultModule>SSR_TacticalAvionics</defaultModule>
       </li>
       <li>
         <slotId>NoseRadar</slotId>
         <label>机鼻火控雷达</label>
         <category>Sensor</category>
         <allowedModules>
-          <li>SSR_AircraftModule_NoseRadar</li>
+          <li>SSR_NoseRadar</li>
         </allowedModules>
         <required>false</required>
-        <defaultModule>SSR_AircraftModule_NoseRadar</defaultModule>
-      </li>
-      <li>
-        <slotId>DorsalRadar</slotId>
-        <label>机背预警雷达</label>
-        <category>Sensor</category>
-        <allowedModules>
-          <li>SSR_AircraftModule_DorsalRadar</li>
-        </allowedModules>
-        <required>false</required>
+        <defaultModule>SSR_NoseRadar</defaultModule>
       </li>
       <li>
         <slotId>WeaponBay</slotId>
@@ -79,89 +78,36 @@
         <category>Weapon</category>
         <required>false</required>
         <allowedModules>
-          <li>SSR_AircraftModule_LAU129</li>
-          <li>SSR_AircraftModule_BRU61</li>
+          <li>SSR_LAU129_F15Outer</li>
+          <li>SSR_LAU7_F15Outer</li>
+          <li>SSR_ADU578</li>
         </allowedModules>
-        <defaultModule>SSR_AircraftModule_LAU129</defaultModule>
+        <defaultModule>SSR_LAU129_F15Outer</defaultModule>
         <hardpoints>
           <li>
             <id>LeftOuter</id>
-            <column>-2</column>
-            <mount>MissileLeft</mount>
+            <column>-3</column>
+            <mirrorId>RightOuter</mirrorId>
             <options>
-              <li>
-                <weapon>SSR_AircraftModule_LAU129</weapon>
-                <count>1</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU129</weapon>
-                <count>2</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU129</weapon>
-                <count>3</count>
-                <isDefault>true</isDefault>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_ADU578</weapon>
-                <count>1</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_ADU578</weapon>
-                <count>2</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU7</weapon>
-                <count>1</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU7</weapon>
-                <count>2</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU7</weapon>
-                <count>3</count>
-              </li>
+              <SSR_LAU129_F15Outer>1</SSR_LAU129_F15Outer>
+              <SSR_LAU129_F15Outer IsDefault="true">2</SSR_LAU129_F15Outer>
+              <SSR_ADU578 ReleaseOffset="(-1.545,0.902,-0.84)">1</SSR_ADU578>
+              <SSR_ADU578 ReleaseOffset="(-1.545,0.902,-0.84)">2</SSR_ADU578>
+              <SSR_LAU7_F15Outer>1</SSR_LAU7_F15Outer>
+              <SSR_LAU7_F15Outer>2</SSR_LAU7_F15Outer>
             </options>
           </li>
           <li>
             <id>RightOuter</id>
-            <column>2</column>
-            <mount>MissileRight</mount>
+            <column>3</column>
+            <mirrorId>LeftOuter</mirrorId>
             <options>
-              <li>
-                <weapon>SSR_AircraftModule_LAU129</weapon>
-                <count>1</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU129</weapon>
-                <count>2</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU129</weapon>
-                <count>3</count>
-                <isDefault>true</isDefault>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_ADU578</weapon>
-                <count>1</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_ADU578</weapon>
-                <count>2</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU7</weapon>
-                <count>1</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU7</weapon>
-                <count>2</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU7</weapon>
-                <count>3</count>
-              </li>
+              <SSR_LAU129_F15Outer>1</SSR_LAU129_F15Outer>
+              <SSR_LAU129_F15Outer IsDefault="true">2</SSR_LAU129_F15Outer>
+              <SSR_ADU578 ReleaseOffset="(1.545,0.902,-0.84)">1</SSR_ADU578>
+              <SSR_ADU578 ReleaseOffset="(1.545,0.902,-0.84)">2</SSR_ADU578>
+              <SSR_LAU7_F15Outer>1</SSR_LAU7_F15Outer>
+              <SSR_LAU7_F15Outer>2</SSR_LAU7_F15Outer>
             </options>
           </li>
         </hardpoints>
@@ -171,7 +117,7 @@
         <label>机身防护</label>
         <category>Protection</category>
         <required>false</required>
-        <defaultModule>SSR_AircraftModule_TitaniumArmor</defaultModule>
+        <defaultModule>SSR_TitaniumArmor</defaultModule>
       </li>
       <li>
         <slotId>BombBay</slotId>
@@ -179,66 +125,91 @@
         <category>Weapon</category>
         <required>false</required>
         <allowedModules>
-          <li>SSR_AircraftModule_LAU129</li>
-          <li>SSR_AircraftModule_BRU61</li>
+          <li>SSR_LAU129_F15Inner</li>
+          <li>SSR_LAU7_F15Inner</li>
+          <li>SSR_BRU61</li>
         </allowedModules>
-        <defaultModule>SSR_AircraftModule_BRU61</defaultModule>
+        <defaultModule>SSR_LAU129_F15Inner</defaultModule>
         <hardpoints>
           <li>
             <id>LeftInner</id>
-            <column>-1</column>
-            <mount>BombLeft</mount>
+            <column>-2</column>
+            <mirrorId>RightInner</mirrorId>
             <options>
-              <li>
-                <weapon>SSR_AircraftModule_LAU129</weapon>
-                <count>1</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU129</weapon>
-                <count>2</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_BRU61</weapon>
-                <count>1</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_BRU61</weapon>
-                <count>2</count>
-                <isDefault>true</isDefault>
-              </li>
+              <SSR_LAU129_F15Inner>1</SSR_LAU129_F15Inner>
+              <SSR_LAU129_F15Inner>2</SSR_LAU129_F15Inner>
+              <SSR_LAU129_F15Inner>3</SSR_LAU129_F15Inner>
+              <SSR_LAU129_F15Inner IsDefault="true">4</SSR_LAU129_F15Inner>
+              <SSR_LAU7_F15Inner>1</SSR_LAU7_F15Inner>
+              <SSR_LAU7_F15Inner>2</SSR_LAU7_F15Inner>
+              <SSR_BRU61>1</SSR_BRU61>
+              <SSR_BRU61>2</SSR_BRU61>
             </options>
           </li>
           <li>
             <id>RightInner</id>
-            <column>1</column>
-            <mount>BombRight</mount>
+            <column>2</column>
+            <mirrorId>LeftInner</mirrorId>
             <options>
-              <li>
-                <weapon>SSR_AircraftModule_LAU129</weapon>
-                <count>1</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_LAU129</weapon>
-                <count>2</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_BRU61</weapon>
-                <count>1</count>
-              </li>
-              <li>
-                <weapon>SSR_AircraftModule_BRU61</weapon>
-                <count>2</count>
-                <isDefault>true</isDefault>
-              </li>
+              <SSR_LAU129_F15Inner>1</SSR_LAU129_F15Inner>
+              <SSR_LAU129_F15Inner>2</SSR_LAU129_F15Inner>
+              <SSR_LAU129_F15Inner>3</SSR_LAU129_F15Inner>
+              <SSR_LAU129_F15Inner IsDefault="true">4</SSR_LAU129_F15Inner>
+              <SSR_LAU7_F15Inner>1</SSR_LAU7_F15Inner>
+              <SSR_LAU7_F15Inner>2</SSR_LAU7_F15Inner>
+              <SSR_BRU61>1</SSR_BRU61>
+              <SSR_BRU61>2</SSR_BRU61>
             </options>
           </li>
         </hardpoints>
       </li>
+      <li>
+        <slotId>BellyBay</slotId>
+        <label>机腹半埋挂点</label>
+        <category>Weapon</category>
+        <required>false</required>
+        <allowedModules>
+          <li>SSR_LAU106</li>
+        </allowedModules>
+        <defaultModule>SSR_LAU106</defaultModule>
+        <hardpoints>
+          <li>
+            <id>BellyLeft</id>
+            <column>-1</column>
+            <mirrorId>BellyRight</mirrorId>
+            <options>
+              <SSR_LAU106>1</SSR_LAU106>
+              <SSR_LAU106 IsDefault="true">2</SSR_LAU106>
+            </options>
+          </li>
+          <li>
+            <id>BellyRight</id>
+            <column>1</column>
+            <mirrorId>BellyLeft</mirrorId>
+            <options>
+              <SSR_LAU106>1</SSR_LAU106>
+              <SSR_LAU106 IsDefault="true">2</SSR_LAU106>
+            </options>
+          </li>
+        </hardpoints>
+      </li>
+      <li>
+        <slotId>InternalGun</slotId>
+        <label>内置航炮</label>
+        <category>Weapon</category>
+        <required>false</required>
+        <allowedModules>
+          <li>SSR_M61A2</li>
+        </allowedModules>
+        <defaultModule>SSR_M61A2</defaultModule>
+      </li>
     </slots>
     <assetDef>SSR_Asset_Windows_Aviation_F15EX</assetDef>
     <rig>
+      <gearLinkagePath>Assets/SSR/Aviation/Models/F15C_Linkage.txt</gearLinkagePath>
       <motionPath>Assets/SSR/Aviation/Models/F15C_Motion.txt</motionPath>
       <burnerCenter>(0.245579,0.813572,-2.29145)</burnerCenter>
+      <gunMuzzle>(0.88,0.88,0.82)</gunMuzzle>
       <burnerRadius>0.163</burnerRadius>
       <nozzleAngle>0.52974</nozzleAngle>
     </rig>
@@ -246,7 +217,6 @@
     <texturePath>Things/Aviation/F15E_North</texturePath>
     <uiIconPath>Things/Aviation/F15E_Isometric</uiIconPath>
     <landingGearPart>LandingGear</landingGearPart>
-    <pylonsPart>Pylons</pylonsPart>
     <liveries>
       <li>
         <liveryId>Tactical</liveryId>

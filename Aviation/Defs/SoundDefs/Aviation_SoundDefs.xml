@@ -16,12 +16,12 @@
             <clipPath>Aviation/F15E_EngineCore</clipPath>
           </li>
         </grains>
-        <volumeRange>22~26</volumeRange>
+        <volumeRange>56~64</volumeRange>
         <sustainAttack>0.8</sustainAttack>
         <sustainRelease>1.4</sustainRelease>
         <distRange>
-          <min>25</min>
-          <max>170</max>
+          <min>30</min>
+          <max>190</max>
         </distRange>
         <paramMappings>
           <li>
@@ -93,12 +93,12 @@
             <clipPath>Aviation/F15E_TurbineWhine</clipPath>
           </li>
         </grains>
-        <volumeRange>12~15</volumeRange>
+        <volumeRange>30~36</volumeRange>
         <sustainAttack>0.8</sustainAttack>
         <sustainRelease>1.4</sustainRelease>
         <distRange>
-          <min>25</min>
-          <max>170</max>
+          <min>30</min>
+          <max>190</max>
         </distRange>
         <paramMappings>
           <li>
@@ -170,12 +170,12 @@
             <clipPath>Aviation/F15E_AfterburnerRumble</clipPath>
           </li>
         </grains>
-        <volumeRange>18~22</volumeRange>
+        <volumeRange>64~74</volumeRange>
         <sustainAttack>0.8</sustainAttack>
         <sustainRelease>1.4</sustainRelease>
         <distRange>
-          <min>25</min>
-          <max>170</max>
+          <min>30</min>
+          <max>190</max>
         </distRange>
         <paramMappings>
           <li>
@@ -247,12 +247,12 @@
             <clipPath>Aviation/F15E_JetDistantAir</clipPath>
           </li>
         </grains>
-        <volumeRange>10~13</volumeRange>
+        <volumeRange>32~40</volumeRange>
         <sustainAttack>0.8</sustainAttack>
         <sustainRelease>1.4</sustainRelease>
         <distRange>
-          <min>25</min>
-          <max>170</max>
+          <min>30</min>
+          <max>190</max>
         </distRange>
         <paramMappings>
           <li>
@@ -320,6 +320,317 @@
     </subSounds>
   </SoundDef>
   <SoundDef>
+    <defName>SSR_Sound_F15E_ChaseLoop</defName>
+    <sustain>true</sustain>
+    <context>Any</context>
+    <maxSimultaneous>1</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.35</sustainFadeoutTime>
+    <subSounds>
+      <li Class="SSR.Combat.Aviation.AviationSubSound">
+        <name>F15E_ChaseEngineCore</name>
+        <onCamera>true</onCamera>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/F15E_EngineCore</clipPath>
+          </li>
+        </grains>
+        <volumeRange>44~48</volumeRange>
+        <sustainAttack>0.35</sustainAttack>
+        <sustainRelease>0.4</sustainRelease>
+        <paramMappings>
+          <li>
+            <inParam Class="SoundParamSource_External">
+              <inParamName>DopplerPitch</inParamName>
+              <defaultValue>1</defaultValue>
+            </inParam>
+            <outParam Class="SoundParamTarget_Pitch" />
+            <paramUpdateMode>Constant</paramUpdateMode>
+            <curve>
+              <points>
+                <li>
+                  <loc>
+                    <x>0.84</x>
+                    <y>0.84</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>1.18</x>
+                    <y>1.18</y>
+                  </loc>
+                </li>
+              </points>
+            </curve>
+          </li>
+          <li>
+            <inParam Class="SoundParamSource_External">
+              <inParamName>CorePower</inParamName>
+              <defaultValue>0.6</defaultValue>
+            </inParam>
+            <outParam Class="SoundParamTarget_Volume" />
+            <paramUpdateMode>Constant</paramUpdateMode>
+            <curve>
+              <points>
+                <li>
+                  <loc>
+                    <x>0</x>
+                    <y>0</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>0.3</x>
+                    <y>0.46</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>0.75</x>
+                    <y>0.88</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>1.25</x>
+                    <y>1.18</y>
+                  </loc>
+                </li>
+              </points>
+            </curve>
+          </li>
+        </paramMappings>
+      </li>
+      <li Class="SSR.Combat.Aviation.AviationSubSound">
+        <name>F15E_ChaseTurbineWhine</name>
+        <onCamera>true</onCamera>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/F15E_TurbineWhine</clipPath>
+          </li>
+        </grains>
+        <volumeRange>26~30</volumeRange>
+        <sustainAttack>0.35</sustainAttack>
+        <sustainRelease>0.4</sustainRelease>
+        <paramMappings>
+          <li>
+            <inParam Class="SoundParamSource_External">
+              <inParamName>DopplerPitch</inParamName>
+              <defaultValue>1</defaultValue>
+            </inParam>
+            <outParam Class="SoundParamTarget_Pitch" />
+            <paramUpdateMode>Constant</paramUpdateMode>
+            <curve>
+              <points>
+                <li>
+                  <loc>
+                    <x>0.84</x>
+                    <y>0.84</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>1.18</x>
+                    <y>1.18</y>
+                  </loc>
+                </li>
+              </points>
+            </curve>
+          </li>
+          <li>
+            <inParam Class="SoundParamSource_External">
+              <inParamName>WhinePower</inParamName>
+              <defaultValue>0.5</defaultValue>
+            </inParam>
+            <outParam Class="SoundParamTarget_Volume" />
+            <paramUpdateMode>Constant</paramUpdateMode>
+            <curve>
+              <points>
+                <li>
+                  <loc>
+                    <x>0</x>
+                    <y>0</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>0.35</x>
+                    <y>0.38</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>0.85</x>
+                    <y>0.84</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>1.4</x>
+                    <y>1.32</y>
+                  </loc>
+                </li>
+              </points>
+            </curve>
+          </li>
+        </paramMappings>
+      </li>
+      <li Class="SSR.Combat.Aviation.AviationSubSound">
+        <name>F15E_ChaseAfterburnerRumble</name>
+        <onCamera>true</onCamera>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/F15E_AfterburnerRumble</clipPath>
+          </li>
+        </grains>
+        <volumeRange>58~64</volumeRange>
+        <sustainAttack>0.25</sustainAttack>
+        <sustainRelease>0.45</sustainRelease>
+        <paramMappings>
+          <li>
+            <inParam Class="SoundParamSource_External">
+              <inParamName>DopplerPitch</inParamName>
+              <defaultValue>1</defaultValue>
+            </inParam>
+            <outParam Class="SoundParamTarget_Pitch" />
+            <paramUpdateMode>Constant</paramUpdateMode>
+            <curve>
+              <points>
+                <li>
+                  <loc>
+                    <x>0.84</x>
+                    <y>0.84</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>1.18</x>
+                    <y>1.18</y>
+                  </loc>
+                </li>
+              </points>
+            </curve>
+          </li>
+          <li>
+            <inParam Class="SoundParamSource_External">
+              <inParamName>Reheat</inParamName>
+              <defaultValue>0</defaultValue>
+            </inParam>
+            <outParam Class="SoundParamTarget_Volume" />
+            <paramUpdateMode>Constant</paramUpdateMode>
+            <curve>
+              <points>
+                <li>
+                  <loc>
+                    <x>0</x>
+                    <y>0</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>0.15</x>
+                    <y>0.2</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>0.6</x>
+                    <y>0.7</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>1.25</x>
+                    <y>1.22</y>
+                  </loc>
+                </li>
+              </points>
+            </curve>
+          </li>
+        </paramMappings>
+      </li>
+      <li Class="SSR.Combat.Aviation.AviationSubSound">
+        <name>F15E_ChaseJetAirflow</name>
+        <onCamera>true</onCamera>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/F15E_JetDistantAir</clipPath>
+          </li>
+        </grains>
+        <volumeRange>28~32</volumeRange>
+        <sustainAttack>0.35</sustainAttack>
+        <sustainRelease>0.4</sustainRelease>
+        <paramMappings>
+          <li>
+            <inParam Class="SoundParamSource_External">
+              <inParamName>DopplerPitch</inParamName>
+              <defaultValue>1</defaultValue>
+            </inParam>
+            <outParam Class="SoundParamTarget_Pitch" />
+            <paramUpdateMode>Constant</paramUpdateMode>
+            <curve>
+              <points>
+                <li>
+                  <loc>
+                    <x>0.84</x>
+                    <y>0.84</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>1.18</x>
+                    <y>1.18</y>
+                  </loc>
+                </li>
+              </points>
+            </curve>
+          </li>
+          <li>
+            <inParam Class="SoundParamSource_External">
+              <inParamName>AirSpeed</inParamName>
+              <defaultValue>0.5</defaultValue>
+            </inParam>
+            <outParam Class="SoundParamTarget_Volume" />
+            <paramUpdateMode>Constant</paramUpdateMode>
+            <curve>
+              <points>
+                <li>
+                  <loc>
+                    <x>0</x>
+                    <y>0</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>0.25</x>
+                    <y>0.26</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>0.7</x>
+                    <y>0.72</y>
+                  </loc>
+                </li>
+                <li>
+                  <loc>
+                    <x>1.25</x>
+                    <y>1.18</y>
+                  </loc>
+                </li>
+              </points>
+            </curve>
+          </li>
+        </paramMappings>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
     <defName>SSR_Sound_F15E_GearHydraulic</defName>
     <context>MapOnly</context>
     <subSounds>
@@ -330,19 +641,19 @@
             <clipPath>Aviation/F15E_GearHydraulic</clipPath>
           </li>
         </grains>
-        <volumeRange>18~22</volumeRange>
+        <volumeRange>56~64</volumeRange>
       </li>
     </subSounds>
   </SoundDef>
 
   <SoundDef>
     <defName>SSR_Sound_Aviation_FlarePop</defName>
-    <context>WorldOnly</context>
+    <context>Any</context>
     <maxSimultaneous>4</maxSimultaneous>
     <subSounds>
       <li>
         <onCamera>true</onCamera>
-        <volumeRange>22~26</volumeRange>
+        <volumeRange>64~72</volumeRange>
         <pitchRange>0.96~1.04</pitchRange>
         <grains>
           <li Class="AudioGrain_Clip">
@@ -361,12 +672,12 @@
 
   <SoundDef>
     <defName>SSR_Sound_Aviation_AIM120_Launch</defName>
-    <context>WorldOnly</context>
+    <context>Any</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <onCamera>true</onCamera>
-        <volumeRange>26~30</volumeRange>
+        <volumeRange>72~80</volumeRange>
         <pitchRange>0.97~1.03</pitchRange>
         <grains>
           <li Class="AudioGrain_Clip">
@@ -382,12 +693,12 @@
 
   <SoundDef>
     <defName>SSR_Sound_Aviation_AIM9_Launch</defName>
-    <context>WorldOnly</context>
+    <context>Any</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <onCamera>true</onCamera>
-        <volumeRange>24~28</volumeRange>
+        <volumeRange>68~76</volumeRange>
         <pitchRange>0.97~1.03</pitchRange>
         <grains>
           <li Class="AudioGrain_Clip">
@@ -403,12 +714,12 @@
 
   <SoundDef>
     <defName>SSR_Sound_Aviation_SAM_Launch</defName>
-    <context>WorldOnly</context>
+    <context>Any</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <onCamera>true</onCamera>
-        <volumeRange>28~32</volumeRange>
+        <volumeRange>76~84</volumeRange>
         <pitchRange>0.97~1.03</pitchRange>
         <grains>
           <li Class="AudioGrain_Clip">
@@ -424,12 +735,12 @@
 
   <SoundDef>
     <defName>SSR_Sound_Aviation_MissileAirburst</defName>
-    <context>WorldOnly</context>
+    <context>Any</context>
     <maxSimultaneous>3</maxSimultaneous>
     <subSounds>
       <li>
         <onCamera>true</onCamera>
-        <volumeRange>26~30</volumeRange>
+        <volumeRange>72~82</volumeRange>
         <pitchRange>0.95~1.05</pitchRange>
         <grains>
           <li Class="AudioGrain_Clip">
@@ -445,12 +756,12 @@
 
   <SoundDef>
     <defName>SSR_Sound_Aviation_RWR_NewGuy</defName>
-    <context>WorldOnly</context>
+    <context>Any</context>
     <maxSimultaneous>1</maxSimultaneous>
     <subSounds>
       <li>
         <onCamera>true</onCamera>
-        <volumeRange>20~22</volumeRange>
+        <volumeRange>58~64</volumeRange>
         <pitchRange>1~1</pitchRange>
         <grains>
           <li Class="AudioGrain_Clip">
@@ -463,12 +774,12 @@
 
   <SoundDef>
     <defName>SSR_Sound_Aviation_RWR_Lock</defName>
-    <context>WorldOnly</context>
+    <context>Any</context>
     <maxSimultaneous>1</maxSimultaneous>
     <subSounds>
       <li>
         <onCamera>true</onCamera>
-        <volumeRange>20~23</volumeRange>
+        <volumeRange>62~68</volumeRange>
         <pitchRange>1~1</pitchRange>
         <grains>
           <li Class="AudioGrain_Clip">
@@ -481,16 +792,159 @@
 
   <SoundDef>
     <defName>SSR_Sound_Aviation_RWR_Launch</defName>
-    <context>WorldOnly</context>
+    <context>Any</context>
     <maxSimultaneous>1</maxSimultaneous>
     <subSounds>
       <li>
         <onCamera>true</onCamera>
-        <volumeRange>22~25</volumeRange>
+        <volumeRange>70~78</volumeRange>
         <pitchRange>1~1</pitchRange>
         <grains>
           <li Class="AudioGrain_Clip">
             <clipPath>Aviation/Aviation_RWR_Launch</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>SSR_Sound_Aviation_Cannon20mm_Burst</defName>
+    <context>Any</context>
+    <sustain>false</sustain>
+    <maxSimultaneous>4</maxSimultaneous>
+    <subSounds>
+      <li>
+        <onCamera>true</onCamera>
+        <volumeRange>68~76</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/Aviation_Cannon20mm_Burst</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>SSR_Sound_Aviation_Cannon25mm_Burst</defName>
+    <context>Any</context>
+    <sustain>false</sustain>
+    <maxSimultaneous>4</maxSimultaneous>
+    <subSounds>
+      <li>
+        <onCamera>true</onCamera>
+        <volumeRange>68~76</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/Aviation_Cannon25mm_Burst</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>SSR_Sound_Aviation_Seeker_Growl</defName>
+    <context>Any</context>
+    <sustain>true</sustain>
+    <maxSimultaneous>1</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.12</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <onCamera>true</onCamera>
+        <muteWhenPaused>true</muteWhenPaused>
+        <volumeRange>32~36</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <sustainAttack>0.06</sustainAttack>
+        <sustainRelease>0.10</sustainRelease>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/Aviation_Seeker_Growl</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>SSR_Sound_Aviation_Seeker_Lock</defName>
+    <context>Any</context>
+    <sustain>true</sustain>
+    <maxSimultaneous>1</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.08</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <onCamera>true</onCamera>
+        <muteWhenPaused>true</muteWhenPaused>
+        <volumeRange>36~40</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <sustainAttack>0.03</sustainAttack>
+        <sustainRelease>0.08</sustainRelease>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/Aviation_Seeker_Lock</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>SSR_Sound_Aviation_Radio_Squelch</defName>
+    <context>Any</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <onCamera>true</onCamera>
+        <volumeRange>38~44</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/Aviation_Radio_Squelch</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>SSR_Sound_Aviation_JetPassBy_Subsonic</defName>
+    <context>Any</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <onCamera>true</onCamera>
+        <volumeRange>68~76</volumeRange>
+        <pitchRange>0.96~1.04</pitchRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/Aviation_JetPassBy_Subsonic_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/Aviation_JetPassBy_Subsonic_02</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>SSR_Sound_Aviation_JetPassBy_Supersonic</defName>
+    <context>Any</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <onCamera>true</onCamera>
+        <volumeRange>76~84</volumeRange>
+        <pitchRange>0.96~1.04</pitchRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Aviation/Aviation_JetPassBy_Supersonic</clipPath>
           </li>
         </grains>
       </li>

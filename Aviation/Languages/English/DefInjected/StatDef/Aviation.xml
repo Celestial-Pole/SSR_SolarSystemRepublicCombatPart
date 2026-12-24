@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_MaxPayloadMass.label>max payload mass</SSR_MaxPayloadMass.label>
+  <SSR_MaxPayloadMass.description>Maximum combined mass of crew, cargo and loaded ordnance.</SSR_MaxPayloadMass.description>
+  <SSR_CargoCapacity.label>cargo capacity</SSR_CargoCapacity.label>
+  <SSR_CargoCapacity.description>Maximum mass of cargo and spare supplies carried in the hold.</SSR_CargoCapacity.description>
+  <SSR_EnergyPerWorldTile.label>energy per world tile</SSR_EnergyPerWorldTile.label>
+  <SSR_EnergyPerWorldTile.description>Base energy consumed per world tile at empty payload.</SSR_EnergyPerWorldTile.description>
+  <SSR_EnergyPerMapTick.label>energy per map tick</SSR_EnergyPerMapTick.label>
+  <SSR_EnergyPerMapTick.description>Base energy consumed per tick during local flight or hover.</SSR_EnergyPerMapTick.description>
+  <SSR_FullPayloadEnergyFactor.label>full payload energy factor</SSR_FullPayloadEnergyFactor.label>
+  <SSR_FullPayloadEnergyFactor.description>Energy consumption multiplier at maximum payload relative to empty flight.</SSR_FullPayloadEnergyFactor.description>
+  <SSR_EnergyConsumptionFactor.label>propulsion energy factor</SSR_EnergyConsumptionFactor.label>
+  <SSR_EnergyConsumptionFactor.description>Combined module multiplier applied to world and local energy consumption.</SSR_EnergyConsumptionFactor.description>
+  <SSR_RefitRefundRate.label>refit refund rate</SSR_RefitRefundRate.label>
+  <SSR_RefitRefundRate.description>Fraction of material cost recovered when removing an intact module at an assembly gantry.</SSR_RefitRefundRate.description>
+  <SSR_MaxStructuralG.label>max structural G-load</SSR_MaxStructuralG.label>
+  <SSR_MaxStructuralG.description>Maximum normal load factor tolerated by the airframe structure.</SSR_MaxStructuralG.description>
+  <SSR_MaxMach.label>max Mach number</SSR_MaxMach.label>
+  <SSR_MaxMach.description>Maximum flight Mach number permitted by the airframe and intake design.</SSR_MaxMach.description>
+  <SSR_MaxRollRate.label>max roll rate</SSR_MaxRollRate.label>
+  <SSR_MaxRollRate.description>Maximum roll rate around the longitudinal axis.</SSR_MaxRollRate.description>
+  <SSR_MinTurnRadius.label>minimum turn radius</SSR_MinTurnRadius.label>
+  <SSR_MinTurnRadius.description>Base minimum turn radius for local flight and approach planning.</SSR_MinTurnRadius.description>
+  <SSR_Maneuverability.label>maneuverability factor</SSR_Maneuverability.label>
+  <SSR_Maneuverability.description>Module multiplier applied to air-combat turn responsiveness.</SSR_Maneuverability.description>
+  <SSR_AircraftArmor.label>airframe armor threshold</SSR_AircraftArmor.label>
+  <SSR_AircraftArmor.description>Flat incoming damage reduction scaled by armor penetration.</SSR_AircraftArmor.description>
+  <SSR_RadarStealth.label>radar stealth</SSR_RadarStealth.label>
+  <SSR_RadarStealth.description>Reduces effective detection and lock range of enemy radars and active radar seekers.</SSR_RadarStealth.description>
+  <SSR_OpticalStealth.label>optical and IR stealth</SSR_OpticalStealth.label>
+  <SSR_OpticalStealth.description>Reduces effective acquisition range of optical sensors and infrared seekers.</SSR_OpticalStealth.description>
+  <SSR_ElectronicJamming.label>electronic jamming</SSR_ElectronicJamming.label>
+  <SSR_ElectronicJamming.description>Suppresses enemy radar range against the formation and disrupts pre-launch missile locks.</SSR_ElectronicJamming.description>
+</LanguageData>

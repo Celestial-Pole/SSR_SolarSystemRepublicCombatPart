@@ -2,7 +2,7 @@
 <Defs>
 
     <RecipeDef>
-        <defName>SSR_MakeAmmo_AIM120</defName>
+        <defName>SSR_MakeAmmo_AIM120D</defName>
         <label>制作 AIM-120D 空空导弹</label>
         <description>在机械加工台或数控机床制作一枚 AIM-120D 空空导弹。</description>
         <jobString>正在制作 AIM-120D。</jobString>
@@ -66,7 +66,7 @@
     </RecipeDef>
 
     <RecipeDef>
-        <defName>SSR_MakeAmmo_AerialBomb_HE</defName>
+        <defName>SSR_MakeAmmo_AerialBombHE</defName>
         <label>制作高爆航空炸弹</label>
         <description>在机械加工台或数控机床制作一枚高爆航空炸弹。</description>
         <jobString>正在制作高爆航空炸弹。</jobString>
@@ -93,7 +93,7 @@
             </thingDefs>
         </fixedIngredientFilter>
         <products>
-            <SSR_Ammo_AerialBomb_HE>1</SSR_Ammo_AerialBomb_HE>
+            <SSR_Ammo_AerialBombHE>1</SSR_Ammo_AerialBombHE>
         </products>
     </RecipeDef>
 
@@ -158,6 +158,70 @@
         </fixedIngredientFilter>
         <products>
             <SSR_Ammo_Standoff>1</SSR_Ammo_Standoff>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef>
+        <defName>SSR_MakeAmmo_Cannon20mm</defName>
+        <label>制作 20 毫米航炮弹组 ×10</label>
+        <description>在机械加工台或数控机床制作 10 组 20 毫米航炮弹，共 100 发。</description>
+        <jobString>正在制作 20 毫米航炮弹组。</jobString>
+        <workAmount>800</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <workSkill>Crafting</workSkill>
+        <recipeUsers>
+            <li>TableMachining</li>
+            <li>SSR_Building_NumericalControlledMachineTool</li>
+        </recipeUsers>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>12</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <SSR_Ammo_Cannon20mm>10</SSR_Ammo_Cannon20mm>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef>
+        <defName>SSR_MakeAmmo_Cannon25mm</defName>
+        <label>制作 25 毫米航炮弹组 ×6</label>
+        <description>在机械加工台或数控机床制作 6 组 25 毫米航炮弹，共 36 发。</description>
+        <jobString>正在制作 25 毫米航炮弹组。</jobString>
+        <workAmount>700</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <workSkill>Crafting</workSkill>
+        <recipeUsers>
+            <li>TableMachining</li>
+            <li>SSR_Building_NumericalControlledMachineTool</li>
+        </recipeUsers>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>10</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <SSR_Ammo_Cannon25mm>6</SSR_Ammo_Cannon25mm>
         </products>
     </RecipeDef>
 

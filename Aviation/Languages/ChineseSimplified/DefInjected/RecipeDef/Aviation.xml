@@ -1,18 +1,24 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <SSR_MakeAmmo_AIM120.label>制作 AIM-120D 空空导弹</SSR_MakeAmmo_AIM120.label>
-  <SSR_MakeAmmo_AIM120.description>在机械加工台或数控机床制作一枚 AIM-120D 空空导弹。</SSR_MakeAmmo_AIM120.description>
-  <SSR_MakeAmmo_AIM120.jobString>正在制作 AIM-120D。</SSR_MakeAmmo_AIM120.jobString>
-  <SSR_MakeAmmo_AerialBomb_HE.label>制作高爆航空炸弹</SSR_MakeAmmo_AerialBomb_HE.label>
-  <SSR_MakeAmmo_AerialBomb_HE.description>在机械加工台或数控机床制作一枚高爆航空炸弹。</SSR_MakeAmmo_AerialBomb_HE.description>
-  <SSR_MakeAmmo_AerialBomb_HE.jobString>正在制作高爆航空炸弹。</SSR_MakeAmmo_AerialBomb_HE.jobString>
+  <SSR_MakeAmmo_AIM120D.label>制作 AIM-120D 空空导弹</SSR_MakeAmmo_AIM120D.label>
+  <SSR_MakeAmmo_AIM120D.description>在机械加工台或数控机床制作一枚 AIM-120D 空空导弹。</SSR_MakeAmmo_AIM120D.description>
+  <SSR_MakeAmmo_AIM120D.jobString>正在制作 AIM-120D。</SSR_MakeAmmo_AIM120D.jobString>
+  <SSR_MakeAmmo_AerialBombHE.label>制作高爆航空炸弹</SSR_MakeAmmo_AerialBombHE.label>
+  <SSR_MakeAmmo_AerialBombHE.description>在机械加工台或数控机床制作一枚高爆航空炸弹。</SSR_MakeAmmo_AerialBombHE.description>
+  <SSR_MakeAmmo_AerialBombHE.jobString>正在制作高爆航空炸弹。</SSR_MakeAmmo_AerialBombHE.jobString>
   <SSR_SmeltAircraftWreck.label>熔炼飞行器残骸</SSR_SmeltAircraftWreck.label>
   <SSR_SmeltAircraftWreck.description>从一块飞行器残骸中提取钢铁和可用的零部件。</SSR_SmeltAircraftWreck.description>
   <SSR_SmeltAircraftWreck.jobString>正在熔炼飞行器残骸。</SSR_SmeltAircraftWreck.jobString>
-    <SSR_MakeAmmo_Standoff.label>制作防区外对地导弹</SSR_MakeAmmo_Standoff.label>
-    <SSR_MakeAmmo_Standoff.description>在机械加工台或数控机床制作一枚防区外对地导弹。</SSR_MakeAmmo_Standoff.description>
-    <SSR_MakeAmmo_Standoff.jobString>正在制作防区外对地导弹。</SSR_MakeAmmo_Standoff.jobString>
+  <SSR_MakeAmmo_Standoff.label>制作防区外对地导弹</SSR_MakeAmmo_Standoff.label>
+  <SSR_MakeAmmo_Standoff.description>在机械加工台或数控机床制作一枚防区外对地导弹。</SSR_MakeAmmo_Standoff.description>
+  <SSR_MakeAmmo_Standoff.jobString>正在制作防区外对地导弹。</SSR_MakeAmmo_Standoff.jobString>
   <SSR_MakeAmmo_AIM9M.label>制作 AIM-9M 红外格斗导弹</SSR_MakeAmmo_AIM9M.label>
   <SSR_MakeAmmo_AIM9M.description>在机械加工台或数控机床制作一枚 AIM-9M 红外格斗导弹。</SSR_MakeAmmo_AIM9M.description>
   <SSR_MakeAmmo_AIM9M.jobString>正在制作 AIM-9M。</SSR_MakeAmmo_AIM9M.jobString>
+  <SSR_MakeAmmo_Cannon20mm.label>制作 20 毫米航炮弹组 ×10</SSR_MakeAmmo_Cannon20mm.label>
+  <SSR_MakeAmmo_Cannon20mm.description>在机械加工台或数控机床制作 10 组 20 毫米航炮弹，共 100 发。</SSR_MakeAmmo_Cannon20mm.description>
+  <SSR_MakeAmmo_Cannon20mm.jobString>正在制作 20 毫米航炮弹组。</SSR_MakeAmmo_Cannon20mm.jobString>
+  <SSR_MakeAmmo_Cannon25mm.label>制作 25 毫米航炮弹组 ×6</SSR_MakeAmmo_Cannon25mm.label>
+  <SSR_MakeAmmo_Cannon25mm.description>在机械加工台或数控机床制作 6 组 25 毫米航炮弹，共 36 发。</SSR_MakeAmmo_Cannon25mm.description>
+  <SSR_MakeAmmo_Cannon25mm.jobString>正在制作 25 毫米航炮弹组。</SSR_MakeAmmo_Cannon25mm.jobString>
 </LanguageData>
