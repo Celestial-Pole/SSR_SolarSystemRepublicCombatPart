@@ -38,7 +38,7 @@
 	<ThingDef ParentName="SSR_SecondaryTurretGun">
 		<defName>SSR_TurretGun_ActiveProtection</defName>
 		<label>主动防御系统</label>
-		<description>仅拦截敌方爆炸投射物。同一枚来弹只会引发一次主动防御射击。</description>
+		<description>每枚敌方爆炸投射物最多触发一次拦截。命中时，爆点半径 3.5 格内的其他敌方爆炸投射物也会在空中爆开，不会伤及地面单位或建筑。</description>
 		<verbs>
 			<li>
 				<verbClass>SSR.Combat.Offscreen.Verb_ActiveProtection</verbClass>
