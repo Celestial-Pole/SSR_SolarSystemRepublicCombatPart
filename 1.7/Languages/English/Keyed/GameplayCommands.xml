@@ -20,6 +20,15 @@
   <SSRCP_HoldProtectionDesc>Stop intercepting incoming explosive projectiles. Other weapons are unaffected.</SSRCP_HoldProtectionDesc>
   <SSRCP_HoldMissile>Hold missiles</SSRCP_HoldMissile>
   <SSRCP_HoldMissileDesc>Stop launching guided interceptors. The launch tubes continue reloading and the close-in gun can still fire.</SSRCP_HoldMissileDesc>
+  <SSRCP_ForceStation>Aim station</SSRCP_ForceStation>
+  <SSRCP_ForceStationDesc>Order the remote weapon station to keep firing at a ground target or location. The main gun keeps its own target.</SSRCP_ForceStationDesc>
+  <SSRCP_ForceMissile>Aim missiles</SSRCP_ForceMissile>
+  <SSRCP_ForceMissileDesc>Designate a target for the guided missiles. The launcher takes priority on the shared turntable while aiming. The close-in gun keeps its target.</SSRCP_ForceMissileDesc>
+  <SSRCP_ForceProtection>Intercept</SSRCP_ForceProtection>
+  <SSRCP_ForceProtectionDesc>Click an incoming hostile explosive projectile to prioritize it. Only one interceptor will launch at each projectile.</SSRCP_ForceProtectionDesc>
+  <SSRCP_CancelSecondary>Cancel {0}</SSRCP_CancelSecondary>
+  <SSRCP_InvalidSecondaryTarget>Choose a valid target within this weapon’s range, line of sight and aiming limits.</SSRCP_InvalidSecondaryTarget>
+  <SSRCP_InvalidProtectionTarget>Choose an incoming hostile explosive projectile in range that has no interceptor assigned.</SSRCP_InvalidProtectionTarget>
 
   <SSRCP_Libs.FireAtPods>fire at pods</SSRCP_Libs.FireAtPods>
   <SSRCP_Libs.FireAtPodsDesc>fire at pods</SSRCP_Libs.FireAtPodsDesc>

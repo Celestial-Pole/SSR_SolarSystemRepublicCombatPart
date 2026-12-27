@@ -1250,12 +1250,15 @@
 					<li>
 						<turretGunDef>SSR_TurretGun_ActiveProtection</turretGunDef>
 						<turretBurstWarmupTime>0</turretBurstWarmupTime>
-						<turretBurstCooldownTime>0.15</turretBurstCooldownTime>
+						<turretBurstCooldownTime>0.1</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldProtection</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldProtectionDesc</holdFireDesc>
+						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceProtection</forceAttackLabel>
+						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceProtectionDesc</forceAttackDesc>
+						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
 						<holdFireIcon>UI/DesignationInnerCategory/Security</holdFireIcon>
 						<ammoCapacity>8</ammoCapacity>
-						<reloadTicks>600</reloadTicks>
+						<reloadTicks>150</reloadTicks>
 						<!--左右发射器独立索敌，优先交替开火，共用弹匣和射击间隔。-->
 						<barrels>
 							<li>
@@ -1559,7 +1562,7 @@
 				<idleYaw>0</idleYaw>
 				<idlePitch>0</idlePitch>
 				<targeting>SSR_TurretTargeting_CombinedAirDefense</targeting>
-				<!-- 主武器和每个副武器分别配置停火按钮。holdFireLabel 和 holdFireDesc 可填原文或翻译键，holdFireIcon 填相对 Textures 的无后缀路径。 -->
+				<!--停火和强制攻击按钮的 Label、Desc 可填原文或翻译键，Icon 填相对 Textures 的无后缀路径。-->
 				<mainWeapon>
 					<holdFireLabel>SSRCP_HoldCIWS</holdFireLabel>
 					<holdFireDesc>SSRCP_HoldCIWSDesc</holdFireDesc>
@@ -1572,6 +1575,9 @@
 						<turretBurstCooldownTime>0.5</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldMissile</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldMissileDesc</holdFireDesc>
+						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceMissile</forceAttackLabel>
+						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceMissileDesc</forceAttackDesc>
+						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
 						<holdFireIcon>Things/Projectile/Missile</holdFireIcon>
 						<ammoCapacity>8</ammoCapacity>
 						<reloadTicks>600</reloadTicks>
@@ -1929,6 +1935,9 @@
 						<turretBurstCooldownTime>1</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldStation</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldStationDesc</holdFireDesc>
+						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceStation</forceAttackLabel>
+						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceStationDesc</forceAttackDesc>
+						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
 						<holdFireIcon>Things/Building/Security/SentryGun/SentryGun_MenuIcon_Isometric</holdFireIcon>
 						<ammoCapacity>120</ammoCapacity>
 						<reloadTicks>300</reloadTicks>
@@ -1949,12 +1958,15 @@
 					<li>
 						<turretGunDef>SSR_TurretGun_ActiveProtection</turretGunDef>
 						<turretBurstWarmupTime>0</turretBurstWarmupTime>
-						<turretBurstCooldownTime>0.15</turretBurstCooldownTime>
+						<turretBurstCooldownTime>0.1</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldProtection</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldProtectionDesc</holdFireDesc>
+						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceProtection</forceAttackLabel>
+						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceProtectionDesc</forceAttackDesc>
+						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
 						<holdFireIcon>UI/DesignationInnerCategory/Security</holdFireIcon>
 						<ammoCapacity>8</ammoCapacity>
-						<reloadTicks>600</reloadTicks>
+						<reloadTicks>150</reloadTicks>
 						<barrels>
 							<li>
 								<targeting>SSR_TurretTargeting_ActiveProtection</targeting>
@@ -2221,6 +2233,9 @@
 						<turretBurstCooldownTime>1</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldStation</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldStationDesc</holdFireDesc>
+						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceStation</forceAttackLabel>
+						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceStationDesc</forceAttackDesc>
+						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
 						<holdFireIcon>Things/Building/Security/SentryGun/SentryGun_MenuIcon_Isometric</holdFireIcon>
 						<ammoCapacity>120</ammoCapacity>
 						<reloadTicks>300</reloadTicks>
@@ -2241,12 +2256,15 @@
 					<li>
 						<turretGunDef>SSR_TurretGun_ActiveProtection</turretGunDef>
 						<turretBurstWarmupTime>0</turretBurstWarmupTime>
-						<turretBurstCooldownTime>0.15</turretBurstCooldownTime>
+						<turretBurstCooldownTime>0.1</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldProtection</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldProtectionDesc</holdFireDesc>
+						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceProtection</forceAttackLabel>
+						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceProtectionDesc</forceAttackDesc>
+						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
 						<holdFireIcon>UI/DesignationInnerCategory/Security</holdFireIcon>
 						<ammoCapacity>8</ammoCapacity>
-						<reloadTicks>600</reloadTicks>
+						<reloadTicks>150</reloadTicks>
 						<barrels>
 							<li>
 								<targeting>SSR_TurretTargeting_ActiveProtection</targeting>

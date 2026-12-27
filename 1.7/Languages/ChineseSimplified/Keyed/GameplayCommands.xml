@@ -20,6 +20,15 @@
   <SSRCP_HoldProtectionDesc>停止拦截敌方爆炸投射物，不影响其他武器。</SSRCP_HoldProtectionDesc>
   <SSRCP_HoldMissile>拦截弹停火</SSRCP_HoldMissile>
   <SSRCP_HoldMissileDesc>暂停发射制导拦截弹。各发射筒继续装填，近防炮仍可射击。</SSRCP_HoldMissileDesc>
+  <SSRCP_ForceStation>武器站强攻</SSRCP_ForceStation>
+  <SSRCP_ForceStationDesc>指定遥控武器站持续攻击的地面目标或位置，不改变主炮的目标。</SSRCP_ForceStationDesc>
+  <SSRCP_ForceMissile>导弹强攻</SSRCP_ForceMissile>
+  <SSRCP_ForceMissileDesc>指定防空导弹持续攻击的目标。瞄准时优先使用共用转盘，近防炮保留原目标。</SSRCP_ForceMissileDesc>
+  <SSRCP_ForceProtection>手动拦截</SSRCP_ForceProtection>
+  <SSRCP_ForceProtectionDesc>点击飞行中的敌方爆炸投射物，优先拦截该来弹。每枚来弹只发射一枚拦截弹。</SSRCP_ForceProtectionDesc>
+  <SSRCP_CancelSecondary>取消{0}</SSRCP_CancelSecondary>
+  <SSRCP_InvalidSecondaryTarget>请选择副武器射程、视线和瞄准范围内的有效目标。</SSRCP_InvalidSecondaryTarget>
+  <SSRCP_InvalidProtectionTarget>请选择射程内尚未被拦截弹锁定的敌方爆炸投射物。</SSRCP_InvalidProtectionTarget>
 
   <SSRCP_Libs.FireAtPods>攻击空投仓</SSRCP_Libs.FireAtPods>
   <SSRCP_Libs.FireAtPodsDesc>攻击空投仓</SSRCP_Libs.FireAtPodsDesc>
