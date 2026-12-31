@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <SSR_TurretGun_RemoteStation.label>remote weapon station</SSR_TurretGun_RemoteStation.label>
-  <SSR_TurretGun_RemoteStation.description>A short-range machine gun that tracks ground targets independently.</SSR_TurretGun_RemoteStation.description>
+  <SSR_TurretGun_RemoteStation.description>Fires the electromagnetic sentry gun’s penetrating rounds at a ground target or location independently of the main gun.</SSR_TurretGun_RemoteStation.description>
   <SSR_TurretGun_ActiveProtection.label>active protection system</SSR_TurretGun_ActiveProtection.label>
-  <SSR_TurretGun_ActiveProtection.description>Fires at most one interceptor at each incoming hostile explosive projectile. On impact, other hostile explosive projectiles within 3.5 tiles also burst in midair without harming units or buildings on the ground.</SSR_TurretGun_ActiveProtection.description>
+  <SSR_TurretGun_ActiveProtection.description>Automatically intercepts each incoming hostile explosive projectile once, clearing other hostile explosives within 3.5 tiles without damaging the ground. Manually targeting a pawn, building or tile causes a ground explosion.</SSR_TurretGun_ActiveProtection.description>
   <SSR_Projectile_ActiveInterceptor.label>active protection round</SSR_Projectile_ActiveInterceptor.label>
   <SSR_TurretGun_DefenseMissile.label>interceptor missiles</SSR_TurretGun_DefenseMissile.label>
-  <SSR_TurretGun_DefenseMissile.description>Tube-launched guided missiles for the combined air defense system. Each tube reloads independently.</SSR_TurretGun_DefenseMissile.description>
+  <SSR_TurretGun_DefenseMissile.description>Tube-launched guided missiles that intercept air targets or lock onto pawns, buildings and ground tiles. Each tube reloads independently.</SSR_TurretGun_DefenseMissile.description>
 </LanguageData>

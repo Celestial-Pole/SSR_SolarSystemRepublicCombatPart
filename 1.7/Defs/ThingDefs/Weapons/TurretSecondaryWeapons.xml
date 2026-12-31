@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<!--副武器和主炮使用相同的枪械定义。弹匣及装填时间在各建筑的 secondaryWeapons 中配置。-->
+	<!--targetParams 控制手动点选的地格、角色和建筑。按钮、弹匣及装填时间见各建筑的 secondaryWeapons。-->
 	<ThingDef ParentName="BaseWeaponTurret" Name="SSR_SecondaryTurretGun" Abstract="True">
 		<graphicData>
 			<texPath>Things/Building/Security/TurretMini_Top</texPath>
@@ -19,17 +19,23 @@
 	<ThingDef ParentName="SSR_SecondaryTurretGun">
 		<defName>SSR_TurretGun_RemoteStation</defName>
 		<label>遥控武器站</label>
-		<description>独立瞄准地面敌人的近程机枪。</description>
+		<description>使用电磁哨戒机枪穿透弹，可独立指定地面目标或位置。</description>
 		<verbs>
 			<li>
 				<verbClass>Verb_Shoot</verbClass>
 				<hasStandardCommand>true</hasStandardCommand>
-				<defaultProjectile>SSR_Projectile_SentryGun</defaultProjectile>
+				<!--两种遥控武器站共用电磁哨戒机枪的弹丸、穿透和曳光配置。-->
+				<defaultProjectile>SSR_Projectile_Electromagnetic_SentryGun</defaultProjectile>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+					<canTargetPawns>true</canTargetPawns>
+					<canTargetBuildings>true</canTargetBuildings>
+				</targetParams>
 				<range>38.9</range>
 				<warmupTime>0</warmupTime>
 				<burstShotCount>12</burstShotCount>
 				<ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-				<soundCastTail>GunTail_Light</soundCastTail>
+				<soundCastTail>GunTail_Medium</soundCastTail>
 				<muzzleFlashScale>0</muzzleFlashScale>
 			</li>
 		</verbs>
@@ -38,12 +44,19 @@
 	<ThingDef ParentName="SSR_SecondaryTurretGun">
 		<defName>SSR_TurretGun_ActiveProtection</defName>
 		<label>主动防御系统</label>
-		<description>每枚敌方爆炸投射物最多触发一次拦截。命中时，爆点半径 3.5 格内的其他敌方爆炸投射物也会在空中爆开，不会伤及地面单位或建筑。</description>
+		<description>自动拦截敌方爆炸投射物，每枚来弹只拦截一次。空中拦截会清除爆点 3.5 格内的其他敌方爆炸投射物，不伤及地面。手动指定角色、建筑或地格时，防御弹会对地爆炸。</description>
 		<verbs>
 			<li>
 				<verbClass>SSR.Combat.Offscreen.Verb_ActiveProtection</verbClass>
 				<hasStandardCommand>true</hasStandardCommand>
 				<defaultProjectile>SSR_Projectile_ActiveInterceptor</defaultProjectile>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+					<canTargetPawns>true</canTargetPawns>
+					<canTargetBuildings>true</canTargetBuildings>
+				</targetParams>
+				<!--原版要求爆炸弹丸设正偏移半径，主动防御按锁定目标制导，不使用随机偏移。-->
+				<forcedMissRadius>0.1</forcedMissRadius>
 				<range>24</range>
 				<warmupTime>0</warmupTime>
 				<burstShotCount>1</burstShotCount>
@@ -63,8 +76,11 @@
 			<drawSize>(0.45,0.27)</drawSize>
 		</graphicData>
 		<projectile>
-			<damageDef>Bullet</damageDef>
-			<damageAmountBase>0</damageAmountBase>
+			<!--仅手动对地时使用此伤害和爆炸半径，空中拦截仍只清除敌方来弹。-->
+			<damageDef>Bomb</damageDef>
+			<damageAmountBase>30</damageAmountBase>
+			<explosionRadius>1.5</explosionRadius>
+			<soundExplode>Explosion_Rocket</soundExplode>
 			<arcHeightFactor>0</arcHeightFactor>
 			<speed>350</speed>
 		</projectile>
@@ -73,12 +89,17 @@
 	<ThingDef ParentName="SSR_SecondaryTurretGun">
 		<defName>SSR_TurretGun_DefenseMissile</defName>
 		<label>防空拦截弹</label>
-		<description>弹炮结合防空系统的筒射制导导弹，各发射筒独立装填。</description>
+		<description>弹炮结合防空系统的筒射制导导弹。可拦截空中目标，也可锁定角色、建筑或地格。各发射筒独立装填。</description>
 		<verbs>
 			<li>
 				<verbClass>SSR.Combat.Offscreen.Verb_DefenseMissile</verbClass>
 				<hasStandardCommand>true</hasStandardCommand>
 				<defaultProjectile>SSR_Projectile_GuidedDefenseMissile</defaultProjectile>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+					<canTargetPawns>true</canTargetPawns>
+					<canTargetBuildings>true</canTargetBuildings>
+				</targetParams>
 				<!--原版要求爆炸弹丸配置正数偏移半径，制导发射器不使用随机散布。-->
 				<forcedMissRadius>0.1</forcedMissRadius>
 				<range>65</range>

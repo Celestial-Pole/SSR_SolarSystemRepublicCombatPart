@@ -17,18 +17,19 @@
   <SSRCP_HoldStation>Hold station fire</SSRCP_HoldStation>
   <SSRCP_HoldStationDesc>Stop the remote weapon station from engaging ground targets. The main gun and active protection remain available.</SSRCP_HoldStationDesc>
   <SSRCP_HoldProtection>Hold protection</SSRCP_HoldProtection>
-  <SSRCP_HoldProtectionDesc>Stop intercepting incoming explosive projectiles. Other weapons are unaffected.</SSRCP_HoldProtectionDesc>
+  <SSRCP_HoldProtectionDesc>Stop firing active protection rounds at incoming projectiles and ground targets. Other weapons can still fire.</SSRCP_HoldProtectionDesc>
   <SSRCP_HoldMissile>Hold missiles</SSRCP_HoldMissile>
   <SSRCP_HoldMissileDesc>Stop launching guided interceptors. The launch tubes continue reloading and the close-in gun can still fire.</SSRCP_HoldMissileDesc>
-  <SSRCP_ForceStation>Aim station</SSRCP_ForceStation>
+  <SSRCP_ForceStation>Force station fire</SSRCP_ForceStation>
   <SSRCP_ForceStationDesc>Order the remote weapon station to keep firing at a ground target or location. The main gun keeps its own target.</SSRCP_ForceStationDesc>
-  <SSRCP_ForceMissile>Aim missiles</SSRCP_ForceMissile>
-  <SSRCP_ForceMissileDesc>Designate a target for the guided missiles. The launcher takes priority on the shared turntable while aiming. The close-in gun keeps its target.</SSRCP_ForceMissileDesc>
-  <SSRCP_ForceProtection>Intercept</SSRCP_ForceProtection>
-  <SSRCP_ForceProtectionDesc>Click a hostile explosive projectile in flight to prioritize it. The interceptor also clears other hostile explosive projectiles within 3.5 tiles of the impact point.</SSRCP_ForceProtectionDesc>
+  <SSRCP_ForceMissile>Force missile fire</SSRCP_ForceMissile>
+  <SSRCP_ForceMissileDesc>Track an airborne target or pawn, or keep firing at a building or ground tile. The launcher takes priority on the shared turntable while aiming. The close-in gun keeps its target.</SSRCP_ForceMissileDesc>
+  <SSRCP_ForceProtection>Force APS fire</SSRCP_ForceProtection>
+  <SSRCP_ForceProtectionDesc>Intercept an incoming hostile projectile and clear other hostile explosives within 3.5 tiles. Select a pawn to track it, or a building or ground tile to keep firing there. Ground blasts can hurt allies.</SSRCP_ForceProtectionDesc>
   <SSRCP_CancelSecondary>Cancel {0}</SSRCP_CancelSecondary>
+  <SSRCP_CancelSecondaryDesc>Cancel the current order and resume automatic targeting for this weapon.</SSRCP_CancelSecondaryDesc>
   <SSRCP_InvalidSecondaryTarget>Choose a valid target within this weapon’s range, line of sight and aiming limits.</SSRCP_InvalidSecondaryTarget>
-  <SSRCP_InvalidProtectionTarget>Choose an incoming hostile explosive projectile in range that has no interceptor assigned.</SSRCP_InvalidProtectionTarget>
+  <SSRCP_InvalidProtectionTarget>Choose an incoming hostile explosive in range, or a visible pawn, building or ground tile within range.</SSRCP_InvalidProtectionTarget>
 
   <SSRCP_Libs.FireAtPods>fire at pods</SSRCP_Libs.FireAtPods>
   <SSRCP_Libs.FireAtPodsDesc>fire at pods</SSRCP_Libs.FireAtPodsDesc>

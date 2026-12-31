@@ -25,6 +25,7 @@
 	<SSR.Combat.Offscreen.TurretTargetingDef ParentName="SSR_TurretTargeting_Base">
 		<defName>SSR_TurretTargeting_CombinedAirDefense</defName>
 		<label>弹炮结合防空武器系统目标策略</label>
+		<targetGround>true</targetGround>
 		<targetOverheadProjectiles>true</targetOverheadProjectiles>
 		<targetSkyfallers>true</targetSkyfallers>
 		<targetSpatialTargets>true</targetSpatialTargets>
@@ -743,6 +744,7 @@
 	
 	<ThingDef ParentName="BaseBullet">
 		<defName>SSR_Projectile_Electromagnetic_SentryGun</defName>
+		<!--电磁哨戒机枪与两种遥控武器站共用此弹的伤害、穿透和特效。-->
 		<label>电磁哨戒机枪弹</label>
 		<graphicData>
 			<texPath>Things/Projectile/Electromagnetic_AR_rt</texPath>
@@ -757,13 +759,14 @@
 		</projectile>
 		<modExtensions>
 			<li Class="HJ_SSR.Weapons.ModExtension_PenetratingProjectile">
-				<!-- 穿透造成的伤害系数 即 Damage = 基础伤害 * 0.75 -->
+				<!--穿透伤害为基础伤害乘以下方倍率，结果取整。-->
 				<overpenDamageMulti>0.75</overpenDamageMulti>
 
 				<!-- 子弹终止时的伤害系数 即 Damage = 基础伤害 * 1 -->
 				<stopperDamageMulti>1.0</stopperDamageMulti>
 
-				<!-- 穿透伤害下限百分比 (至少为原伤害的 20%) -->
+				<!--每次有效命中扣除固定穿透力，穿透力最低保留初始值的指定比例。-->
+				<hitPenetrationCost>0.05</hitPenetrationCost>
 				<PenetrationFloorPercentage>0.2</PenetrationFloorPercentage>
 
 				<!-- 穿透潜力倍率  初始穿透力 = 基础穿透力 * 1.0 -->
@@ -796,7 +799,7 @@
 				<!-- 开启后停用 穿透后偏移角度、目标搜索内容，默认弹道为射线无偏转 -->
 				<straightPassThrough>true</straightPassThrough>
 
-				<!-- 可穿透物体的计数 ，正数为穿透计数停止，负数为已穿透伤害衰减至0为停止条件-->
+				<!--机枪弹达到此命中数时结束曳光，弹道仍按射程推进。-->
 				<maxPenetratingCount>3</maxPenetratingCount>
 			</li>
 			<li Class="SSR.Combat.Offscreen.MachineGunVisualSettings">
@@ -1241,7 +1244,10 @@
 				<idleYaw>0</idleYaw>
 				<idlePitch>0</idlePitch>
 				<targeting>SSR_TurretTargeting_Autocannon</targeting>
+				<!--allowManualTarget 是整座炮塔的总开关。mainWeapon 和每个副武器可分别配置强攻与取消按钮。-->
+				<!--showForceAttackGizmo 关闭时保留自动索敌和停火。Label、Desc 可填原文或翻译键，Icon 为 Textures 下的无后缀路径。-->
 				<mainWeapon>
+					<showForceAttackGizmo>true</showForceAttackGizmo>
 					<holdFireLabel>SSRCP_HoldAutocannon</holdFireLabel>
 					<holdFireDesc>SSRCP_HoldAutocannonDesc</holdFireDesc>
 					<holdFireIcon>UI/Commands/HoldFire</holdFireIcon>
@@ -1253,9 +1259,13 @@
 						<turretBurstCooldownTime>0.1</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldProtection</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldProtectionDesc</holdFireDesc>
-						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceProtection</forceAttackLabel>
-						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceProtectionDesc</forceAttackDesc>
-						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
+						<showForceAttackGizmo>true</showForceAttackGizmo>
+						<forceAttackLabel>SSRCP_ForceProtection</forceAttackLabel>
+						<forceAttackDesc>SSRCP_ForceProtectionDesc</forceAttackDesc>
+						<forceAttackIcon>UI/Commands/Attack</forceAttackIcon>
+						<cancelForceAttackLabel>SSRCP_CancelSecondary</cancelForceAttackLabel>
+						<cancelForceAttackDesc>SSRCP_CancelSecondaryDesc</cancelForceAttackDesc>
+						<cancelForceAttackIcon>UI/Commands/Halt</cancelForceAttackIcon>
 						<holdFireIcon>UI/DesignationInnerCategory/Security</holdFireIcon>
 						<ammoCapacity>8</ammoCapacity>
 						<reloadTicks>150</reloadTicks>
@@ -1564,6 +1574,7 @@
 				<targeting>SSR_TurretTargeting_CombinedAirDefense</targeting>
 				<!--停火和强制攻击按钮的 Label、Desc 可填原文或翻译键，Icon 填相对 Textures 的无后缀路径。-->
 				<mainWeapon>
+					<showForceAttackGizmo>true</showForceAttackGizmo>
 					<holdFireLabel>SSRCP_HoldCIWS</holdFireLabel>
 					<holdFireDesc>SSRCP_HoldCIWSDesc</holdFireDesc>
 					<holdFireIcon>UI/Commands/HoldFire</holdFireIcon>
@@ -1575,9 +1586,13 @@
 						<turretBurstCooldownTime>0.5</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldMissile</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldMissileDesc</holdFireDesc>
-						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceMissile</forceAttackLabel>
-						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceMissileDesc</forceAttackDesc>
-						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
+						<showForceAttackGizmo>true</showForceAttackGizmo>
+						<forceAttackLabel>SSRCP_ForceMissile</forceAttackLabel>
+						<forceAttackDesc>SSRCP_ForceMissileDesc</forceAttackDesc>
+						<forceAttackIcon>UI/Commands/Attack</forceAttackIcon>
+						<cancelForceAttackLabel>SSRCP_CancelSecondary</cancelForceAttackLabel>
+						<cancelForceAttackDesc>SSRCP_CancelSecondaryDesc</cancelForceAttackDesc>
+						<cancelForceAttackIcon>UI/Commands/Halt</cancelForceAttackIcon>
 						<holdFireIcon>Things/Projectile/Missile</holdFireIcon>
 						<ammoCapacity>8</ammoCapacity>
 						<reloadTicks>600</reloadTicks>
@@ -1794,6 +1809,7 @@
 
 	<ThingDef ParentName="BaseBullet">
 		<defName>SSR_Projectile_GuidedDefenseMissile</defName>
+		<!--地面爆炸与对空伤害共用此处的伤害和爆炸半径，制导速度、转速和引信距离见建筑的 CombinedAirDefenseSettings。-->
 		<label>筒射制导防空导弹</label>
 		<thingClass>SSR.Combat.Offscreen.Projectile_GuidedDefenseMissile</thingClass>
 		<soundSpawned>SSR_Sound_T1Anti-tankRocketLauncher</soundSpawned>
@@ -1922,6 +1938,7 @@
                 <idlePitch>0</idlePitch>
                 <targeting>SSR_TurretTargeting_Railgun</targeting>
 				<mainWeapon>
+					<showForceAttackGizmo>true</showForceAttackGizmo>
 					<holdFireLabel>SSRCP_HoldRailgun</holdFireLabel>
 					<holdFireDesc>SSRCP_HoldRailgunDesc</holdFireDesc>
 					<holdFireIcon>UI/Commands/HoldFire</holdFireIcon>
@@ -1935,10 +1952,14 @@
 						<turretBurstCooldownTime>1</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldStation</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldStationDesc</holdFireDesc>
-						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceStation</forceAttackLabel>
-						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceStationDesc</forceAttackDesc>
-						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
-						<holdFireIcon>Things/Building/Security/SentryGun/SentryGun_MenuIcon_Isometric</holdFireIcon>
+						<showForceAttackGizmo>true</showForceAttackGizmo>
+						<forceAttackLabel>SSRCP_ForceStation</forceAttackLabel>
+						<forceAttackDesc>SSRCP_ForceStationDesc</forceAttackDesc>
+						<forceAttackIcon>UI/Commands/Attack</forceAttackIcon>
+						<cancelForceAttackLabel>SSRCP_CancelSecondary</cancelForceAttackLabel>
+						<cancelForceAttackDesc>SSRCP_CancelSecondaryDesc</cancelForceAttackDesc>
+						<cancelForceAttackIcon>UI/Commands/Halt</cancelForceAttackIcon>
+						<holdFireIcon>Things/Building/Security/ElectromagneticSentryGun/ElectromagneticSentryGun_MenuIcon_Isometric</holdFireIcon>
 						<ammoCapacity>120</ammoCapacity>
 						<reloadTicks>300</reloadTicks>
 						<barrels>
@@ -1948,6 +1969,7 @@
 								<yawPath>Root/Yaw/WeaponYaw</yawPath>
 								<pitchPath>Root/Yaw/WeaponYaw/WeaponPitch</pitchPath>
 								<shootingOrigine>Root/Yaw/WeaponYaw/WeaponPitch/WeaponFirePoint</shootingOrigine>
+								<shootingSoundDef>SSR_Sound_Electromagnetic_CIWS</shootingSoundDef>
 								<pitchRotationAixe>(-1,0,0)</pitchRotationAixe>
 								<pitchRotationRange>(330,70)</pitchRotationRange>
 								<yawRotationSpeed>240</yawRotationSpeed>
@@ -1961,9 +1983,13 @@
 						<turretBurstCooldownTime>0.1</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldProtection</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldProtectionDesc</holdFireDesc>
-						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceProtection</forceAttackLabel>
-						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceProtectionDesc</forceAttackDesc>
-						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
+						<showForceAttackGizmo>true</showForceAttackGizmo>
+						<forceAttackLabel>SSRCP_ForceProtection</forceAttackLabel>
+						<forceAttackDesc>SSRCP_ForceProtectionDesc</forceAttackDesc>
+						<forceAttackIcon>UI/Commands/Attack</forceAttackIcon>
+						<cancelForceAttackLabel>SSRCP_CancelSecondary</cancelForceAttackLabel>
+						<cancelForceAttackDesc>SSRCP_CancelSecondaryDesc</cancelForceAttackDesc>
+						<cancelForceAttackIcon>UI/Commands/Halt</cancelForceAttackIcon>
 						<holdFireIcon>UI/DesignationInnerCategory/Security</holdFireIcon>
 						<ammoCapacity>8</ammoCapacity>
 						<reloadTicks>150</reloadTicks>
@@ -2065,13 +2091,14 @@
 				<prefabPath>Assets/SSR/Railguns/Game/RailgunShell145.prefab</prefabPath>
 			</li>
 			<li Class="HJ_SSR.Weapons.ModExtension_PenetratingProjectile">
-				<!-- 穿透造成的伤害系数 即 Damage = 基础伤害 * 0.5 -->
+				<!--穿透伤害倍率。-->
 				<overpenDamageMulti>0.85</overpenDamageMulti>
 
 				<!-- 子弹终止时的伤害系数 即 Damage = 基础伤害 * 1 -->
 				<stopperDamageMulti>1.0</stopperDamageMulti>
 
-				<!-- 穿透伤害下限百分比 (至少为原伤害的 20%) -->
+				<!--每次有效命中扣除固定穿透力，降至初始值的指定比例时停弹。-->
+				<hitPenetrationCost>0.05</hitPenetrationCost>
 				<PenetrationFloorPercentage>0.2</PenetrationFloorPercentage>
 
 				<!-- 穿透潜力倍率  初始穿透力 = 基础穿透力 * 1.0 -->
@@ -2220,6 +2247,7 @@
                 <idlePitch>0</idlePitch>
                 <targeting>SSR_TurretTargeting_HeavyRailgun</targeting>
 				<mainWeapon>
+					<showForceAttackGizmo>true</showForceAttackGizmo>
 					<holdFireLabel>SSRCP_HoldRailgun</holdFireLabel>
 					<holdFireDesc>SSRCP_HoldRailgunDesc</holdFireDesc>
 					<holdFireIcon>UI/Commands/HoldFire</holdFireIcon>
@@ -2233,10 +2261,14 @@
 						<turretBurstCooldownTime>1</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldStation</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldStationDesc</holdFireDesc>
-						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceStation</forceAttackLabel>
-						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceStationDesc</forceAttackDesc>
-						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
-						<holdFireIcon>Things/Building/Security/SentryGun/SentryGun_MenuIcon_Isometric</holdFireIcon>
+						<showForceAttackGizmo>true</showForceAttackGizmo>
+						<forceAttackLabel>SSRCP_ForceStation</forceAttackLabel>
+						<forceAttackDesc>SSRCP_ForceStationDesc</forceAttackDesc>
+						<forceAttackIcon>UI/Commands/Attack</forceAttackIcon>
+						<cancelForceAttackLabel>SSRCP_CancelSecondary</cancelForceAttackLabel>
+						<cancelForceAttackDesc>SSRCP_CancelSecondaryDesc</cancelForceAttackDesc>
+						<cancelForceAttackIcon>UI/Commands/Halt</cancelForceAttackIcon>
+						<holdFireIcon>Things/Building/Security/ElectromagneticSentryGun/ElectromagneticSentryGun_MenuIcon_Isometric</holdFireIcon>
 						<ammoCapacity>120</ammoCapacity>
 						<reloadTicks>300</reloadTicks>
 						<barrels>
@@ -2246,6 +2278,7 @@
 								<yawPath>Root/Yaw/WeaponYaw</yawPath>
 								<pitchPath>Root/Yaw/WeaponYaw/WeaponPitch</pitchPath>
 								<shootingOrigine>Root/Yaw/WeaponYaw/WeaponPitch/WeaponFirePoint</shootingOrigine>
+								<shootingSoundDef>SSR_Sound_Electromagnetic_CIWS</shootingSoundDef>
 								<pitchRotationAixe>(-1,0,0)</pitchRotationAixe>
 								<pitchRotationRange>(330,70)</pitchRotationRange>
 								<yawRotationSpeed>240</yawRotationSpeed>
@@ -2259,9 +2292,13 @@
 						<turretBurstCooldownTime>0.1</turretBurstCooldownTime>
 						<holdFireLabel>SSRCP_HoldProtection</holdFireLabel>
 						<holdFireDesc>SSRCP_HoldProtectionDesc</holdFireDesc>
-						<forceAttackLabel IgnoreIfNoMatchingField="true">SSRCP_ForceProtection</forceAttackLabel>
-						<forceAttackDesc IgnoreIfNoMatchingField="true">SSRCP_ForceProtectionDesc</forceAttackDesc>
-						<forceAttackIcon IgnoreIfNoMatchingField="true">UI/Commands/Attack</forceAttackIcon>
+						<showForceAttackGizmo>true</showForceAttackGizmo>
+						<forceAttackLabel>SSRCP_ForceProtection</forceAttackLabel>
+						<forceAttackDesc>SSRCP_ForceProtectionDesc</forceAttackDesc>
+						<forceAttackIcon>UI/Commands/Attack</forceAttackIcon>
+						<cancelForceAttackLabel>SSRCP_CancelSecondary</cancelForceAttackLabel>
+						<cancelForceAttackDesc>SSRCP_CancelSecondaryDesc</cancelForceAttackDesc>
+						<cancelForceAttackIcon>UI/Commands/Halt</cancelForceAttackIcon>
 						<holdFireIcon>UI/DesignationInnerCategory/Security</holdFireIcon>
 						<ammoCapacity>8</ammoCapacity>
 						<reloadTicks>150</reloadTicks>
@@ -2370,13 +2407,14 @@
 				<prefabPath>Assets/SSR/Railguns/Game/RailgunShell300.prefab</prefabPath>
 			</li>
 			<li Class="HJ_SSR.Weapons.ModExtension_PenetratingProjectile">
-				<!-- 穿透造成的伤害系数 即 Damage = 基础伤害 * 0.5 -->
+				<!--穿透伤害倍率。-->
 				<overpenDamageMulti>0.9</overpenDamageMulti>
 
 				<!-- 子弹终止时的伤害系数 即 Damage = 基础伤害 * 1 -->
 				<stopperDamageMulti>1.0</stopperDamageMulti>
 
-				<!-- 穿透伤害下限百分比 (至少为原伤害的 20%) -->
+				<!--每次有效命中扣除固定穿透力，降至初始值的指定比例时停弹。-->
+				<hitPenetrationCost>0.05</hitPenetrationCost>
 				<PenetrationFloorPercentage>0.2</PenetrationFloorPercentage>
 
 				<!-- 穿透潜力倍率  初始穿透力 = 基础穿透力 * 1.0 -->

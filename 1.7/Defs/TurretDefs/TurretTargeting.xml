@@ -45,7 +45,8 @@
 		<defName>SSR_TurretTargeting_ActiveProtection</defName>
 		<label>主动防御拦截策略</label>
 		<targetFinder Class="SSR.Combat.Offscreen.ActiveDefenseTargetFinder" />
-		<targetGround>false</targetGround>
+		<!--主动防御只自动搜索来弹。允许对地后，玩家可手动指定地格、角色或建筑。-->
+		<targetGround>true</targetGround>
 		<targetOverheadProjectiles>true</targetOverheadProjectiles>
 		<targetSpatialTargets>true</targetSpatialTargets>
 		<requireAirLineOfSight>true</requireAirLineOfSight>
